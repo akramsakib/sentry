@@ -1545,3 +1545,31 @@
 - **11-28 13:55 UTC** CANDIDATE(score 4/5) — BCH/USD C-M15-marubozu sell_stop 204.30729363 sl205.71676592 tp202.19308519 — paper-graded (spot can't short)
 - **11-28 13:55 UTC** CANDIDATE(score 4/5) — BCH/USD C-M15-three-outside-down sell_stop 204.30729363 sl205.71676592 tp202.19308519 — paper-graded (spot can't short)
 - **11-28 13:55 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $95931.83 · 8s · venue fees $425.05 to date @ 0.02/0.05%
+- **11-28 21:30 UTC** EXPIRED — BTC/USD C-H1-homing-pigeon: entry trigger rested 7.6 h (>6 h), setup no longer valid
+- **11-28 21:30 UTC** EXIT SOL/USD: price crossed stop 70.29 (cur 70.23) — market close
+- **11-28 21:30 UTC** EXIT ETH/USD: price crossed stop 1689.58148957 (cur 1643.46) — market close
+- **11-28 21:30 UTC** EXIT LTC/USD: price crossed stop 43.76978715 (cur 43.708) — market close
+- **11-28 21:30 UTC** CANDIDATE(score 4/5) — BTC/USD S1-pullback-short sell_limit 59551.37356274 sl59772.68190256 tp59219.41105301 — paper-graded (spot can't short)
+- **11-28 21:30 UTC** SKIP — BTC/USD C-M15-tweezer-bottom: stop only 0.360% of price (<0.40%) — spread noise, not a risk level
+- **11-28 21:30 UTC** SKIP — ETH/USD C-H1-bear-harami: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — ETH/USD C-M15-marubozu: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — ETH/USD C-M15-tweezer-bottom: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — XRP/USD C-M15-tweezer-bottom: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — SOL/USD C-H1-morning-star: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — SOL/USD C-M15-bull-harami: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — DOGE/USD C-M15-marubozu: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — DOGE/USD C-M15-tweezer-bottom: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — DOGE/USD C-M15-three-outside-up: already have pending/position in play
+- **11-28 21:30 UTC** CANDIDATE(score 4/5) — ADA/USD S11-dc20-short sell_stop 0.14438806 sl0.14517163 tp0.14203735 — paper-graded (spot can't short)
+- **11-28 21:30 UTC** CANDIDATE(score 4/5) — ADA/USD S11-dc55-short sell_stop 0.14438806 sl0.14517163 tp0.14203735 — paper-graded (spot can't short)
+- **11-28 21:30 UTC** ORDER BOOKED — ADA/USD C-M15-tweezer-bottom (score 4/5) stop buy_stop qty 56067.011292 @ 0.14481194 sl0.14392015 tp0.14614962 · risk $50.00 · fees ~$8.09 (0.16R)
+- **11-28 21:30 UTC** NOTE — ADA/USD C-M15-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **11-28 21:30 UTC** NOTE — LINK/USD C-M15-marubozu: soft cap on open items (6) — advisory, skipping
+- **11-28 21:30 UTC** NOTE — LINK/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **11-28 21:30 UTC** SKIP — LTC/USD S13-ichimoku-short: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — LTC/USD C-H1-morning-star: already have pending/position in play
+- **11-28 21:30 UTC** SKIP — LTC/USD C-M15-marubozu: already have pending/position in play
+- **11-28 21:30 UTC** CANDIDATE(score 4/5) — BCH/USD C-H1-shooting-star sell_stop 207.83509957 sl210.88225108 tp203.26437231 — paper-graded (spot can't short)
+- **11-28 21:30 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-bear-engulfing sell_stop 209.02509957 sl211.78225108 tp204.88937231 — paper-graded (spot can't short)
+- **11-28 21:30 UTC** CANDIDATE(score 4/5) — AVAX/USD S2-breakdown-short sell_stop 6.40270383 sl6.66329617 tp6.01181532 — paper-graded (spot can't short)
+- **11-28 21:30 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $96190.00 · 8s · venue fees $442.63 to date @ 0.02/0.05%
