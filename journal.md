@@ -1645,3 +1645,30 @@
 - **11-29 10:56 UTC** CANDIDATE(score 4/5) — AVAX/USD S11-dc20-short sell_stop 6.39820231 sl6.43178617 tp6.29745073 — paper-graded (spot can't short)
 - **11-29 10:56 UTC** CANDIDATE(score 4/5) — AVAX/USD S11-dc55-short sell_stop 6.39820231 sl6.43178617 tp6.29745073 — paper-graded (spot can't short)
 - **11-29 10:56 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 3 new · 3 pendings · 3 positions equity $93448.01 · 9s · venue fees $470.75 to date @ 0.02/0.05%
+- **11-29 19:01 UTC** EXPIRED — BTC/USD S18-ma-revert-long: entry trigger rested 8.1 h (>6 h), setup no longer valid
+- **11-29 19:01 UTC** EXPIRED — ETH/USD S4-band-fade-long: entry trigger rested 8.1 h (>6 h), setup no longer valid
+- **11-29 19:01 UTC** EXPIRED — ETH/USD S18-ma-revert-long: entry trigger rested 8.1 h (>6 h), setup no longer valid
+- **11-29 19:01 UTC** CLOSED DOGE/USD — graded loss (-3.10R net of 0.22R in venue fees) from exit 0.05555
+- **11-29 19:01 UTC** CANDIDATE(score 3/5) — BTC/USD S4-band-fade-short sell_limit 60437.16530689 sl60890.88785594 tp59399.165 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 3/5) — BTC/USD C-H1-bear-harami sell_stop 59735.08535734 sl60361.68660664 tp58795.1834834 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — ETH/USD C-H1-tweezer-top sell_stop 1649.57612017 sl1669.32969957 tp1619.94575108 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 3/5) — ETH/USD C-M15-bear-harami sell_stop 1663.97612017 sl1678.62969957 tp1641.99575108 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** SKIP — XRP/USD C-H1-tweezer-top: already have pending/position in play
+- **11-29 19:01 UTC** SKIP — XRP/USD C-M15-bear-harami: already have pending/position in play
+- **11-29 19:01 UTC** SKIP — SOL/USD S4-band-fade-short: already have pending/position in play
+- **11-29 19:01 UTC** ORDER BOOKED — DOGE/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 43183.610956 @ 0.05832559 sl0.05658882 tp0.05949534 · risk $75.00 · fees ~$2.48 (0.03R)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — DOGE/USD S22-rsi-bear-div sell_stop 0.05808294 sl0.05883265 tp0.05695837 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — ADA/USD C-H1-bear-harami sell_stop 0.14455628 sl0.1466593 tp0.14140175 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 5/5) — ADA/USD C-M15-bear-harami sell_stop 0.14595628 sl0.1475593 tp0.14355175 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** ORDER BOOKED — LINK/USD S10-ma-cross-long (score 4/5) stop buy_stop qty 765.723579 @ 9.31565649 sl9.18506106 tp9.52087787 · risk $100.00 · fees ~$7.08 (0.07R)
+- **11-29 19:01 UTC** ORDER BOOKED — LINK/USD S13-ichimoku-long (score 4/5) stop buy_stop qty 617.371221 @ 9.31099237 sl9.14901527 tp9.50222138 · risk $100.00 · fees ~$5.70 (0.06R)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — LINK/USD C-M15-bear-harami sell_stop 9.25767176 sl9.36132061 tp9.10219847 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** ORDER BOOKED — LTC/USD S10-ma-cross-long (score 4/5) stop buy_stop qty 188.790803 @ 44.31566955 sl43.78598273 tp45.14803454 · risk $100.00 · fees ~$8.32 (0.08R)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — LTC/USD C-M15-bear-harami sell_stop 44.18216523 sl44.60458693 tp43.54853267 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 3/5) — BCH/USD C-H1-tweezer-top sell_stop 210.07012333 sl212.77469168 tp206.0132708 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 3/5) — BCH/USD C-H1-bear-harami sell_stop 210.07012333 sl212.77469168 tp206.0132708 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-bear-harami sell_stop 212.11012333 sl214.55469168 tp208.4432708 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-bear-engulfing sell_stop 6.44205812 sl6.52585471 tp6.31636322 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-tweezer-top sell_stop 6.44205812 sl6.52585471 tp6.31636322 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-bear-harami sell_stop 6.49805812 sl6.56085471 tp6.40386322 — paper-graded (spot can't short)
+- **11-29 19:01 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $99021.74 · 8s · venue fees $470.75 to date @ 0.02/0.05%
