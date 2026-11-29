@@ -2,48 +2,48 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-11-28 21:30 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-150,022.65 · equity $96,190.00
+**2026-11-29 02:33 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-114,886.99 · equity $96,259.42
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$442.63 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$447.09 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
-## Orders resting on the book now (1)
+## Orders resting on the book now (2)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| ADA/USD | buy_stop | 0.14481194 | 56067 | $8,119 | $50.00 | 0.1445 | +0.22% | 0 min |
+| ADA/USD | buy_stop | 0.14481194 | 56067 | $8,119 | $50.00 | 0.1443 | +0.35% | 304 min |
+| ETH/USD | buy_stop | 1648.3412 | 5.45095 | $8,985 | $75.00 | 1643.09 | +0.32% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
-## Positions (5)
+## Positions (4)
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| DOGE/USD | 292204 | 0.05629 | 0.05637 | $23.38 | 0.05612059 | 0.056744 | +0.31R |
-| ETH/USD | 9.00073 | 1689.5815 | 1643.46 | $-415.13 | 1678.4713 | 1706.2468 | -4.15R |
-| LTC/USD | 203.958 | 44.260085 | 43.708 | $-112.60 | 43.769787 | 44.995532 | -1.13R |
-| SOL/USD | 89.9789 | 70.29 | 70.23 | $-5.40 | 69.188628 | 71.689215 | -0.05R |
-| XRP/USD | 5578.33 | 0.9326 | 0.9347 | $11.71 | 0.92035512 | 0.95060611 | +0.16R |
+| DOGE/USD | 292204 | 0.05629 | 0.05636 | $20.45 | 0.05612059 | 0.056744 | +0.27R |
+| LTC/USD | 203.958 | 44.260085 | 43.746 | $-104.85 | 43.769787 | 44.995532 | -1.05R |
+| SOL/USD | 89.9789 | 70.29 | 70.33 | $3.60 | 69.188628 | 71.689215 | +0.04R |
+| XRP/USD | 5578.33 | 0.9326 | 0.9364 | $21.20 | 0.92035512 | 0.95060611 | +0.28R |
 
-## Last 12 signals (917 ever logged)
+## Last 12 signals (938 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 11-28 21:30 | AVAX/USD | S2-breakdown-short | 4/5 | 6.4027038 | 6.6632962 | 6.0118153 | $50.00 | paper-graded (spot cannot short) |
-| 11-28 21:30 | BCH/USD | C-M15-bear-engulfing | 5/5 | 209.0251 | 211.78225 | 204.88937 | $62.00 | paper-graded (spot cannot short) |
-| 11-28 21:30 | BCH/USD | C-H1-shooting-star | 4/5 | 207.8351 | 210.88225 | 203.26437 | $50.00 | paper-graded (spot cannot short) |
-| 11-28 21:30 | LTC/USD | C-M15-marubozu | 5/5 | 43.636763 | 43.893091 | 43.252272 | $62.00 | not fired (guard/duplicate) |
-| 11-28 21:30 | LTC/USD | C-H1-morning-star | 3/5 | 43.813237 | 43.506909 | 44.272728 | $50.00 | not fired (guard/duplicate) |
-| 11-28 21:30 | LTC/USD | S13-ichimoku-short | 4/5 | 43.650145 | 44.67971 | 42.968797 | $50.00 | not fired (guard/duplicate) |
-| 11-28 21:30 | ADA/USD | C-M15-tweezer-bottom | 4/5 | 0.14481194 | 0.14392015 | 0.14614962 | $50.00 | order placed |
-| 11-28 21:30 | ADA/USD | S11-dc55-short | 4/5 | 0.14438806 | 0.14517163 | 0.14203735 | $50.00 | paper-graded (spot cannot short) |
-| 11-28 21:30 | ADA/USD | S11-dc20-short | 4/5 | 0.14438806 | 0.14517163 | 0.14203735 | $50.00 | paper-graded (spot cannot short) |
-| 11-28 21:30 | DOGE/USD | C-M15-three-outside-up | 4/5 | 0.05653057 | 0.05620858 | 0.05701356 | $50.00 | not fired (guard/duplicate) |
-| 11-28 21:30 | DOGE/USD | C-M15-tweezer-bottom | 4/5 | 0.05653057 | 0.05620858 | 0.05701356 | $50.00 | not fired (guard/duplicate) |
-| 11-28 21:30 | DOGE/USD | C-M15-marubozu | 4/5 | 0.05653057 | 0.05620858 | 0.05701356 | $50.00 | not fired (guard/duplicate) |
+| 11-29 02:33 | AVAX/USD | S3-momentum-short | 4/5 | 6.4198477 | 6.4713046 | 6.3210862 | $100.00 | paper-graded (spot cannot short) |
+| 11-29 02:33 | AVAX/USD | S13-ichimoku-short | 4/5 | 6.4257716 | 6.5414569 | 6.3406495 | $100.00 | paper-graded (spot cannot short) |
+| 11-29 02:33 | LINK/USD | C-M15-bear-engulfing | 3/5 | 9.018894 | 9.0722649 | 8.9388377 | $75.00 | paper-graded (spot cannot short) |
+| 11-29 02:33 | LINK/USD | C-M15-shooting-star | 3/5 | 9.018894 | 9.0722649 | 8.9388377 | $75.00 | paper-graded (spot cannot short) |
+| 11-29 02:33 | LINK/USD | S13-ichimoku-short | 3/5 | 9.0258411 | 9.2198179 | 8.9006688 | $75.00 | paper-graded (spot cannot short) |
+| 11-29 02:33 | DOGE/USD | C-M15-shooting-star | 4/5 | 0.05642255 | 0.05676363 | 0.05591093 | $100.00 | not fired (guard/duplicate) |
+| 11-29 02:33 | DOGE/USD | C-H1-evening-star | 5/5 | 0.05622255 | 0.05683363 | 0.05530593 | $125.00 | not fired (guard/duplicate) |
+| 11-29 02:33 | DOGE/USD | S13-ichimoku-short | 4/5 | 0.05635382 | 0.05722735 | 0.05558607 | $100.00 | not fired (guard/duplicate) |
+| 11-29 02:33 | SOL/USD | C-M15-shooting-star | 4/5 | 70.392065 | 70.799838 | 69.780404 | $100.00 | not fired (guard/duplicate) |
+| 11-29 02:33 | SOL/USD | C-H1-evening-star | 4/5 | 70.032065 | 70.609838 | 69.165404 | $100.00 | not fired (guard/duplicate) |
+| 11-29 02:33 | SOL/USD | S13-ichimoku-short | 4/5 | 70.318097 | 71.278806 | 69.335422 | $100.00 | not fired (guard/duplicate) |
+| 11-29 02:33 | XRP/USD | C-M15-gravestone | 4/5 | 0.93723943 | 0.94220142 | 0.92979644 | $100.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
-15 graded outcomes (5 win / 9 loss / 1 scratch) · win rate 36% · avg -0.23R · sizing today: score 3 -> $75.00 · score 4 -> $100.00 · score 5 -> $125.00
+16 graded outcomes (5 win / 10 loss / 1 scratch) · win rate 33% · avg -0.48R · sizing today: score 3 -> $75.00 · score 4 -> $100.00 · score 5 -> $125.00
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
