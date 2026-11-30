@@ -1728,3 +1728,18 @@
 - **11-30 09:57 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-tweezer-top sell_stop 6.37827545 sl6.46381137 tp6.24997158 — paper-graded (spot can't short)
 - **11-30 09:57 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-three-outside-down sell_stop 6.37827545 sl6.46381137 tp6.24997158 — paper-graded (spot can't short)
 - **11-30 09:57 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $95486.43 · 7s · venue fees $476.40 to date @ 0.02/0.05%
+- **11-30 23:09 UTC** EXPIRED — BTC/USD S4-band-fade-long: entry trigger rested 13.2 h (>6 h), setup no longer valid
+- **11-30 23:09 UTC** EXPIRED — ETH/USD C-M15-bull-harami: entry trigger rested 13.2 h (>6 h), setup no longer valid
+- **11-30 23:09 UTC** EXPIRED — ADA/USD C-M15-piercing: entry trigger rested 13.2 h (>6 h), setup no longer valid
+- **11-30 23:09 UTC** EXPIRED — LINK/USD S4-band-fade-long: entry trigger rested 13.2 h (>6 h), setup no longer valid
+- **11-30 23:09 UTC** RE-ANCHORED — ETH/USD C-H1-marubozu: trigger 1648.916281 is already through the tape 1663.94 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **11-30 23:09 UTC** ORDER BOOKED — ETH/USD C-H1-marubozu (score 4/5) stop buy_stop qty 2.513782 @ 1663.94 sl1624.15929857 tp1686.05175358 · risk $100.00 · fees ~$4.13 (0.04R)
+- **11-30 23:09 UTC** SKIP — SOL/USD C-H1-marubozu: already have pending/position in play
+- **11-30 23:09 UTC** RE-ANCHORED — DOGE/USD C-M15-bull-engulfing: trigger 0.05889814 is already through the tape 0.05908 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **11-30 23:09 UTC** ORDER BOOKED — DOGE/USD C-M15-bull-engulfing (score 3/5) stop buy_stop qty 102690.490861 @ 0.05908 sl0.05834965 tp0.05972088 · risk $75.00 · fees ~$6.03 (0.08R)
+- **11-30 23:09 UTC** CANDIDATE(score 4/5) — LINK/USD C-M15-evening-star sell_stop 9.12697553 sl9.20706118 tp9.00684705 — paper-graded (spot can't short)
+- **11-30 23:09 UTC** CANDIDATE(score 3/5) — AVAX/USD S4-band-fade-short sell_limit 6.49980901 sl6.59936948 tp6.4088 — paper-graded (spot can't short)
+- **11-30 23:09 UTC** ORDER BOOKED — AVAX/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 344.388811 @ 6.56609237 sl6.34831526 tp6.71768809 · risk $75.00 · fees ~$2.22 (0.03R)
+- **11-30 23:09 UTC** RE-ANCHORED — AVAX/USD C-H1-marubozu: trigger 6.47339491 is already through the tape 6.555 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **11-30 23:09 UTC** ORDER BOOKED — AVAX/USD C-H1-marubozu (score 4/5) stop buy_stop qty 544.996907 @ 6.555 sl6.37151272 tp6.62621821 · risk $100.00 · fees ~$3.52 (0.04R)
+- **11-30 23:09 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $97036.54 · 8s · venue fees $490.56 to date @ 0.02/0.05%
