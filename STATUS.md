@@ -2,18 +2,18 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-11-30 09:57 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-69,998.71 · equity $95,486.43
+**2026-11-30 23:09 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-92,496.93 · equity $97,036.54
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$476.40 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$490.56 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
 ## Orders resting on the book now (4)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| ADA/USD | buy_stop | 0.14405372 | 87871.9 | $12,658 | $100.00 | 0.1435 | +0.39% | 0 min |
-| BTC/USD | buy_limit | 59261.1 | 0.235575 | $13,960 | $75.00 | 59258.6 | +0.00% | 0 min |
-| ETH/USD | buy_stop | 1658.4815 | 5.92633 | $9,829 | $75.00 | 1651 | +0.45% | 0 min |
-| LINK/USD | buy_limit | 9.001 | 1271.79 | $11,447 | $75.00 | 9.01 | -0.10% | 0 min |
+| AVAX/USD | buy_stop | 6.5660924 | 344.389 | $2,261 | $75.00 | 6.539 | +0.41% | 0 min |
+| AVAX/USD | buy_stop | 6.555 | 544.997 | $3,572 | $100.00 | 6.539 | +0.24% | 0 min |
+| DOGE/USD | buy_stop | 0.05908 | 102690 | $6,067 | $75.00 | 0.05894 | +0.24% | 0 min |
+| ETH/USD | buy_stop | 1663.94 | 2.51378 | $4,183 | $100.00 | 1659.74 | +0.25% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
@@ -21,25 +21,25 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| SOL/USD | 89.9789 | 70.29 | 71.18 | $80.08 | 69.188628 | 71.689215 | +0.80R |
-| XRP/USD | 5578.33 | 0.9326 | 0.9338 | $6.69 | 0.92035512 | 0.95060611 | +0.09R |
+| SOL/USD | 89.9789 | 70.29 | 72 | $153.86 | 69.188628 | 71.689215 | +1.54R |
+| XRP/USD | 5578.33 | 0.9326 | 0.942 | $52.44 | 0.92035512 | 0.95060611 | +0.70R |
 
-## Last 12 signals (1014 ever logged)
+## Last 12 signals (1021 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
+| 11-30 23:09 | AVAX/USD | C-H1-marubozu | 4/5 | 6.4733949 | 6.3715127 | 6.6262182 | $100.00 | order placed |
+| 11-30 23:09 | AVAX/USD | S13-ichimoku-long | 3/5 | 6.5660924 | 6.3483153 | 6.7176881 | $75.00 | order placed |
+| 11-30 23:09 | AVAX/USD | S4-band-fade-short | 3/5 | 6.499809 | 6.5993695 | 6.4088 | $75.00 | paper-graded (spot cannot short) |
+| 11-30 23:09 | LINK/USD | C-M15-evening-star | 4/5 | 9.1269755 | 9.2070612 | 9.006847 | $100.00 | paper-graded (spot cannot short) |
+| 11-30 23:09 | DOGE/USD | C-M15-bull-engulfing | 3/5 | 0.05889814 | 0.05834965 | 0.05972088 | $75.00 | order placed |
+| 11-30 23:09 | SOL/USD | C-H1-marubozu | 4/5 | 71.526741 | 70.438148 | 73.15963 | $100.00 | not fired (guard/duplicate) |
+| 11-30 23:09 | ETH/USD | C-H1-marubozu | 4/5 | 1648.9163 | 1624.1593 | 1686.0518 | $100.00 | order placed |
 | 11-30 09:57 | AVAX/USD | C-H1-three-outside-down | 4/5 | 6.3782755 | 6.4638114 | 6.2499716 | $100.00 | paper-graded (spot cannot short) |
 | 11-30 09:57 | AVAX/USD | C-H1-tweezer-top | 4/5 | 6.3782755 | 6.4638114 | 6.2499716 | $100.00 | paper-graded (spot cannot short) |
 | 11-30 09:57 | AVAX/USD | C-H1-bear-engulfing | 4/5 | 6.3782755 | 6.4638114 | 6.2499716 | $100.00 | paper-graded (spot cannot short) |
 | 11-30 09:57 | LINK/USD | S4-band-fade-long | 3/5 | 9.02387 | 8.9420282 | 9.17505 | $75.00 | order placed |
 | 11-30 09:57 | ADA/USD | C-M15-piercing | 4/5 | 0.14405372 | 0.1429157 | 0.14576075 | $100.00 | order placed |
-| 11-30 09:57 | ADA/USD | C-H1-tweezer-top | 4/5 | 0.14354628 | 0.1453843 | 0.14078925 | $100.00 | paper-graded (spot cannot short) |
-| 11-30 09:57 | SOL/USD | C-H1-three-outside-down | 4/5 | 71.396734 | 72.263166 | 70.097086 | $100.00 | not fired (guard/duplicate) |
-| 11-30 09:57 | SOL/USD | C-H1-tweezer-top | 4/5 | 71.396734 | 72.263166 | 70.097086 | $100.00 | not fired (guard/duplicate) |
-| 11-30 09:57 | XRP/USD | C-H1-tweezer-top | 4/5 | 0.93820968 | 0.95022581 | 0.92018548 | $100.00 | not fired (guard/duplicate) |
-| 11-30 09:57 | ETH/USD | C-M15-bull-harami | 3/5 | 1658.4815 | 1645.8261 | 1677.4646 | $75.00 | order placed |
-| 11-30 09:57 | BTC/USD | S4-band-fade-long | 3/5 | 59346.41 | 58942.73 | 60009.47 | $75.00 | order placed |
-| 11-30 01:16 | AVAX/USD | S21-pivot-S1-short | 4/5 | 6.4576796 | 6.6393333 | 6.1153333 | $100.00 | paper-graded (spot cannot short) |
 
 ## Accuracy so far
 
