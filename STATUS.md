@@ -2,7 +2,7 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-11-30 01:16 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-58,684.30 · equity $98,162.69
+**2026-11-30 09:57 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-69,998.71 · equity $95,486.43
 
 _Venue cost: 0.02 % maker / 0.05 % taker per side · **$476.40 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
@@ -10,10 +10,10 @@ _Venue cost: 0.02 % maker / 0.05 % taker per side · **$476.40 paid on this book
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| BTC/USD | buy_stop | 60308.946 | 0.0850447 | $5,129 | $75.00 | 60228.5 | +0.13% | 0 min |
-| BTC/USD | buy_stop | 60228.5 | 0.0611405 | $3,682 | $100.00 | 60228.5 | +0.00% | 0 min |
-| ETH/USD | buy_stop | 1666.3564 | 2.44146 | $4,068 | $75.00 | 1663.85 | +0.15% | 0 min |
-| ETH/USD | buy_stop | 1663.85 | 1.50098 | $2,497 | $75.00 | 1663.85 | +0.00% | 0 min |
+| ADA/USD | buy_stop | 0.14405372 | 87871.9 | $12,658 | $100.00 | 0.1435 | +0.39% | 0 min |
+| BTC/USD | buy_limit | 59261.1 | 0.235575 | $13,960 | $75.00 | 59258.6 | +0.00% | 0 min |
+| ETH/USD | buy_stop | 1658.4815 | 5.92633 | $9,829 | $75.00 | 1651 | +0.45% | 0 min |
+| LINK/USD | buy_limit | 9.001 | 1271.79 | $11,447 | $75.00 | 9.01 | -0.10% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
@@ -21,25 +21,25 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| SOL/USD | 89.9789 | 70.29 | 71.84 | $139.47 | 69.188628 | 71.689215 | +1.39R |
-| XRP/USD | 5578.33 | 0.9326 | 0.9439 | $63.04 | 0.92035512 | 0.95060611 | +0.84R |
+| SOL/USD | 89.9789 | 70.29 | 71.18 | $80.08 | 69.188628 | 71.689215 | +0.80R |
+| XRP/USD | 5578.33 | 0.9326 | 0.9338 | $6.69 | 0.92035512 | 0.95060611 | +0.09R |
 
-## Last 12 signals (1003 ever logged)
+## Last 12 signals (1014 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
+| 11-30 09:57 | AVAX/USD | C-H1-three-outside-down | 4/5 | 6.3782755 | 6.4638114 | 6.2499716 | $100.00 | paper-graded (spot cannot short) |
+| 11-30 09:57 | AVAX/USD | C-H1-tweezer-top | 4/5 | 6.3782755 | 6.4638114 | 6.2499716 | $100.00 | paper-graded (spot cannot short) |
+| 11-30 09:57 | AVAX/USD | C-H1-bear-engulfing | 4/5 | 6.3782755 | 6.4638114 | 6.2499716 | $100.00 | paper-graded (spot cannot short) |
+| 11-30 09:57 | LINK/USD | S4-band-fade-long | 3/5 | 9.02387 | 8.9420282 | 9.17505 | $75.00 | order placed |
+| 11-30 09:57 | ADA/USD | C-M15-piercing | 4/5 | 0.14405372 | 0.1429157 | 0.14576075 | $100.00 | order placed |
+| 11-30 09:57 | ADA/USD | C-H1-tweezer-top | 4/5 | 0.14354628 | 0.1453843 | 0.14078925 | $100.00 | paper-graded (spot cannot short) |
+| 11-30 09:57 | SOL/USD | C-H1-three-outside-down | 4/5 | 71.396734 | 72.263166 | 70.097086 | $100.00 | not fired (guard/duplicate) |
+| 11-30 09:57 | SOL/USD | C-H1-tweezer-top | 4/5 | 71.396734 | 72.263166 | 70.097086 | $100.00 | not fired (guard/duplicate) |
+| 11-30 09:57 | XRP/USD | C-H1-tweezer-top | 4/5 | 0.93820968 | 0.95022581 | 0.92018548 | $100.00 | not fired (guard/duplicate) |
+| 11-30 09:57 | ETH/USD | C-M15-bull-harami | 3/5 | 1658.4815 | 1645.8261 | 1677.4646 | $75.00 | order placed |
+| 11-30 09:57 | BTC/USD | S4-band-fade-long | 3/5 | 59346.41 | 58942.73 | 60009.47 | $75.00 | order placed |
 | 11-30 01:16 | AVAX/USD | S21-pivot-S1-short | 4/5 | 6.4576796 | 6.6393333 | 6.1153333 | $100.00 | paper-graded (spot cannot short) |
-| 11-30 01:16 | BCH/USD | S18-rsi2-short | 4/5 | 210.35 | 213.55233 | 206.34709 | $100.00 | paper-graded (spot cannot short) |
-| 11-30 01:16 | LINK/USD | S13-ichimoku-short | 3/5 | 9.14118 | 9.1931399 | 8.9249739 | $75.00 | paper-graded (spot cannot short) |
-| 11-30 01:16 | LINK/USD | S18-rsi2-short | 4/5 | 9.157 | 9.2835597 | 8.9988004 | $100.00 | paper-graded (spot cannot short) |
-| 11-30 01:16 | ADA/USD | S21-pivot-S1-short | 4/5 | 0.14463557 | 0.1493 | 0.1358 | $100.00 | paper-graded (spot cannot short) |
-| 11-30 01:16 | SOL/USD | C-H1-morning-star | 4/5 | 71.517198 | 69.507005 | 74.532487 | $100.00 | not fired (guard/duplicate) |
-| 11-30 01:16 | SOL/USD | C-H1-bull-engulfing | 4/5 | 71.517198 | 69.507005 | 74.532487 | $100.00 | not fired (guard/duplicate) |
-| 11-30 01:16 | SOL/USD | S13-ichimoku-long | 3/5 | 71.815797 | 70.728406 | 73.398356 | $75.00 | not fired (guard/duplicate) |
-| 11-30 01:16 | XRP/USD | C-H1-morning-star | 3/5 | 0.94107312 | 0.91851721 | 0.97490698 | $75.00 | not fired (guard/duplicate) |
-| 11-30 01:16 | XRP/USD | S13-ichimoku-long | 3/5 | 0.94360968 | 0.93173065 | 0.96150859 | $75.00 | not fired (guard/duplicate) |
-| 11-30 01:16 | ETH/USD | S23-spring-long | 3/5 | 1658.661 | 1613.8826 | 1728.6354 | $75.00 | order placed |
-| 11-30 01:16 | ETH/USD | S13-ichimoku-long | 3/5 | 1666.3564 | 1635.6371 | 1700.6112 | $75.00 | order placed |
 
 ## Accuracy so far
 
