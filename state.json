@@ -42,56 +42,63 @@
   "FIRE|BCH/USD|C-M15-tweezer-bottom|2026-11-30",
   "FIRE|AVAX/USD|C-H1-bear-engulfing|2026-11-30",
   "FIRE|AVAX/USD|C-H1-tweezer-top|2026-11-30",
-  "FIRE|AVAX/USD|C-H1-three-outside-down|2026-11-30"
+  "FIRE|AVAX/USD|C-H1-three-outside-down|2026-11-30",
+  "FIRE|ETH/USD|C-H1-marubozu|2026-11-30",
+  "FIRE|SOL/USD|C-H1-marubozu|2026-11-30",
+  "FIRE|DOGE/USD|C-M15-bull-engulfing|2026-11-30",
+  "FIRE|LINK/USD|C-M15-evening-star|2026-11-30",
+  "FIRE|AVAX/USD|S4-band-fade-short|2026-11-30",
+  "FIRE|AVAX/USD|S13-ichimoku-long|2026-11-30",
+  "FIRE|AVAX/USD|C-H1-marubozu|2026-11-30"
  ],
  "open_cids": {
-  "sentryBTCUSD1796032635109n165": {
-   "sym": "BTC/USD",
-   "skill": "S4-band-fade-long",
-   "otype": "buy_limit",
-   "entry": 59261.1,
-   "sl": 58942.73024893,
-   "tp": 60009.47,
-   "qty": 0.23557514,
-   "r_dist": 318.36975107000035,
-   "score": 3,
-   "risk": 75
-  },
-  "sentryETHUSD1796032635290n166": {
+  "sentryETHUSD1796080196015n169": {
    "sym": "ETH/USD",
-   "skill": "C-M15-bull-harami",
+   "skill": "C-H1-marubozu",
    "otype": "buy_stop",
-   "entry": 1658.48154073,
-   "sl": 1645.82614819,
-   "tp": 1677.46462953,
-   "qty": 5.92632743,
-   "r_dist": 12.655392540000094,
-   "score": 3,
-   "risk": 75
-  },
-  "sentryADAUSD1796032635517n167": {
-   "sym": "ADA/USD",
-   "skill": "C-M15-piercing",
-   "otype": "buy_stop",
-   "entry": 0.14405372,
-   "sl": 0.1429157,
-   "tp": 0.14576075,
-   "qty": 87871.91789248,
-   "r_dist": 0.0011380199999999896,
+   "entry": 1663.94,
+   "sl": 1624.15929857,
+   "tp": 1686.05175358,
+   "qty": 2.51378172,
+   "r_dist": 39.780701430000136,
    "score": 4,
    "risk": 100
   },
-  "sentryLINKUSD1796032635690n168": {
-   "sym": "LINK/USD",
-   "skill": "S4-band-fade-long",
-   "otype": "buy_limit",
-   "entry": 9.001,
-   "sl": 8.9420282,
-   "tp": 9.17505,
-   "qty": 1271.79431525,
-   "r_dist": 0.05897180000000013,
+  "sentryDOGEUSD1796080196223n170": {
+   "sym": "DOGE/USD",
+   "skill": "C-M15-bull-engulfing",
+   "otype": "buy_stop",
+   "entry": 0.05908,
+   "sl": 0.05834965,
+   "tp": 0.05972088,
+   "qty": 102690.49086055,
+   "r_dist": 0.0007303499999999977,
    "score": 3,
    "risk": 75
+  },
+  "sentryAVAXUSD1796080196598n171": {
+   "sym": "AVAX/USD",
+   "skill": "S13-ichimoku-long",
+   "otype": "buy_stop",
+   "entry": 6.56609237,
+   "sl": 6.34831526,
+   "tp": 6.71768809,
+   "qty": 344.38881111,
+   "r_dist": 0.2177771100000001,
+   "score": 3,
+   "risk": 75
+  },
+  "sentryAVAXUSD1796080196828n172": {
+   "sym": "AVAX/USD",
+   "skill": "C-H1-marubozu",
+   "otype": "buy_stop",
+   "entry": 6.555,
+   "sl": 6.37151272,
+   "tp": 6.62621821,
+   "qty": 544.9969066,
+   "r_dist": 0.1834872799999996,
+   "score": 4,
+   "risk": 100
   }
  },
  "pos_state": {
@@ -105,7 +112,7 @@
    "skill": "S18-rsi2-long",
    "be": 0.9326,
    "sent_sl": 0.9326,
-   "last_price": 0.9338
+   "last_price": 0.942
   },
   "SOL/USD": {
    "side": "long",
@@ -116,18 +123,13 @@
    "qty": 89.97888915302687,
    "skill": "S18-rsi2-long",
    "be": 70.29,
-   "sent_sl": 70.29,
-   "last_price": 71.18
+   "sent_sl": 70.4651854,
+   "last_price": 72.0
   }
  },
- "cid_seq": 168,
- "last_cycle": 1796032635.971615,
+ "cid_seq": 172,
+ "last_cycle": 1796080197.314579,
  "seen_candles": [
-  "LINK/USD|H1|bear-engulfing|2026-11-23T01:00:00Z",
-  "LINK/USD|H1|tweezer-top|2026-11-23T01:00:00Z",
-  "LTC/USD|M15|morning-star|2026-11-23T03:00:00Z",
-  "LTC/USD|M15|three-inside-up|2026-11-23T03:00:00Z",
-  "BCH/USD|H1|marubozu|2026-11-23T01:00:00Z",
   "BCH/USD|M15|morning-star|2026-11-23T03:00:00Z",
   "AVAX/USD|H1|marubozu|2026-11-23T01:00:00Z",
   "AVAX/USD|M15|morning-star|2026-11-23T03:00:00Z",
@@ -422,6 +424,11 @@
   "BCH/USD|M15|tweezer-bottom|2026-11-30T09:15:00Z",
   "AVAX/USD|H1|bear-engulfing|2026-11-30T07:00:00Z",
   "AVAX/USD|H1|tweezer-top|2026-11-30T07:00:00Z",
-  "AVAX/USD|H1|three-outside-down|2026-11-30T07:00:00Z"
+  "AVAX/USD|H1|three-outside-down|2026-11-30T07:00:00Z",
+  "ETH/USD|H1|marubozu|2026-11-30T21:00:00Z",
+  "SOL/USD|H1|marubozu|2026-11-30T21:00:00Z",
+  "DOGE/USD|M15|bull-engulfing|2026-11-30T22:30:00Z",
+  "LINK/USD|M15|evening-star|2026-11-30T22:30:00Z",
+  "AVAX/USD|H1|marubozu|2026-11-30T21:00:00Z"
  ]
 }
