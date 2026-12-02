@@ -1776,3 +1776,24 @@
 - **12-01 11:46 UTC** NOTE — AVAX/USD S24-fib-long: soft cap on open items (6) — advisory, skipping
 - **12-01 11:46 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-shooting-star sell_stop 6.61457431 sl6.68906424 tp6.50283941 — paper-graded (spot can't short)
 - **12-01 11:46 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $102201.52 · 8s · venue fees $495.69 to date @ 0.02/0.05%
+- **12-02 09:30 UTC** EXPIRED — BTC/USD S13-ichimoku-long: entry trigger rested 21.7 h (>6 h), setup no longer valid
+- **12-02 09:30 UTC** EXPIRED — ETH/USD S13-ichimoku-long: entry trigger rested 21.7 h (>6 h), setup no longer valid
+- **12-02 09:30 UTC** EXPIRED — ADA/USD S13-ichimoku-long: entry trigger rested 21.7 h (>6 h), setup no longer valid
+- **12-02 09:30 UTC** EXPIRED — ADA/USD C-H1-bull-engulfing: entry trigger rested 21.7 h (>6 h), setup no longer valid
+- **12-02 09:30 UTC** ORDER BOOKED — BTC/USD C-H1-morning-star (score 4/5) stop buy_stop qty 0.136654 @ 60259.27821309 sl59527.50446728 tp61356.93883179 · risk $100.00 · fees ~$8.18 (0.08R)
+- **12-02 09:30 UTC** ORDER BOOKED — ETH/USD C-H1-bull-engulfing (score 4/5) stop buy_stop qty 4.000430 @ 1682.37780331 sl1657.38049172 tp1719.87377069 · risk $100.00 · fees ~$6.68 (0.07R)
+- **12-02 09:30 UTC** SKIP — SOL/USD C-H1-morning-star: already have pending/position in play
+- **12-02 09:30 UTC** ORDER BOOKED — DOGE/USD S18-rsi2-long (score 4/5) limit buy_limit qty 153829.587583 @ 0.05935 sl0.05869993 tp0.06016258 · risk $100.00 · fees ~$9.08 (0.09R)
+- **12-02 09:30 UTC** ORDER BOOKED — DOGE/USD S13-ichimoku-long (score 4/5) stop buy_stop qty 134448.358386 @ 0.05943126 sl0.05868748 tp0.06054179 · risk $100.00 · fees ~$7.94 (0.08R)
+- **12-02 09:30 UTC** NOTE — DOGE/USD S21-pivot-R1-long: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** NOTE — DOGE/USD C-M15-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** NOTE — ADA/USD S21-pivot-R1-long: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** NOTE — ADA/USD C-M15-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** NOTE — ADA/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** NOTE — ADA/USD C-M15-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** CANDIDATE(score 3/5) — LTC/USD S13-ichimoku-short sell_stop 42.47287475 sl43.23425051 tp41.69216295 — paper-graded (spot can't short)
+- **12-02 09:30 UTC** CANDIDATE(score 3/5) — AVAX/USD S1-pullback-short sell_limit 6.51545908 sl6.53018209 tp6.49337457 — paper-graded (spot can't short)
+- **12-02 09:30 UTC** CANDIDATE(score 4/5) — AVAX/USD S13-ichimoku-short sell_stop 6.47649075 sl6.56951851 tp6.36019762 — paper-graded (spot can't short)
+- **12-02 09:30 UTC** NOTE — AVAX/USD C-M15-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** NOTE — AVAX/USD C-M15-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-02 09:30 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $97793.85 · 10s · venue fees $500.25 to date @ 0.02/0.05%
