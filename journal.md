@@ -1828,3 +1828,22 @@
 - **12-03 12:00 UTC** CANDIDATE(score 3/5) — BCH/USD S13-ichimoku-short sell_stop 195.37805188 sl206.83889623 tp189.47476098 — paper-graded (spot can't short)
 - **12-03 12:00 UTC** CANDIDATE(score 3/5) — AVAX/USD S13-ichimoku-short sell_stop 5.965529 sl6.248942 tp5.76775866 — paper-graded (spot can't short)
 - **12-03 12:00 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 5 new · 5 pendings · 1 positions equity $77567.17 · 11s · venue fees $523.70 to date @ 0.02/0.05%
+- **12-04 07:50 UTC** EXPIRED — SOL/USD S4-band-fade-long: entry trigger rested 19.8 h (>6 h), setup no longer valid
+- **12-04 07:50 UTC** EXPIRED — SOL/USD S18-ma-revert-long: entry trigger rested 19.8 h (>6 h), setup no longer valid
+- **12-04 07:50 UTC** EXPIRED — SOL/USD C-H1-homing-pigeon: entry trigger rested 19.8 h (>6 h), setup no longer valid
+- **12-04 07:50 UTC** EXPIRED — DOGE/USD C-M15-hammer/takuri: entry trigger rested 19.8 h (>6 h), setup no longer valid
+- **12-04 07:50 UTC** EXPIRED — ADA/USD C-M15-hammer/takuri: entry trigger rested 19.8 h (>6 h), setup no longer valid
+- **12-04 07:50 UTC** EXIT XRP/USD: price crossed stop 0.9326 (cur 0.8297) — market close
+- **12-04 07:50 UTC** CANDIDATE(score 4/5) — BTC/USD S13-ichimoku-short sell_stop 50669.78229892 sl55459.33540217 tp48339.37371743 — paper-graded (spot can't short)
+- **12-04 07:50 UTC** CANDIDATE(score 4/5) — BTC/USD S25-session-break-short sell_stop 51509.32153261 sl52417.25693478 tp49988.7162761 — paper-graded (spot can't short)
+- **12-04 07:50 UTC** ORDER BOOKED — BTC/USD C-M15-tweezer-bottom (score 4/5) stop buy_stop qty 0.121599 @ 51574.07846739 sl50751.70383153 tp52807.64042119 · risk $100.00 · fees ~$6.22 (0.06R)
+- **12-04 07:50 UTC** CANDIDATE(score 4/5) — ETH/USD S25-session-break-short sell_stop 1570.09348876 sl1598.69302248 tp1521.52083929 — paper-graded (spot can't short)
+- **12-04 07:50 UTC** SKIP — XRP/USD S13-ichimoku-short: already have pending/position in play
+- **12-04 07:50 UTC** SKIP — XRP/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-04 07:50 UTC** SKIP — XRP/USD C-M15-bull-harami: already have pending/position in play
+- **12-04 07:50 UTC** ORDER BOOKED — ADA/USD C-M15-tweezer-bottom (score 4/5) stop buy_stop qty 48997.030780 @ 0.14056884 sl0.1385279 tp0.14363024 · risk $100.00 · fees ~$6.84 (0.07R)
+- **12-04 07:50 UTC** CANDIDATE(score 3/5) — LTC/USD C-M15-shooting-star sell_stop 39.31736928 sl39.7665768 tp38.64355801 — paper-graded (spot can't short)
+- **12-04 07:50 UTC** ORDER BOOKED — LTC/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 166.960696 @ 39.67263072 sl39.2234232 tp40.34644199 · risk $75.00 · fees ~$6.59 (0.09R)
+- **12-04 07:50 UTC** ORDER BOOKED — BCH/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 28.292034 @ 201.88454938 sl199.23362654 tp205.86093365 · risk $75.00 · fees ~$5.67 (0.08R)
+- **12-04 07:50 UTC** CANDIDATE(score 4/5) — AVAX/USD S25-session-break-short sell_stop 6.10846722 sl6.20006556 tp5.95512298 — paper-graded (spot can't short)
+- **12-04 07:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 1 positions equity $75634.74 · 13s · venue fees $532.54 to date @ 0.02/0.05%
