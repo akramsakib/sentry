@@ -2,18 +2,19 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-04 07:50 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-113,427.89 · equity $75,634.74
+**2026-12-04 16:37 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-109,172.92 · equity $74,626.61
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$532.54 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$535.20 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
-## Orders resting on the book now (4)
+## Orders resting on the book now (5)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| ADA/USD | buy_stop | 0.14056884 | 48997 | $6,887 | $100.00 | 0.1391 | +1.06% | 0 min |
-| BCH/USD | buy_stop | 201.88455 | 28.292 | $5,712 | $75.00 | 199.46 | +1.22% | 0 min |
-| BTC/USD | buy_stop | 51574.078 | 0.121599 | $6,271 | $100.00 | 51121.8 | +0.88% | 0 min |
-| LTC/USD | buy_stop | 39.672631 | 166.961 | $6,624 | $75.00 | 39.34 | +0.85% | 0 min |
+| BTC/USD | buy_stop | 51531.191 | 0.100077 | $5,157 | $75.00 | 51007.8 | +1.03% | 0 min |
+| DOGE/USD | buy_stop | 0.05509153 | 101991 | $5,619 | $75.00 | 0.05472 | +0.68% | 0 min |
+| ETH/USD | buy_stop | 1567.0492 | 3.84771 | $6,030 | $75.00 | 1559.1 | +0.51% | 0 min |
+| ETH/USD | buy_stop | 1567.0492 | 3.84771 | $6,030 | $75.00 | 1559.1 | +0.51% | 0 min |
+| ETH/USD | buy_stop | 1567.0492 | 3.84771 | $6,030 | $75.00 | 1559.1 | +0.51% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
@@ -21,24 +22,24 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| XRP/USD | 5578.33 | 0.9326 | 0.8297 | $-574.01 | 0.92035512 | 0.95060611 | -7.65R |
+| XRP/USD | 5578.33 | 0.9326 | 0.8023 | $-726.86 | 0.92035512 | 0.95060611 | -9.69R |
 
-## Last 12 signals (1072 ever logged)
+## Last 12 signals (1092 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-04 07:50 | AVAX/USD | S25-session-break-short | 4/5 | 6.1084672 | 6.2000656 | 5.955123 | $100.00 | paper-graded (spot cannot short) |
-| 12-04 07:50 | BCH/USD | C-M15-tweezer-bottom | 3/5 | 201.88455 | 199.23363 | 205.86093 | $75.00 | order placed |
-| 12-04 07:50 | LTC/USD | C-M15-tweezer-bottom | 3/5 | 39.672631 | 39.223423 | 40.346442 | $75.00 | order placed |
-| 12-04 07:50 | LTC/USD | C-M15-shooting-star | 3/5 | 39.317369 | 39.766577 | 38.643558 | $75.00 | paper-graded (spot cannot short) |
-| 12-04 07:50 | ADA/USD | C-M15-tweezer-bottom | 4/5 | 0.14056884 | 0.1385279 | 0.14363024 | $100.00 | order placed |
-| 12-04 07:50 | XRP/USD | C-M15-bull-harami | 4/5 | 0.84386356 | 0.83179111 | 0.86197223 | $100.00 | not fired (guard/duplicate) |
-| 12-04 07:50 | XRP/USD | C-M15-tweezer-bottom | 4/5 | 0.84386356 | 0.83179111 | 0.86197223 | $100.00 | not fired (guard/duplicate) |
-| 12-04 07:50 | XRP/USD | S13-ichimoku-short | 3/5 | 0.82995466 | 0.88594067 | 0.79790175 | $75.00 | not fired (guard/duplicate) |
-| 12-04 07:50 | ETH/USD | S25-session-break-short | 4/5 | 1570.0935 | 1598.693 | 1521.5208 | $100.00 | paper-graded (spot cannot short) |
-| 12-04 07:50 | BTC/USD | C-M15-tweezer-bottom | 4/5 | 51574.078 | 50751.704 | 52807.64 | $100.00 | order placed |
-| 12-04 07:50 | BTC/USD | S25-session-break-short | 4/5 | 51509.322 | 52417.257 | 49988.716 | $100.00 | paper-graded (spot cannot short) |
-| 12-04 07:50 | BTC/USD | S13-ichimoku-short | 4/5 | 50669.782 | 55459.335 | 48339.374 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | AVAX/USD | C-H1-evening-star | 4/5 | 6.0018485 | 6.1718786 | 5.7468034 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | AVAX/USD | S13-ichimoku-short | 4/5 | 5.9562728 | 6.1829544 | 5.727668 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | BCH/USD | S13-ichimoku-short | 3/5 | 195.4528 | 205.05439 | 187.97444 | $75.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | LTC/USD | S13-ichimoku-short | 4/5 | 38.595685 | 40.23863 | 37.306711 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | LINK/USD | C-H1-evening-star | 5/5 | 8.3790828 | 8.5907929 | 8.0615177 | $125.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | LINK/USD | S13-ichimoku-short | 4/5 | 8.2841242 | 8.6167515 | 7.9988224 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | ADA/USD | C-H1-evening-star | 5/5 | 0.13703467 | 0.14096331 | 0.13114172 | $125.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | ADA/USD | S13-ichimoku-short | 4/5 | 0.13590201 | 0.14034598 | 0.13046284 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | DOGE/USD | C-M15-tweezer-bottom | 3/5 | 0.05509153 | 0.05435617 | 0.05619457 | $75.00 | order placed |
+| 12-04 16:37 | DOGE/USD | C-H1-tweezer-top | 4/5 | 0.05525847 | 0.05679383 | 0.05295543 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | SOL/USD | S13-ichimoku-short | 4/5 | 63.99311 | 67.46878 | 61.302279 | $100.00 | paper-graded (spot cannot short) |
+| 12-04 16:37 | SOL/USD | S11-dc20-short | 4/5 | 65.14874 | 66.06756 | 62.392279 | $100.00 | paper-graded (spot cannot short) |
 
 ## Accuracy so far
 
@@ -46,7 +47,7 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 4 new order(s), 10 symbols scanned
+## This cycle: 5 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
