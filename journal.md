@@ -1986,3 +1986,12 @@
 - **12-05 13:50 UTC** CANDIDATE(score 3/5) — BCH/USD S18-rsi2-short sell_limit 154.2 sl160.76116043 tp145.99854946 — paper-graded (spot can't short)
 - **12-05 13:50 UTC** ORDER BOOKED — BCH/USD C-H1-homing-pigeon (score 3/5) stop buy_stop qty 10.801202 @ 165.07676337 sl158.13309158 tp175.49227106 · risk $75.00 · fees ~$1.75 (0.02R)
 - **12-05 13:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 2 positions equity $43879.46 · 10s · venue fees $547.24 to date @ 0.02/0.05%
+- **12-05 21:42 UTC** EXPIRED — LTC/USD S18-ma-revert-long: entry trigger rested 7.9 h (>6 h), setup no longer valid
+- **12-05 21:42 UTC** EXPIRED — BCH/USD C-H1-homing-pigeon: entry trigger rested 7.9 h (>6 h), setup no longer valid
+- **12-05 21:42 UTC** CANDIDATE(score 4/5) — DOGE/USD S18-rsi2-short sell_limit 0.04476 sl0.04658027 tp0.04248467 — paper-graded (spot can't short)
+- **12-05 21:42 UTC** RE-ANCHORED — DOGE/USD C-M15-morning-star: trigger 0.04456169 is already through the tape 0.04476 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-05 21:42 UTC** ORDER BOOKED — DOGE/USD C-M15-morning-star (score 4/5) stop buy_stop qty 86264.902262 @ 0.04476 sl0.04360078 tp0.04600305 · risk $100.00 · fees ~$3.81 (0.04R)
+- **12-05 21:42 UTC** RE-ANCHORED — DOGE/USD C-M15-three-inside-up: trigger 0.04456169 is already through the tape 0.04476 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-05 21:42 UTC** ORDER BOOKED — DOGE/USD C-M15-three-inside-up (score 4/5) stop buy_stop qty 86264.902262 @ 0.04476 sl0.04360078 tp0.04600305 · risk $100.00 · fees ~$3.81 (0.04R)
+- **12-05 21:42 UTC** ORDER BOOKED — ADA/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 31030.587885 @ 0.12197628 sl0.11955931 tp0.12560172 · risk $75.00 · fees ~$3.75 (0.05R)
+- **12-05 21:42 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 3 new · 3 pendings · 2 positions equity $49886.08 · 10s · venue fees $553.00 to date @ 0.02/0.05%
