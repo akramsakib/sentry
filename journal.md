@@ -1971,3 +1971,18 @@
 - **12-05 04:42 UTC** NOTE — AVAX/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-05 04:42 UTC** NOTE — AVAX/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
 - **12-05 04:42 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $52917.77 · 10s · venue fees $545.44 to date @ 0.02/0.05%
+- **12-05 13:50 UTC** EXPIRED — XRP/USD C-H1-tweezer-bottom: entry trigger rested 9.1 h (>6 h), setup no longer valid
+- **12-05 13:50 UTC** EXPIRED — SOL/USD C-H1-tweezer-bottom: entry trigger rested 9.1 h (>6 h), setup no longer valid
+- **12-05 13:50 UTC** EXPIRED — SOL/USD C-M15-tweezer-bottom: entry trigger rested 9.1 h (>6 h), setup no longer valid
+- **12-05 13:50 UTC** EXPIRED — DOGE/USD S18-ma-revert-long: entry trigger rested 9.1 h (>6 h), setup no longer valid
+- **12-05 13:50 UTC** EXIT BTC/USD: price crossed stop 43432.58779429 (cur 42114.88) — market close
+- **12-05 13:50 UTC** EXIT ETH/USD: price crossed stop 1312.51707026 (cur 1291.04) — market close
+- **12-05 13:50 UTC** SKIP — ETH/USD S18-ma-revert-long: already have pending/position in play
+- **12-05 13:50 UTC** SKIP — ETH/USD C-H1-bear-engulfing: already have pending/position in play
+- **12-05 13:50 UTC** SKIP — ETH/USD C-H1-three-outside-down: already have pending/position in play
+- **12-05 13:50 UTC** CANDIDATE(score 4/5) — XRP/USD S13-ichimoku-short sell_stop 0.71638434 sl0.74673133 tp0.66970361 — paper-graded (spot can't short)
+- **12-05 13:50 UTC** CANDIDATE(score 4/5) — LINK/USD S18-rsi2-short sell_limit 7.124 sl7.39140475 tp6.78974406 — paper-graded (spot can't short)
+- **12-05 13:50 UTC** ORDER BOOKED — LTC/USD S18-ma-revert-long (score 3/5) limit buy_limit qty 74.942107 @ 32.1 sl31.0992275 tp34.73563635 · risk $75.00 · fees ~$2.37 (0.03R)
+- **12-05 13:50 UTC** CANDIDATE(score 3/5) — BCH/USD S18-rsi2-short sell_limit 154.2 sl160.76116043 tp145.99854946 — paper-graded (spot can't short)
+- **12-05 13:50 UTC** ORDER BOOKED — BCH/USD C-H1-homing-pigeon (score 3/5) stop buy_stop qty 10.801202 @ 165.07676337 sl158.13309158 tp175.49227106 · risk $75.00 · fees ~$1.75 (0.02R)
+- **12-05 13:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 2 positions equity $43879.46 · 10s · venue fees $547.24 to date @ 0.02/0.05%
