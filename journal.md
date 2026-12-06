@@ -2009,3 +2009,31 @@
 - **12-06 02:48 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-tweezer-top sell_stop 159.57868936 sl162.3432766 tp155.4318085 — paper-graded (spot can't short)
 - **12-06 02:48 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-bear-harami sell_stop 159.57868936 sl162.3432766 tp155.4318085 — paper-graded (spot can't short)
 - **12-06 02:48 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 4 positions equity $51544.87 · 9s · venue fees $553.00 to date @ 0.02/0.05%
+- **12-06 10:58 UTC** BE +1R: ADA/USD stop -> entry 0.12197628
+- **12-06 10:58 UTC** BE +1R: DOGE/USD stop -> entry 0.04476
+- **12-06 10:58 UTC** SKIP — BTC/USD S4-band-fade-short: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — BTC/USD C-H1-bear-harami: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — BTC/USD C-M15-shooting-star: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — BTC/USD C-M15-gravestone: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — ETH/USD S23-upthrust-short: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — ETH/USD C-M15-shooting-star: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — ADA/USD S23-upthrust-short: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — ADA/USD C-M15-marubozu: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — ADA/USD C-M15-bull-engulfing: already have pending/position in play
+- **12-06 10:58 UTC** SKIP — ADA/USD C-M15-three-outside-up: already have pending/position in play
+- **12-06 10:58 UTC** ORDER BOOKED — LINK/USD S22-rsi-bull-div (score 3/5) stop buy_stop qty 376.180643 @ 7.48853494 sl7.28916264 tp7.7875934 · risk $75.00 · fees ~$2.78 (0.04R)
+- **12-06 10:58 UTC** CANDIDATE(score 4/5) — LINK/USD C-H1-shooting-star sell_stop 7.32546506 sl7.43583736 tp7.1599066 — paper-graded (spot can't short)
+- **12-06 10:58 UTC** CANDIDATE(score 4/5) — LINK/USD C-H1-bear-engulfing sell_stop 7.32546506 sl7.43583736 tp7.1599066 — paper-graded (spot can't short)
+- **12-06 10:58 UTC** CANDIDATE(score 4/5) — LINK/USD C-H1-tweezer-top sell_stop 7.32546506 sl7.43583736 tp7.1599066 — paper-graded (spot can't short)
+- **12-06 10:58 UTC** CANDIDATE(score 4/5) — LINK/USD C-H1-three-outside-down sell_stop 7.32546506 sl7.43583736 tp7.1599066 — paper-graded (spot can't short)
+- **12-06 10:58 UTC** RE-ANCHORED — LTC/USD C-H1-tweezer-bottom: trigger 32.94681014 is already through the tape 33.16 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-06 10:58 UTC** ORDER BOOKED — LTC/USD C-H1-tweezer-bottom (score 3/5) stop buy_stop qty 100.398201 @ 33.16 sl32.41297466 tp33.74756334 · risk $75.00 · fees ~$3.29 (0.04R)
+- **12-06 10:58 UTC** NOTE — LTC/USD C-H1-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-06 10:58 UTC** NOTE — LTC/USD C-M15-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-06 10:58 UTC** CANDIDATE(score 4/5) — BCH/USD S4-band-fade-short sell_limit 169.35511231 sl175.08726477 tp159.2995 — paper-graded (spot can't short)
+- **12-06 10:58 UTC** NOTE — BCH/USD S11-dc20-long: soft cap on open items (6) — advisory, skipping
+- **12-06 10:58 UTC** NOTE — BCH/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-06 10:58 UTC** NOTE — BCH/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-06 10:58 UTC** NOTE — BCH/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-06 10:58 UTC** NOTE — BCH/USD C-M15-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-06 10:58 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $55574.34 · 9s · venue fees $553.00 to date @ 0.02/0.05%
