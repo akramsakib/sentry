@@ -1995,3 +1995,17 @@
 - **12-05 21:42 UTC** ORDER BOOKED — DOGE/USD C-M15-three-inside-up (score 4/5) stop buy_stop qty 86264.902262 @ 0.04476 sl0.04360078 tp0.04600305 · risk $100.00 · fees ~$3.81 (0.04R)
 - **12-05 21:42 UTC** ORDER BOOKED — ADA/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 31030.587885 @ 0.12197628 sl0.11955931 tp0.12560172 · risk $75.00 · fees ~$3.75 (0.05R)
 - **12-05 21:42 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 3 new · 3 pendings · 2 positions equity $49886.08 · 10s · venue fees $553.00 to date @ 0.02/0.05%
+- **12-06 02:48 UTC** FILL — DOGE/USD C-M15-morning-star 86264.90226186556@0.04476 sl0.04360078 tp0.04600305
+- **12-06 02:48 UTC** FILL — DOGE/USD C-M15-three-inside-up 86264.90226186556@0.04476 sl0.04360078 tp0.04600305
+- **12-06 02:48 UTC** FILL — ADA/USD C-M15-tweezer-bottom 31030.58788483095@0.12197628 sl0.11955931 tp0.12560172
+- **12-06 02:48 UTC** SKIP — BTC/USD S18-rsi2-short: already have pending/position in play
+- **12-06 02:48 UTC** SKIP — BTC/USD C-M15-bear-harami: already have pending/position in play
+- **12-06 02:48 UTC** CANDIDATE(score 4/5) — XRP/USD C-H1-shooting-star sell_stop 0.73348802 sl0.74682995 tp0.71347513 — paper-graded (spot can't short)
+- **12-06 02:48 UTC** SKIP — ADA/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-06 02:48 UTC** CANDIDATE(score 4/5) — LTC/USD S13-ichimoku-short sell_stop 32.50152117 sl33.13695767 tp30.74564378 — paper-graded (spot can't short)
+- **12-06 02:48 UTC** CANDIDATE(score 3/5) — LTC/USD C-H1-shooting-star sell_stop 32.10434744 sl32.82413139 tp31.02467153 — paper-graded (spot can't short)
+- **12-06 02:48 UTC** CANDIDATE(score 3/5) — LTC/USD C-H1-gravestone sell_stop 32.10434744 sl32.82413139 tp31.02467153 — paper-graded (spot can't short)
+- **12-06 02:48 UTC** CANDIDATE(score 3/5) — LTC/USD C-H1-bear-harami sell_stop 32.10434744 sl32.82413139 tp31.02467153 — paper-graded (spot can't short)
+- **12-06 02:48 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-tweezer-top sell_stop 159.57868936 sl162.3432766 tp155.4318085 — paper-graded (spot can't short)
+- **12-06 02:48 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-bear-harami sell_stop 159.57868936 sl162.3432766 tp155.4318085 — paper-graded (spot can't short)
+- **12-06 02:48 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 4 positions equity $51544.87 · 9s · venue fees $553.00 to date @ 0.02/0.05%
