@@ -2078,3 +2078,31 @@
 - **12-07 01:10 UTC** NOTE — BCH/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
 - **12-07 01:10 UTC** NOTE — BCH/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
 - **12-07 01:10 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $59833.15 · 8s · venue fees $556.07 to date @ 0.02/0.05%
+- **12-07 09:49 UTC** EXPIRED — XRP/USD S18-rsi2-long: entry trigger rested 8.6 h (>6 h), setup no longer valid
+- **12-07 09:49 UTC** EXPIRED — XRP/USD C-H1-tweezer-bottom: entry trigger rested 8.6 h (>6 h), setup no longer valid
+- **12-07 09:49 UTC** SKIP — BTC/USD S22-rsi-bear-div: already have pending/position in play
+- **12-07 09:49 UTC** SKIP — BTC/USD C-H1-tweezer-top: already have pending/position in play
+- **12-07 09:49 UTC** SKIP — BTC/USD C-M15-tweezer-top: already have pending/position in play
+- **12-07 09:49 UTC** SKIP — ETH/USD S18-rsi2-long: already have pending/position in play
+- **12-07 09:49 UTC** SKIP — ETH/USD S13-ichimoku-long: already have pending/position in play
+- **12-07 09:49 UTC** SKIP — ETH/USD C-H1-tweezer-top: already have pending/position in play
+- **12-07 09:49 UTC** CANDIDATE(score 4/5) — XRP/USD S4-band-fade-short sell_limit 0.79681642 sl0.81792261 tp0.77732 — paper-graded (spot can't short)
+- **12-07 09:49 UTC** CANDIDATE(score 3/5) — XRP/USD S18-ma-revert-short sell_limit 0.8104 sl0.82293768 tp0.7766679 — paper-graded (spot can't short)
+- **12-07 09:49 UTC** ORDER BOOKED — XRP/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 1569.301943 @ 0.81228065 sl0.7644887 tp0.8379829 · risk $75.00 · fees ~$1.24 (0.02R)
+- **12-07 09:49 UTC** CANDIDATE(score 4/5) — XRP/USD S23-upthrust-short sell_stop 0.78724623 sl0.80193442 tp0.7649989 — paper-graded (spot can't short)
+- **12-07 09:49 UTC** CANDIDATE(score 3/5) — XRP/USD C-H1-shooting-star sell_stop 0.78724623 sl0.80193442 tp0.76521395 — paper-graded (spot can't short)
+- **12-07 09:49 UTC** CANDIDATE(score 3/5) — XRP/USD C-H1-tweezer-top sell_stop 0.78724623 sl0.80193442 tp0.76521395 — paper-graded (spot can't short)
+- **12-07 09:49 UTC** ORDER BOOKED — SOL/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 29.492666 @ 62.87266837 sl60.32966327 tp64.95913604 · risk $75.00 · fees ~$1.82 (0.02R)
+- **12-07 09:49 UTC** SKIP — DOGE/USD C-M15-tweezer-top: already have pending/position in play
+- **12-07 09:49 UTC** SKIP — ADA/USD S13-ichimoku-long: already have pending/position in play
+- **12-07 09:49 UTC** SKIP — ADA/USD S21-pivot-S1-short: already have pending/position in play
+- **12-07 09:49 UTC** NOTE — LINK/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
+- **12-07 09:49 UTC** NOTE — LINK/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-07 09:49 UTC** CANDIDATE(score 4/5) — LINK/USD C-M15-tweezer-top sell_stop 7.70999291 sl7.78451772 tp7.59820569 — paper-graded (spot can't short)
+- **12-07 09:49 UTC** NOTE — LTC/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
+- **12-07 09:49 UTC** NOTE — BCH/USD C-M15-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-07 09:49 UTC** NOTE — BCH/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-07 09:49 UTC** NOTE — AVAX/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
+- **12-07 09:49 UTC** NOTE — AVAX/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-07 09:49 UTC** CANDIDATE(score 4/5) — AVAX/USD S21-pivot-S1-short sell_stop 5.82440377 sl6.107 tp5.282 — paper-graded (spot can't short)
+- **12-07 09:49 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $68104.80 · 13s · venue fees $558.38 to date @ 0.02/0.05%
