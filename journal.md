@@ -2106,3 +2106,22 @@
 - **12-07 09:49 UTC** NOTE — AVAX/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
 - **12-07 09:49 UTC** CANDIDATE(score 4/5) — AVAX/USD S21-pivot-S1-short sell_stop 5.82440377 sl6.107 tp5.282 — paper-graded (spot can't short)
 - **12-07 09:49 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $68104.80 · 13s · venue fees $558.38 to date @ 0.02/0.05%
+- **12-07 23:24 UTC** EXPIRED — XRP/USD S13-ichimoku-long: entry trigger rested 13.6 h (>6 h), setup no longer valid
+- **12-07 23:24 UTC** EXPIRED — SOL/USD S13-ichimoku-long: entry trigger rested 13.6 h (>6 h), setup no longer valid
+- **12-07 23:24 UTC** SKIP — ETH/USD C-H1-bear-engulfing: already have pending/position in play
+- **12-07 23:24 UTC** SKIP — ETH/USD C-H1-three-outside-down: already have pending/position in play
+- **12-07 23:24 UTC** CANDIDATE(score 4/5) — SOL/USD C-M15-tweezer-top sell_stop 59.01805598 sl59.72986004 tp57.9503499 — paper-graded (spot can't short)
+- **12-07 23:24 UTC** SKIP — DOGE/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-07 23:24 UTC** SKIP — ADA/USD C-M15-bear-engulfing: already have pending/position in play
+- **12-07 23:24 UTC** SKIP — ADA/USD C-M15-tweezer-top: already have pending/position in play
+- **12-07 23:24 UTC** ORDER BOOKED — LINK/USD C-H1-tweezer-bottom (score 3/5) stop buy_stop qty 867.950477 @ 7.50583156 sl7.4194211 tp7.63544725 · risk $75.00 · fees ~$6.48 (0.09R)
+- **12-07 23:24 UTC** CANDIDATE(score 5/5) — LINK/USD C-M15-bear-engulfing sell_stop 7.43616844 sl7.5145789 tp7.31855275 — paper-graded (spot can't short)
+- **12-07 23:24 UTC** CANDIDATE(score 5/5) — LINK/USD C-M15-three-outside-down sell_stop 7.43616844 sl7.5145789 tp7.31855275 — paper-graded (spot can't short)
+- **12-07 23:24 UTC** RE-ANCHORED — LTC/USD C-H1-morning-star: trigger 35.12096118 is already through the tape 35.33 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-07 23:24 UTC** ORDER BOOKED — LTC/USD C-H1-morning-star (score 3/5) stop buy_stop qty 95.249834 @ 35.33 sl34.54259705 tp35.98850738 · risk $75.00 · fees ~$3.33 (0.04R)
+- **12-07 23:24 UTC** NOTE — LTC/USD C-H1-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-07 23:24 UTC** CANDIDATE(score 4/5) — BCH/USD S22-rsi-bear-div sell_stop 185.84523048 sl189.73692381 tp180.00769048 — paper-graded (spot can't short)
+- **12-07 23:24 UTC** CANDIDATE(score 4/5) — AVAX/USD S22-rsi-bear-div sell_stop 5.61552681 sl5.67018298 tp5.53354255 — paper-graded (spot can't short)
+- **12-07 23:24 UTC** CANDIDATE(score 5/5) — AVAX/USD C-M15-tweezer-top sell_stop 5.61552681 sl5.66618298 tp5.53954255 — paper-graded (spot can't short)
+- **12-07 23:24 UTC** CANDIDATE(score 5/5) — AVAX/USD C-M15-three-inside-down sell_stop 5.61552681 sl5.66618298 tp5.53954255 — paper-graded (spot can't short)
+- **12-07 23:24 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $64538.19 · 13s · venue fees $558.38 to date @ 0.02/0.05%
