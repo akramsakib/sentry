@@ -2125,3 +2125,15 @@
 - **12-07 23:24 UTC** CANDIDATE(score 5/5) — AVAX/USD C-M15-tweezer-top sell_stop 5.61552681 sl5.66618298 tp5.53954255 — paper-graded (spot can't short)
 - **12-07 23:24 UTC** CANDIDATE(score 5/5) — AVAX/USD C-M15-three-inside-down sell_stop 5.61552681 sl5.66618298 tp5.53954255 — paper-graded (spot can't short)
 - **12-07 23:24 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $64538.19 · 13s · venue fees $558.38 to date @ 0.02/0.05%
+- **12-08 08:25 UTC** EXPIRED — LINK/USD C-H1-tweezer-bottom: entry trigger rested 9.0 h (>6 h), setup no longer valid
+- **12-08 08:25 UTC** EXPIRED — LTC/USD C-H1-morning-star: entry trigger rested 9.0 h (>6 h), setup no longer valid
+- **12-08 08:25 UTC** SKIP — ETH/USD C-M15-morning-star: already have pending/position in play
+- **12-08 08:25 UTC** CANDIDATE(score 4/5) — SOL/USD C-H1-tweezer-top sell_stop 59.62346065 sl60.27134837 tp58.65162907 — paper-graded (spot can't short)
+- **12-08 08:25 UTC** CANDIDATE(score 4/5) — SOL/USD C-H1-bear-harami sell_stop 59.62346065 sl60.27134837 tp58.65162907 — paper-graded (spot can't short)
+- **12-08 08:25 UTC** SKIP — DOGE/USD C-M15-shooting-star: already have pending/position in play
+- **12-08 08:25 UTC** SKIP — ADA/USD C-H1-shooting-star: already have pending/position in play
+- **12-08 08:25 UTC** SKIP — ADA/USD C-H1-tweezer-top: already have pending/position in play
+- **12-08 08:25 UTC** ORDER BOOKED — LTC/USD S18-rsi2-long (score 4/5) limit buy_limit qty 177.716577 @ 35.53 sl34.96730629 tp36.23336714 · risk $100.00 · fees ~$6.26 (0.06R)
+- **12-08 08:25 UTC** ORDER BOOKED — LTC/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 160.940704 @ 35.60033671 sl35.13432657 tp36.56160514 · risk $75.00 · fees ~$5.69 (0.08R)
+- **12-08 08:25 UTC** NOTE — BCH/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
+- **12-08 08:25 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $62986.95 · 8s · venue fees $560.06 to date @ 0.02/0.05%
