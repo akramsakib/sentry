@@ -2137,3 +2137,17 @@
 - **12-08 08:25 UTC** ORDER BOOKED — LTC/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 160.940704 @ 35.60033671 sl35.13432657 tp36.56160514 · risk $75.00 · fees ~$5.69 (0.08R)
 - **12-08 08:25 UTC** NOTE — BCH/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
 - **12-08 08:25 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $62986.95 · 8s · venue fees $560.06 to date @ 0.02/0.05%
+- **12-08 20:42 UTC** EXPIRED — LTC/USD S18-rsi2-long: entry trigger rested 12.3 h (>6 h), setup no longer valid
+- **12-08 20:42 UTC** EXPIRED — LTC/USD S13-ichimoku-long: entry trigger rested 12.3 h (>6 h), setup no longer valid
+- **12-08 20:42 UTC** SKIP — ETH/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-08 20:42 UTC** SKIP — ETH/USD C-M15-three-outside-up: already have pending/position in play
+- **12-08 20:42 UTC** ORDER BOOKED — XRP/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 17258.042248 @ 0.7949986 sl0.7906528 tp0.81411277 · risk $75.00 · fees ~$13.68 (0.18R)
+- **12-08 20:42 UTC** CANDIDATE(score 4/5) — XRP/USD C-H1-shooting-star sell_stop 0.7933676 sl0.807631 tp0.77197251 — paper-graded (spot can't short)
+- **12-08 20:42 UTC** ORDER BOOKED — SOL/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 114.926687 @ 60.37073998 sl59.71815004 tp61.34962489 · risk $75.00 · fees ~$6.90 (0.09R)
+- **12-08 20:42 UTC** SKIP — ADA/USD S23-upthrust-short: already have pending/position in play
+- **12-08 20:42 UTC** SKIP — ADA/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-08 20:42 UTC** NOTE — LINK/USD C-M15-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-08 20:42 UTC** NOTE — LINK/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-08 20:42 UTC** NOTE — BCH/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-08 20:42 UTC** NOTE — AVAX/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-08 20:42 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $63761.72 · 8s · venue fees $563.20 to date @ 0.02/0.05%
