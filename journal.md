@@ -2151,3 +2151,42 @@
 - **12-08 20:42 UTC** NOTE — BCH/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-08 20:42 UTC** NOTE — AVAX/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-08 20:42 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $63761.72 · 8s · venue fees $563.20 to date @ 0.02/0.05%
+- **12-09 05:08 UTC** EXPIRED — XRP/USD S13-ichimoku-long: entry trigger rested 8.4 h (>6 h), setup no longer valid
+- **12-09 05:08 UTC** EXPIRED — SOL/USD C-M15-tweezer-bottom: entry trigger rested 8.4 h (>6 h), setup no longer valid
+- **12-09 05:08 UTC** SKIP — BTC/USD S13-ichimoku-long: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — BTC/USD C-M15-marubozu: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ETH/USD S13-ichimoku-short: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ETH/USD S23-spring-long: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ETH/USD C-M15-marubozu: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ETH/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-09 05:08 UTC** CANDIDATE(score 4/5) — XRP/USD S13-ichimoku-short sell_stop 0.78590668 sl0.79493664 tp0.76959795 — paper-graded (spot can't short)
+- **12-09 05:08 UTC** CANDIDATE(score 4/5) — SOL/USD S13-ichimoku-short sell_stop 59.32622775 sl60.02754451 tp57.90800696 — paper-graded (spot can't short)
+- **12-09 05:08 UTC** ORDER BOOKED — SOL/USD C-H1-tweezer-bottom (score 4/5) stop buy_stop qty 93.271814 @ 59.7391815 sl58.66704625 tp61.34738439 · risk $100.00 · fees ~$5.52 (0.06R)
+- **12-09 05:08 UTC** ORDER BOOKED — SOL/USD C-M15-tweezer-bottom (score 4/5) stop buy_stop qty 221.172757 @ 59.6391815 sl59.18704625 tp60.31738439 · risk $100.00 · fees ~$13.14 (0.13R)
+- **12-09 05:08 UTC** NOTE — SOL/USD C-M15-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** SKIP — DOGE/USD S13-ichimoku-short: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — DOGE/USD S23-spring-long: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — DOGE/USD C-M15-marubozu: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — DOGE/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — DOGE/USD C-M15-three-outside-up: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ADA/USD S13-ichimoku-short: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ADA/USD S23-spring-long: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ADA/USD C-M15-marubozu: already have pending/position in play
+- **12-09 05:08 UTC** SKIP — ADA/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-09 05:08 UTC** CANDIDATE(score 4/5) — LINK/USD S13-ichimoku-short sell_stop 7.15981439 sl7.36687122 tp7.00694439 — paper-graded (spot can't short)
+- **12-09 05:08 UTC** NOTE — LINK/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — LINK/USD C-M15-marubozu: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — LINK/USD C-M15-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — LINK/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — LINK/USD C-M15-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** CANDIDATE(score 4/5) — LTC/USD S10-ma-cross-short sell_stop 34.44894963 sl34.94630222 tp33.66739557 — paper-graded (spot can't short)
+- **12-09 05:08 UTC** CANDIDATE(score 4/5) — LTC/USD S13-ichimoku-short sell_stop 34.46671222 sl35.31157555 tp33.73844594 — paper-graded (spot can't short)
+- **12-09 05:08 UTC** NOTE — LTC/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — BCH/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — BCH/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — BCH/USD C-H1-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** CANDIDATE(score 4/5) — AVAX/USD S13-ichimoku-short sell_stop 5.64403813 sl5.71792375 tp5.53522587 — paper-graded (spot can't short)
+- **12-09 05:08 UTC** NOTE — AVAX/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — AVAX/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** NOTE — AVAX/USD C-M15-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-09 05:08 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $61363.89 · 9s · venue fees $567.42 to date @ 0.02/0.05%
