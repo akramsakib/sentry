@@ -2214,3 +2214,32 @@
 - **12-09 18:53 UTC** NOTE — AVAX/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
 - **12-09 18:53 UTC** NOTE — AVAX/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
 - **12-09 18:53 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $72895.76 · 10s · venue fees $580.73 to date @ 0.02/0.05%
+- **12-10 08:02 UTC** EXPIRED — SOL/USD S13-ichimoku-long: entry trigger rested 13.2 h (>6 h), setup no longer valid
+- **12-10 08:02 UTC** EXPIRED — LINK/USD S13-ichimoku-long: entry trigger rested 13.2 h (>6 h), setup no longer valid
+- **12-10 08:02 UTC** SKIP — BTC/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — BTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — ETH/USD C-H1-marubozu: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — ETH/USD C-H1-three-inside-up: already have pending/position in play
+- **12-10 08:02 UTC** ORDER BOOKED — XRP/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 8406.036206 @ 0.81425739 sl0.80533523 tp0.83417499 · risk $75.00 · fees ~$6.81 (0.09R)
+- **12-10 08:02 UTC** ORDER BOOKED — XRP/USD C-H1-three-outside-up (score 4/5) stop buy_stop qty 10416.048214 @ 0.81817159 sl0.80857102 tp0.83257244 · risk $100.00 · fees ~$8.47 (0.09R)
+- **12-10 08:02 UTC** NOTE — SOL/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — SOL/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** SKIP — DOGE/USD C-H1-marubozu: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — DOGE/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — DOGE/USD C-H1-three-outside-up: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — DOGE/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — ADA/USD C-H1-marubozu: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — ADA/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — ADA/USD C-H1-three-outside-up: already have pending/position in play
+- **12-10 08:02 UTC** SKIP — ADA/USD C-M15-morning-star: already have pending/position in play
+- **12-10 08:02 UTC** NOTE — LINK/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — LINK/USD C-H1-marubozu: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — LINK/USD C-H1-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — LINK/USD C-H1-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — LTC/USD C-H1-marubozu: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — LTC/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — AVAX/USD C-H1-marubozu: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — AVAX/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** NOTE — AVAX/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-10 08:02 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $66958.45 · 12s · venue fees $581.70 to date @ 0.02/0.05%
