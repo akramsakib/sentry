@@ -2282,3 +2282,41 @@
 - **12-11 01:28 UTC** CANDIDATE(score 4/5) — AVAX/USD S13-ichimoku-short sell_stop 5.6327285 sl5.693043 tp5.49235131 — paper-graded (spot can't short)
 - **12-11 01:28 UTC** NOTE — AVAX/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
 - **12-11 01:28 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $60912.82 · 10s · venue fees $606.56 to date @ 0.02/0.05%
+- **12-11 16:58 UTC** EXPIRED — XRP/USD S23-spring-long: entry trigger rested 15.5 h (>6 h), setup no longer valid
+- **12-11 16:58 UTC** EXPIRED — XRP/USD C-M15-marubozu: entry trigger rested 15.5 h (>6 h), setup no longer valid
+- **12-11 16:58 UTC** EXPIRED — SOL/USD S23-spring-long: entry trigger rested 15.5 h (>6 h), setup no longer valid
+- **12-11 16:58 UTC** EXPIRED — SOL/USD C-M15-marubozu: entry trigger rested 15.5 h (>6 h), setup no longer valid
+- **12-11 16:58 UTC** SKIP — BTC/USD S1-pullback-short: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — BTC/USD S11-dc20-short: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — BTC/USD S11-dc55-short: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — BTC/USD S3-momentum-short: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — ETH/USD S11-dc20-short: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — ETH/USD S11-dc55-short: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — ETH/USD S21-pivot-S1-short: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — ETH/USD C-H1-marubozu: already have pending/position in play
+- **12-11 16:58 UTC** SKIP — ETH/USD C-M15-shooting-star: already have pending/position in play
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — XRP/USD S11-dc20-short sell_stop 0.76763795 sl0.77367228 tp0.74953496 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — XRP/USD S11-dc55-short sell_stop 0.76763795 sl0.77367228 tp0.74953496 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — XRP/USD S3-momentum-short sell_stop 0.75953795 sl0.77412409 tp0.73122772 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — XRP/USD C-H1-three-crows sell_stop 0.75953795 sl0.77455512 tp0.73701221 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — SOL/USD S2-breakdown-short sell_stop 56.33544549 sl57.76455451 tp54.19178196 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — SOL/USD S11-dc20-short sell_stop 56.4461782 sl56.96293083 tp54.8959203 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — SOL/USD S11-dc55-short sell_stop 56.4461782 sl56.96293083 tp54.8959203 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — SOL/USD S3-momentum-short sell_stop 55.8861782 sl57.37764361 tp52.97706917 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — DOGE/USD S11-dc20-short sell_stop 0.04652277 sl0.04692338 tp0.04532094 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — DOGE/USD S11-dc55-short sell_stop 0.04652277 sl0.04692338 tp0.04532094 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — DOGE/USD C-M15-shooting-star sell_stop 0.04654277 sl0.04707308 tp0.04574731 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — DOGE/USD C-M15-gravestone sell_stop 0.04654277 sl0.04707308 tp0.04574731 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — ADA/USD S11-dc20-short sell_stop 0.12294816 sl0.12401106 tp0.11975943 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — ADA/USD S11-dc55-short sell_stop 0.12294816 sl0.12401106 tp0.11975943 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — LINK/USD S11-dc55-short sell_stop 6.95415792 sl7.01605246 tp6.7684743 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 5/5) — LINK/USD C-H1-marubozu sell_stop 6.90415792 sl7.06710519 tp6.65973702 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 3/5) — LTC/USD S18-ma-revert-short sell_limit 38.71 sl39.34809356 tp36.65367344 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — BCH/USD S21-pivot-S1-short sell_stop 183.37874825 sl188.45333333 tp173.85333333 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** ORDER BOOKED — BCH/USD C-M15-bull-engulfing (score 4/5) stop buy_stop qty 43.145954 @ 184.90791841 sl182.59020397 tp188.38449007 · risk $100.00 · fees ~$7.93 (0.08R)
+- **12-11 16:58 UTC** ORDER BOOKED — BCH/USD C-M15-tweezer-bottom (score 4/5) stop buy_stop qty 43.145954 @ 184.90791841 sl182.59020397 tp188.38449007 · risk $100.00 · fees ~$7.93 (0.08R)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — AVAX/USD S21-pivot-S1-short sell_stop 5.66076172 sl5.80566667 tp5.39066667 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — AVAX/USD S22-rsi-bear-div sell_stop 5.60742838 sl5.68242904 tp5.49492739 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 5/5) — AVAX/USD C-H1-marubozu sell_stop 5.51842838 sl5.63642904 tp5.34142739 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-evening-star sell_stop 5.60742838 sl5.66442904 tp5.52192739 — paper-graded (spot can't short)
+- **12-11 16:58 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 2 positions equity $59575.42 · 10s · venue fees $614.54 to date @ 0.02/0.05%
