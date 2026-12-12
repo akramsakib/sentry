@@ -2320,3 +2320,23 @@
 - **12-11 16:58 UTC** CANDIDATE(score 5/5) — AVAX/USD C-H1-marubozu sell_stop 5.51842838 sl5.63642904 tp5.34142739 — paper-graded (spot can't short)
 - **12-11 16:58 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-evening-star sell_stop 5.60742838 sl5.66442904 tp5.52192739 — paper-graded (spot can't short)
 - **12-11 16:58 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 2 positions equity $59575.42 · 10s · venue fees $614.54 to date @ 0.02/0.05%
+- **12-12 08:38 UTC** EXPIRED — BCH/USD C-M15-bull-engulfing: entry trigger rested 15.7 h (>6 h), setup no longer valid
+- **12-12 08:38 UTC** EXPIRED — BCH/USD C-M15-tweezer-bottom: entry trigger rested 15.7 h (>6 h), setup no longer valid
+- **12-12 08:38 UTC** SKIP — BTC/USD S13-ichimoku-long: already have pending/position in play
+- **12-12 08:38 UTC** SKIP — BTC/USD S21-pivot-S1-short: already have pending/position in play
+- **12-12 08:38 UTC** SKIP — BTC/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-12 08:38 UTC** SKIP — BTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-12 08:38 UTC** SKIP — ETH/USD S13-ichimoku-long: already have pending/position in play
+- **12-12 08:38 UTC** SKIP — ETH/USD C-H1-three-outside-up: already have pending/position in play
+- **12-12 08:38 UTC** ORDER BOOKED — DOGE/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 77939.892755 @ 0.04777076 sl0.04680848 tp0.04860112 · risk $75.00 · fees ~$3.69 (0.05R)
+- **12-12 08:38 UTC** ORDER BOOKED — DOGE/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 275968.649961 @ 0.04775051 sl0.04747874 tp0.04815816 · risk $75.00 · fees ~$13.14 (0.17R)
+- **12-12 08:38 UTC** CANDIDATE(score 4/5) — ADA/USD C-M15-evening-star sell_stop 0.12519171 sl0.12587074 tp0.12417316 — paper-graded (spot can't short)
+- **12-12 08:38 UTC** ORDER BOOKED — LINK/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 413.068564 @ 7.25685597 sl7.07528805 tp7.3915543 · risk $75.00 · fees ~$2.96 (0.04R)
+- **12-12 08:38 UTC** CANDIDATE(score 4/5) — LINK/USD S22-rsi-bear-div sell_stop 7.23842935 sl7.30642662 tp7.13643344 — paper-graded (spot can't short)
+- **12-12 08:38 UTC** ORDER BOOKED — LINK/USD C-H1-tweezer-bottom (score 3/5) stop buy_stop qty 1071.470359 @ 7.29657065 sl7.22657338 tp7.40156656 · risk $75.00 · fees ~$7.78 (0.10R)
+- **12-12 08:38 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-12 08:38 UTC** CANDIDATE(score 4/5) — LTC/USD C-M15-tweezer-top sell_stop 38.10484017 sl38.55289957 tp37.43275108 — paper-graded (spot can't short)
+- **12-12 08:38 UTC** NOTE — BCH/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-12 08:38 UTC** NOTE — BCH/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-12 08:38 UTC** NOTE — AVAX/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-12 08:38 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $61785.09 · 12s · venue fees $614.54 to date @ 0.02/0.05%
