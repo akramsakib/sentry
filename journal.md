@@ -2357,3 +2357,27 @@
 - **12-13 00:32 UTC** CANDIDATE(score 4/5) — AVAX/USD S13-ichimoku-short sell_stop 5.7278059 sl5.8228882 tp5.6294865 — paper-graded (spot can't short)
 - **12-13 00:32 UTC** NOTE — AVAX/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
 - **12-13 00:32 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $62656.12 · 10s · venue fees $621.13 to date @ 0.02/0.05%
+- **12-13 13:50 UTC** EXPIRED — SOL/USD C-H1-morning-star: entry trigger rested 13.3 h (>6 h), setup no longer valid
+- **12-13 13:50 UTC** EXPIRED — LTC/USD S2-breakout-long: entry trigger rested 13.3 h (>6 h), setup no longer valid
+- **12-13 13:50 UTC** EXPIRED — LTC/USD S13-ichimoku-long: entry trigger rested 13.3 h (>6 h), setup no longer valid
+- **12-13 13:50 UTC** EXPIRED — LTC/USD C-M15-marubozu: entry trigger rested 13.3 h (>6 h), setup no longer valid
+- **12-13 13:50 UTC** SKIP — BTC/USD S22-rsi-bull-div: already have pending/position in play
+- **12-13 13:50 UTC** SKIP — ETH/USD S22-rsi-bull-div: already have pending/position in play
+- **12-13 13:50 UTC** SKIP — ETH/USD C-H1-shooting-star: already have pending/position in play
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — XRP/USD C-H1-shooting-star sell_stop 0.77972206 sl0.78499485 tp0.77181288 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** RE-ANCHORED — XRP/USD C-M15-tweezer-bottom: trigger 0.78367794 is already through the tape 0.785 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-13 13:50 UTC** ORDER BOOKED — XRP/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 15974.951276 @ 0.785 sl0.78030515 tp0.78873712 · risk $75.00 · fees ~$12.50 (0.17R)
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — DOGE/USD S18-rsi2-short sell_limit 0.04805 sl0.04849651 tp0.04749187 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — ADA/USD S18-rsi2-short sell_limit 0.124 sl0.1251476 tp0.1225655 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — ADA/USD C-H1-shooting-star sell_stop 0.12340437 sl0.12453908 tp0.12170229 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** RE-ANCHORED — ADA/USD C-M15-tweezer-bottom: trigger 0.12369563 is already through the tape 0.124 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-13 13:50 UTC** ORDER BOOKED — ADA/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 65842.609825 @ 0.124 sl0.12286092 tp0.12494771 · risk $75.00 · fees ~$8.13 (0.11R)
+- **12-13 13:50 UTC** RE-ANCHORED — ADA/USD C-M15-morning-star: trigger 0.12369563 is already through the tape 0.124 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-13 13:50 UTC** ORDER BOOKED — ADA/USD C-M15-morning-star (score 3/5) stop buy_stop qty 65842.609825 @ 0.124 sl0.12286092 tp0.12494771 · risk $75.00 · fees ~$8.13 (0.11R)
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — BCH/USD S18-rsi2-short sell_limit 185.15 sl186.93312775 tp182.92109031 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — AVAX/USD S23-upthrust-short sell_stop 5.81643281 sl5.89341797 tp5.69782374 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-shooting-star sell_stop 5.81643281 sl5.89341797 tp5.70095507 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-gravestone sell_stop 5.81643281 sl5.89341797 tp5.70095507 — paper-graded (spot can't short)
+- **12-13 13:50 UTC** RE-ANCHORED — AVAX/USD C-M15-three-inside-up: trigger 5.82356719 is already through the tape 5.834 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-13 13:50 UTC** ORDER BOOKED — AVAX/USD C-M15-three-inside-up (score 3/5) stop buy_stop qty 1378.221202 @ 5.834 sl5.77958203 tp5.88954493 · risk $75.00 · fees ~$8.00 (0.11R)
+- **12-13 13:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $63464.99 · 15s · venue fees $633.31 to date @ 0.02/0.05%
