@@ -26,56 +26,76 @@
   "FIRE|BCH/USD|C-H1-tweezer-bottom|2026-12-14",
   "FIRE|BCH/USD|C-H1-three-outside-up|2026-12-14",
   "FIRE|AVAX/USD|S13-ichimoku-short|2026-12-14",
-  "FIRE|AVAX/USD|C-H1-tweezer-bottom|2026-12-14"
+  "FIRE|AVAX/USD|C-H1-tweezer-bottom|2026-12-14",
+  "FIRE|BTC/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|BTC/USD|S22-rsi-bear-div|2026-12-14",
+  "FIRE|BTC/USD|C-M15-hammer/takuri|2026-12-14",
+  "FIRE|ETH/USD|S4-band-fade-long|2026-12-14",
+  "FIRE|ETH/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|XRP/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|SOL/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|DOGE/USD|S4-band-fade-long|2026-12-14",
+  "FIRE|DOGE/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|DOGE/USD|S21-pivot-S1-short|2026-12-14",
+  "FIRE|DOGE/USD|C-H1-tweezer-top|2026-12-14",
+  "FIRE|ADA/USD|S4-band-fade-long|2026-12-14",
+  "FIRE|ADA/USD|S18-ma-revert-long|2026-12-14",
+  "FIRE|ADA/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|LINK/USD|S4-band-fade-long|2026-12-14",
+  "FIRE|LINK/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|LTC/USD|C-M15-dragonfly|2026-12-14",
+  "FIRE|BCH/USD|S13-ichimoku-short|2026-12-14",
+  "FIRE|AVAX/USD|S4-band-fade-long|2026-12-14",
+  "FIRE|AVAX/USD|C-H1-tweezer-top|2026-12-14"
  ],
  "open_cids": {
-  "sentryXRPUSD1797223685770n247": {
-   "sym": "XRP/USD",
-   "skill": "C-H1-tweezer-bottom",
-   "otype": "buy_stop",
-   "entry": 0.79380705,
-   "sl": 0.77738237,
-   "tp": 0.81844406,
-   "qty": 6088.39867809,
-   "r_dist": 0.01642467999999997,
-   "score": 4,
-   "risk": 100
+  "sentryDOGEUSD1797284649011n251": {
+   "sym": "DOGE/USD",
+   "skill": "S4-band-fade-long",
+   "otype": "buy_limit",
+   "entry": 0.04646,
+   "sl": 0.04620323,
+   "tp": 0.047491,
+   "qty": 292090.19745297,
+   "r_dist": 0.0002567700000000034,
+   "score": 3,
+   "risk": 75
   },
-  "sentryXRPUSD1797223686186n248": {
-   "sym": "XRP/USD",
-   "skill": "C-H1-three-outside-up",
-   "otype": "buy_stop",
-   "entry": 0.79380705,
-   "sl": 0.77738237,
-   "tp": 0.81844406,
-   "qty": 6088.39867809,
-   "r_dist": 0.01642467999999997,
-   "score": 4,
-   "risk": 100
+  "sentryADAUSD1797284649572n252": {
+   "sym": "ADA/USD",
+   "skill": "S4-band-fade-long",
+   "otype": "buy_limit",
+   "entry": 0.1192,
+   "sl": 0.11848378,
+   "tp": 0.12333,
+   "qty": 104716.42791321,
+   "r_dist": 0.0007162200000000035,
+   "score": 3,
+   "risk": 75
   },
-  "sentrySOLUSD1797223686684n249": {
-   "sym": "SOL/USD",
-   "skill": "C-H1-tweezer-bottom",
-   "otype": "buy_stop",
-   "entry": 58.05301555,
-   "sl": 56.65746112,
-   "tp": 60.14634721,
-   "qty": 71.65610875,
-   "r_dist": 1.3955544299999971,
-   "score": 4,
-   "risk": 100
+  "sentryADAUSD1797284650205n253": {
+   "sym": "ADA/USD",
+   "skill": "S18-ma-revert-long",
+   "otype": "buy_limit",
+   "entry": 0.1192,
+   "sl": 0.11800629,
+   "tp": 0.12256118,
+   "qty": 62829.33040688,
+   "r_dist": 0.0011937100000000006,
+   "score": 3,
+   "risk": 75
   },
-  "sentrySOLUSD1797223687135n250": {
-   "sym": "SOL/USD",
-   "skill": "C-H1-three-outside-up",
-   "otype": "buy_stop",
-   "entry": 58.05301555,
-   "sl": 56.65746112,
-   "tp": 60.14634721,
-   "qty": 71.65610875,
-   "r_dist": 1.3955544299999971,
-   "score": 4,
-   "risk": 100
+  "sentryLINKUSD1797284650593n254": {
+   "sym": "LINK/USD",
+   "skill": "S4-band-fade-long",
+   "otype": "buy_limit",
+   "entry": 6.995,
+   "sl": 6.95062655,
+   "tp": 7.19275,
+   "qty": 1690.19988304,
+   "r_dist": 0.04437345000000015,
+   "score": 3,
+   "risk": 75
   }
  },
  "pos_state": {
@@ -88,8 +108,8 @@
    "qty": 0.054465748153139454,
    "skill": "S18-ma-revert-long",
    "be": 44523.44,
-   "sent_sl": 46383.23656971,
-   "last_price": 47172.98
+   "sent_sl": 44523.44,
+   "last_price": 46319.2
   },
   "ETH/USD": {
    "side": "long",
@@ -101,22 +121,12 @@
    "skill": "C-M15-hammer/takuri",
    "be": null,
    "sent_sl": 1312.51707026,
-   "last_price": 1468.52
+   "last_price": 1422.37
   }
  },
- "cid_seq": 250,
- "last_cycle": 1797223687.5075738,
+ "cid_seq": 254,
+ "last_cycle": 1797284650.9047587,
  "seen_candles": [
-  "LTC/USD|M15|bull-engulfing|2026-12-04T16:00:00Z",
-  "BCH/USD|M15|bull-engulfing|2026-12-04T16:00:00Z",
-  "BCH/USD|M15|tweezer-bottom|2026-12-04T16:00:00Z",
-  "BCH/USD|M15|three-outside-up|2026-12-04T16:00:00Z",
-  "AVAX/USD|H1|evening-star|2026-12-04T14:00:00Z",
-  "AVAX/USD|M15|tweezer-bottom|2026-12-04T16:00:00Z",
-  "AVAX/USD|M15|three-outside-up|2026-12-04T16:00:00Z",
-  "BTC/USD|H1|tweezer-top|2026-12-04T21:00:00Z",
-  "BTC/USD|H1|three-outside-down|2026-12-04T21:00:00Z",
-  "ETH/USD|M15|hammer/takuri|2026-12-04T23:00:00Z",
   "SOL/USD|H1|tweezer-top|2026-12-04T21:00:00Z",
   "SOL/USD|H1|three-outside-down|2026-12-04T21:00:00Z",
   "SOL/USD|M15|hammer/takuri|2026-12-04T23:00:00Z",
@@ -406,6 +416,16 @@
   "LTC/USD|H1|three-inside-up|2026-12-14T02:00:00Z",
   "BCH/USD|H1|tweezer-bottom|2026-12-14T02:00:00Z",
   "BCH/USD|H1|three-outside-up|2026-12-14T02:00:00Z",
-  "AVAX/USD|H1|tweezer-bottom|2026-12-14T02:00:00Z"
+  "AVAX/USD|H1|tweezer-bottom|2026-12-14T02:00:00Z",
+  "BTC/USD|M15|hammer/takuri|2026-12-14T21:00:00Z",
+  "DOGE/USD|H1|tweezer-top|2026-12-14T19:00:00Z",
+  "DOGE/USD|M15|hammer/takuri|2026-12-14T21:00:00Z",
+  "ADA/USD|H1|homing-pigeon|2026-12-14T19:00:00Z",
+  "ADA/USD|M15|hammer/takuri|2026-12-14T21:00:00Z",
+  "ADA/USD|M15|dragonfly|2026-12-14T21:00:00Z",
+  "LTC/USD|M15|dragonfly|2026-12-14T21:00:00Z",
+  "AVAX/USD|H1|tweezer-top|2026-12-14T19:00:00Z",
+  "AVAX/USD|M15|hammer/takuri|2026-12-14T21:00:00Z",
+  "AVAX/USD|M15|dragonfly|2026-12-14T21:00:00Z"
  ]
 }
