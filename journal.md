@@ -2381,3 +2381,34 @@
 - **12-13 13:50 UTC** RE-ANCHORED — AVAX/USD C-M15-three-inside-up: trigger 5.82356719 is already through the tape 5.834 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
 - **12-13 13:50 UTC** ORDER BOOKED — AVAX/USD C-M15-three-inside-up (score 3/5) stop buy_stop qty 1378.221202 @ 5.834 sl5.77958203 tp5.88954493 · risk $75.00 · fees ~$8.00 (0.11R)
 - **12-13 13:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $63464.99 · 15s · venue fees $633.31 to date @ 0.02/0.05%
+- **12-14 04:48 UTC** EXPIRED — XRP/USD C-M15-tweezer-bottom: entry trigger rested 15.0 h (>6 h), setup no longer valid
+- **12-14 04:48 UTC** EXPIRED — ADA/USD C-M15-tweezer-bottom: entry trigger rested 15.0 h (>6 h), setup no longer valid
+- **12-14 04:48 UTC** EXPIRED — ADA/USD C-M15-morning-star: entry trigger rested 15.0 h (>6 h), setup no longer valid
+- **12-14 04:48 UTC** EXPIRED — AVAX/USD C-M15-three-inside-up: entry trigger rested 15.0 h (>6 h), setup no longer valid
+- **12-14 04:48 UTC** SKIP — BTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-14 04:48 UTC** SKIP — BTC/USD C-H1-bull-harami: already have pending/position in play
+- **12-14 04:48 UTC** SKIP — ETH/USD S22-rsi-bear-div: already have pending/position in play
+- **12-14 04:48 UTC** SKIP — ETH/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-14 04:48 UTC** SKIP — ETH/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-14 04:48 UTC** SKIP — ETH/USD C-H1-three-outside-up: already have pending/position in play
+- **12-14 04:48 UTC** SKIP — ETH/USD C-M15-dragonfly: already have pending/position in play
+- **12-14 04:48 UTC** ORDER BOOKED — XRP/USD C-H1-tweezer-bottom (score 4/5) stop buy_stop qty 6088.398678 @ 0.79380705 sl0.77738237 tp0.81844406 · risk $100.00 · fees ~$4.78 (0.05R)
+- **12-14 04:48 UTC** ORDER BOOKED — XRP/USD C-H1-three-outside-up (score 4/5) stop buy_stop qty 6088.398678 @ 0.79380705 sl0.77738237 tp0.81844406 · risk $100.00 · fees ~$4.78 (0.05R)
+- **12-14 04:48 UTC** ORDER BOOKED — SOL/USD C-H1-tweezer-bottom (score 4/5) stop buy_stop qty 71.656109 @ 58.05301555 sl56.65746112 tp60.14634721 · risk $100.00 · fees ~$4.11 (0.04R)
+- **12-14 04:48 UTC** ORDER BOOKED — SOL/USD C-H1-three-outside-up (score 4/5) stop buy_stop qty 71.656109 @ 58.05301555 sl56.65746112 tp60.14634721 · risk $100.00 · fees ~$4.11 (0.04R)
+- **12-14 04:48 UTC** NOTE — DOGE/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — DOGE/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — ADA/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LINK/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LINK/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LINK/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LINK/USD C-M15-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LINK/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LTC/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — LTC/USD C-H1-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — BCH/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** NOTE — BCH/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** CANDIDATE(score 4/5) — AVAX/USD S13-ichimoku-short sell_stop 5.73967298 sl5.79865405 tp5.63953697 — paper-graded (spot can't short)
+- **12-14 04:48 UTC** NOTE — AVAX/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-14 04:48 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $62476.50 · 12s · venue fees $635.09 to date @ 0.02/0.05%
