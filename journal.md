@@ -2440,3 +2440,24 @@
 - **12-14 21:44 UTC** NOTE — AVAX/USD S4-band-fade-long: soft cap on open items (6) — advisory, skipping
 - **12-14 21:44 UTC** CANDIDATE(score 4/5) — AVAX/USD C-H1-tweezer-top sell_stop 5.64583367 sl5.71091582 tp5.54821045 — paper-graded (spot can't short)
 - **12-14 21:44 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $57157.67 · 9s · venue fees $662.81 to date @ 0.02/0.05%
+- **12-15 15:47 UTC** EXPIRED — DOGE/USD S4-band-fade-long: entry trigger rested 18.1 h (>6 h), setup no longer valid
+- **12-15 15:47 UTC** EXPIRED — ADA/USD S4-band-fade-long: entry trigger rested 18.1 h (>6 h), setup no longer valid
+- **12-15 15:47 UTC** EXPIRED — ADA/USD S18-ma-revert-long: entry trigger rested 18.1 h (>6 h), setup no longer valid
+- **12-15 15:47 UTC** EXPIRED — LINK/USD S4-band-fade-long: entry trigger rested 18.1 h (>6 h), setup no longer valid
+- **12-15 15:47 UTC** SKIP — BTC/USD S1-pullback-short: already have pending/position in play
+- **12-15 15:47 UTC** SKIP — BTC/USD S24-fib-short: already have pending/position in play
+- **12-15 15:47 UTC** SKIP — BTC/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-15 15:47 UTC** SKIP — ETH/USD C-M15-bull-harami: already have pending/position in play
+- **12-15 15:47 UTC** ORDER BOOKED — SOL/USD C-M15-tweezer-bottom (score 3/5) stop buy_stop qty 81.834976 @ 55.49185101 sl54.57537246 tp56.86656884 · risk $75.00 · fees ~$4.50 (0.06R)
+- **12-15 15:47 UTC** ORDER BOOKED — LINK/USD C-H1-dragonfly (score 3/5) stop buy_stop qty 917.502348 @ 6.99792676 sl6.9161831 tp7.12054225 · risk $75.00 · fees ~$6.38 (0.09R)
+- **12-15 15:47 UTC** ORDER BOOKED — LINK/USD C-M15-tweezer-bottom (score 4/5) stop buy_stop qty 795.268724 @ 6.96892676 sl6.8431831 tp7.15754225 · risk $100.00 · fees ~$5.49 (0.06R)
+- **12-15 15:47 UTC** ORDER BOOKED — LINK/USD C-M15-bull-harami (score 4/5) stop buy_stop qty 795.268724 @ 6.96892676 sl6.8431831 tp7.15754225 · risk $100.00 · fees ~$5.49 (0.06R)
+- **12-15 15:47 UTC** NOTE — LTC/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-15 15:47 UTC** CANDIDATE(score 4/5) — BCH/USD S1-pullback-short sell_limit 181.13902584 sl182.64004777 tp178.88749296 — paper-graded (spot can't short)
+- **12-15 15:47 UTC** CANDIDATE(score 4/5) — BCH/USD S21-pivot-S1-short sell_stop 181.59198089 sl187.07 tp171.2 — paper-graded (spot can't short)
+- **12-15 15:47 UTC** CANDIDATE(score 4/5) — BCH/USD S23-upthrust-short sell_stop 181.60198089 sl183.76004777 tp178.337093 — paper-graded (spot can't short)
+- **12-15 15:47 UTC** NOTE — BCH/USD C-M15-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-15 15:47 UTC** CANDIDATE(score 3/5) — AVAX/USD S1-pullback-short sell_limit 5.5535697 sl5.64065045 tp5.42294858 — paper-graded (spot can't short)
+- **12-15 15:47 UTC** NOTE — AVAX/USD C-H1-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-15 15:47 UTC** NOTE — AVAX/USD C-H1-dragonfly: soft cap on open items (6) — advisory, skipping
+- **12-15 15:47 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $54286.93 · 9s · venue fees $682.67 to date @ 0.02/0.05%
