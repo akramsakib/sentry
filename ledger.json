@@ -1,6 +1,6 @@
 {
- "cash": -130599.20135796485,
- "realized": -33800.93731934484,
+ "cash": -132526.91448074006,
+ "realized": -34792.916771670956,
  "orders": [
   {
    "id": "1794662610992",
@@ -4088,7 +4088,7 @@
    "qty": 0.054465748153139454,
    "limit_price": null,
    "stop_price": 44523.44,
-   "status": "open",
+   "status": "canceled",
    "placed_at": 1796584032
   },
   {
@@ -4991,7 +4991,7 @@
    "qty": 0.054465748153139454,
    "limit_price": null,
    "stop_price": 44523.44,
-   "status": "open",
+   "status": "canceled",
    "placed_at": 1797284648
   },
   {
@@ -5060,7 +5060,7 @@
    "qty": 81.8349758431334,
    "limit_price": null,
    "stop_price": 55.49185101,
-   "status": "open",
+   "status": "canceled",
    "placed_at": 1797349636
   },
   {
@@ -5072,7 +5072,7 @@
    "qty": 917.5023481943344,
    "limit_price": null,
    "stop_price": 6.99792676,
-   "status": "open",
+   "status": "canceled",
    "placed_at": 1797349637
   },
   {
@@ -5084,8 +5084,11 @@
    "qty": 795.2687236875379,
    "limit_price": null,
    "stop_price": 6.96892676,
-   "status": "open",
-   "placed_at": 1797349637
+   "status": "filled",
+   "placed_at": 1797349637,
+   "filled_avg_price": 6.96892676,
+   "filled_qty": 795.2687236875379,
+   "filled_at": 1797406237
   },
   {
    "id": "1797349637817",
@@ -5096,8 +5099,38 @@
    "qty": 795.2687236875379,
    "limit_price": null,
    "stop_price": 6.96892676,
+   "status": "filled",
+   "placed_at": 1797349637,
+   "filled_avg_price": 6.96892676,
+   "filled_qty": 795.2687236875379,
+   "filled_at": 1797406237
+  },
+  {
+   "id": "1797406238151",
+   "client_order_id": "ledger797406238151",
+   "symbol": "BTC/USD",
+   "side": "sell",
+   "type": "market",
+   "qty": 0.054465748153139454,
+   "limit_price": null,
+   "stop_price": null,
+   "status": "filled",
+   "placed_at": 1797406238,
+   "filled_avg_price": 44117.56,
+   "filled_qty": 0.054465748153139454,
+   "filled_at": 1797406238
+  },
+  {
+   "id": "1797406238457",
+   "client_order_id": "sentryLTCUSD1797406238457n259",
+   "symbol": "LTC/USD",
+   "side": "buy",
+   "type": "stop",
+   "qty": 64.13828090217027,
+   "limit_price": null,
+   "stop_price": 41.97971043,
    "status": "open",
-   "placed_at": 1797349637
+   "placed_at": 1797406238
   }
  ],
  "positions": [
@@ -5108,16 +5141,7 @@
    "cid": "sentryLINKUSD1795704810622n145",
    "fees": 4.29607959,
    "opened": 1795704810,
-   "current_price": 6.933
-  },
-  {
-   "symbol": "BTC/USD",
-   "qty": 0.061140484805897906,
-   "entry": 60228.5,
-   "cid": "sentryBTCUSD1796001416101n162",
-   "fees": 1.84119984,
-   "opened": 1796001416,
-   "current_price": 44949.0
+   "current_price": 6.972
   },
   {
    "symbol": "ETH/USD",
@@ -5126,7 +5150,7 @@
    "cid": "sentryETHUSD1796032635290n166",
    "fees": 4.91435233,
    "opened": 1796080195,
-   "current_price": 1380.07
+   "current_price": 1390.02
   },
   {
    "symbol": "AVAX/USD",
@@ -5135,7 +5159,7 @@
    "cid": "sentryAVAXUSD1796080196598n171",
    "fees": 1.13064437,
    "opened": 1796080196,
-   "current_price": 5.499
+   "current_price": 5.568
   },
   {
    "symbol": "AVAX/USD",
@@ -5144,7 +5168,7 @@
    "cid": "sentryAVAXUSD1796080196828n172",
    "fees": 1.78622736,
    "opened": 1796080197,
-   "current_price": 5.499
+   "current_price": 5.568
   },
   {
    "symbol": "ETH/USD",
@@ -5153,7 +5177,7 @@
    "cid": "sentryETHUSD1796080196015n169",
    "fees": 2.09139098,
    "opened": 1796125576,
-   "current_price": 1380.07
+   "current_price": 1390.02
   },
   {
    "symbol": "SOL/USD",
@@ -5162,7 +5186,7 @@
    "cid": "sentrySOLUSD1796299242972n181",
    "fees": 5.02871938,
    "opened": 1796299243,
-   "current_price": 55.26
+   "current_price": 55.24
   },
   {
    "symbol": "SOL/USD",
@@ -5171,7 +5195,7 @@
    "cid": "sentrySOLUSD1796299243391n182",
    "fees": 2.26257031,
    "opened": 1796299243,
-   "current_price": 55.26
+   "current_price": 55.24
   },
   {
    "symbol": "SOL/USD",
@@ -5180,7 +5204,7 @@
    "cid": "sentrySOLUSD1796299243828n183",
    "fees": 1.3174427,
    "opened": 1796370632,
-   "current_price": 55.26
+   "current_price": 55.24
   },
   {
    "symbol": "ETH/USD",
@@ -5189,25 +5213,7 @@
    "cid": "sentryETHUSD1796427065551n199",
    "fees": 0.53125366,
    "opened": 1796427065,
-   "current_price": 1380.07
-  },
-  {
-   "symbol": "BTC/USD",
-   "qty": 0.09077624692255844,
-   "entry": 44523.44,
-   "cid": "sentryBTCUSD1796427063501n195",
-   "fees": 2.02083539,
-   "opened": 1796445774,
-   "current_price": 44949.0
-  },
-  {
-   "symbol": "BTC/USD",
-   "qty": 0.054465748153139454,
-   "entry": 44523.44,
-   "cid": "sentryBTCUSD1796427063977n196",
-   "fees": 1.21250123,
-   "opened": 1796445774,
-   "current_price": 44949.0
+   "current_price": 1390.02
   },
   {
    "symbol": "ETH/USD",
@@ -5216,7 +5222,7 @@
    "cid": "sentryETHUSD1796427064511n197",
    "fees": 2.21304458,
    "opened": 1796445774,
-   "current_price": 1380.07
+   "current_price": 1390.02
   },
   {
    "symbol": "ETH/USD",
@@ -5225,7 +5231,7 @@
    "cid": "sentryETHUSD1796427065024n198",
    "fees": 1.32782675,
    "opened": 1796445774,
-   "current_price": 1380.07
+   "current_price": 1390.02
   },
   {
    "symbol": "LINK/USD",
@@ -5234,7 +5240,7 @@
    "cid": "sentryLINKUSD1796554716543n209",
    "fees": 1.40852094,
    "opened": 1796584032,
-   "current_price": 6.933
+   "current_price": 6.972
   },
   {
    "symbol": "LTC/USD",
@@ -5243,7 +5249,7 @@
    "cid": "sentryLTCUSD1796554716670n210",
    "fees": 1.66460217,
    "opened": 1796584032,
-   "current_price": 39.254
+   "current_price": 41.831
   },
   {
    "symbol": "XRP/USD",
@@ -5252,7 +5258,7 @@
    "cid": "sentryXRPUSD1796605804875n214",
    "fees": 2.31169714,
    "opened": 1796636939,
-   "current_price": 0.7428
+   "current_price": 0.7391
   },
   {
    "symbol": "LTC/USD",
@@ -5261,7 +5267,7 @@
    "cid": "sentryLTCUSD1796685863371n218",
    "fees": 1.68258831,
    "opened": 1796718331,
-   "current_price": 39.254
+   "current_price": 41.831
   },
   {
    "symbol": "LTC/USD",
@@ -5270,7 +5276,7 @@
    "cid": "sentryLTCUSD1796718332474n219",
    "fees": 3.13838589,
    "opened": 1796762531,
-   "current_price": 39.254
+   "current_price": 41.831
   },
   {
    "symbol": "SOL/USD",
@@ -5279,7 +5285,7 @@
    "cid": "sentrySOLUSD1796792900535n223",
    "fees": 2.78599092,
    "opened": 1796842407,
-   "current_price": 55.26
+   "current_price": 55.24
   },
   {
    "symbol": "SOL/USD",
@@ -5288,7 +5294,7 @@
    "cid": "sentrySOLUSD1796792900834n224",
    "fees": 6.59528111,
    "opened": 1796842407,
-   "current_price": 55.26
+   "current_price": 55.24
   },
   {
    "symbol": "SOL/USD",
@@ -5297,7 +5303,7 @@
    "cid": "sentrySOLUSD1796842408039n225",
    "fees": 1.31572732,
    "opened": 1796842408,
-   "current_price": 55.26
+   "current_price": 55.24
   },
   {
    "symbol": "LINK/USD",
@@ -5306,7 +5312,7 @@
    "cid": "sentryLINKUSD1796842408292n226",
    "fees": 2.61371811,
    "opened": 1796842408,
-   "current_price": 6.933
+   "current_price": 6.972
   },
   {
    "symbol": "BCH/USD",
@@ -5315,7 +5321,7 @@
    "cid": "sentryBCHUSD1797008290700n233",
    "fees": 3.98901425,
    "opened": 1797008290,
-   "current_price": 180.49
+   "current_price": 180.36
   },
   {
    "symbol": "BCH/USD",
@@ -5324,7 +5330,7 @@
    "cid": "sentryBCHUSD1797008290903n234",
    "fees": 3.98901425,
    "opened": 1797008291,
-   "current_price": 180.49
+   "current_price": 180.36
   },
   {
    "symbol": "DOGE/USD",
@@ -5333,7 +5339,7 @@
    "cid": "sentryDOGEUSD1797064714531n236",
    "fees": 6.58882189,
    "opened": 1797121940,
-   "current_price": 0.0446
+   "current_price": 0.04411
   },
   {
    "symbol": "ADA/USD",
@@ -5342,7 +5348,7 @@
    "cid": "sentryADAUSD1797169839164n244",
    "fees": 4.08224181,
    "opened": 1797169839,
-   "current_price": 0.12
+   "current_price": 0.1201
   },
   {
    "symbol": "ADA/USD",
@@ -5351,7 +5357,7 @@
    "cid": "sentryADAUSD1797169840264n245",
    "fees": 4.08224181,
    "opened": 1797169840,
-   "current_price": 0.12
+   "current_price": 0.1201
   },
   {
    "symbol": "AVAX/USD",
@@ -5360,7 +5366,7 @@
    "cid": "sentryAVAXUSD1797169841039n246",
    "fees": 4.02027124,
    "opened": 1797169841,
-   "current_price": 5.499
+   "current_price": 5.568
   },
   {
    "symbol": "ADA/USD",
@@ -5369,7 +5375,7 @@
    "cid": "sentryADAUSD1797284650205n253",
    "fees": 3.7392876,
    "opened": 1797284650,
-   "current_price": 0.12
+   "current_price": 0.1201
   },
   {
    "symbol": "DOGE/USD",
@@ -5378,7 +5384,7 @@
    "cid": "sentryDOGEUSD1797284649011n251",
    "fees": 6.5136114,
    "opened": 1797349636,
-   "current_price": 0.0446
+   "current_price": 0.04411
   },
   {
    "symbol": "LINK/USD",
@@ -5387,8 +5393,26 @@
    "cid": "sentryLINKUSD1797284650593n254",
    "fees": 5.85485239,
    "opened": 1797349636,
-   "current_price": 6.933
+   "current_price": 6.972
+  },
+  {
+   "symbol": "LINK/USD",
+   "qty": 795.2687236875379,
+   "entry": 6.96892676,
+   "cid": "sentryLINKUSD1797349637446n257",
+   "fees": 2.77108474,
+   "opened": 1797406237,
+   "current_price": 6.972
+  },
+  {
+   "symbol": "LINK/USD",
+   "qty": 795.2687236875379,
+   "entry": 6.96892676,
+   "cid": "sentryLINKUSD1797349637816n258",
+   "fees": 2.77108474,
+   "opened": 1797406237,
+   "current_price": 6.972
   }
  ],
- "fees_paid": 682.67370245
+ "fees_paid": 692.79924763
 }
