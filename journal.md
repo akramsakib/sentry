@@ -2610,3 +2610,17 @@
 - **12-17 18:38 UTC** SKIP — ADA/USD C-H1-tweezer-bottom: already have pending/position in play
 - **12-17 18:38 UTC** NOTE — BCH/USD C-H1-homing-pigeon: soft cap on open items (6) — advisory, skipping
 - **12-17 18:38 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 1 pendings · 5 positions equity $72095.68 · 11s · venue fees $741.00 to date @ 0.02/0.05%
+- **12-17 22:28 UTC** EXPIRED — LTC/USD S18-rsi2-long: entry trigger rested 8.9 h (>6 h), setup no longer valid
+- **12-17 22:28 UTC** SKIP — BTC/USD S18-rsi2-long: already have pending/position in play
+- **12-17 22:28 UTC** SKIP — ETH/USD S18-rsi2-long: already have pending/position in play
+- **12-17 22:28 UTC** SKIP — XRP/USD S18-rsi2-long: already have pending/position in play
+- **12-17 22:28 UTC** ORDER BOOKED — SOL/USD S18-rsi2-long (score 4/5) limit buy_limit qty 130.491069 @ 57.25 sl56.48366403 tp58.20791997 · risk $100.00 · fees ~$7.42 (0.07R)
+- **12-17 22:28 UTC** SKIP — ADA/USD S18-rsi2-long: already have pending/position in play
+- **12-17 22:28 UTC** NOTE — LINK/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
+- **12-17 22:28 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-17 22:28 UTC** CANDIDATE(score 3/5) — LTC/USD C-H1-tweezer-top sell_stop 41.50700577 sl42.11748557 tp40.59128607 — paper-graded (spot can't short)
+- **12-17 22:28 UTC** NOTE — BCH/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
+- **12-17 22:28 UTC** NOTE — BCH/USD C-H1-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-17 22:28 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-three-outside-down sell_stop 184.46286003 sl185.95784992 tp182.2203752 — paper-graded (spot can't short)
+- **12-17 22:28 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-shooting-star sell_stop 6.01847692 sl6.0508077 tp5.96998076 — paper-graded (spot can't short)
+- **12-17 22:28 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $69627.60 · 11s · venue fees $741.00 to date @ 0.02/0.05%
