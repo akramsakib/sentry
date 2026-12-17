@@ -2598,3 +2598,15 @@
 - **12-17 13:37 UTC** NOTE — AVAX/USD C-H1-marubozu: soft cap on open items (6) — advisory, skipping
 - **12-17 13:37 UTC** NOTE — AVAX/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
 - **12-17 13:37 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $65992.11 · 8s · venue fees $741.00 to date @ 0.02/0.05%
+- **12-17 18:38 UTC** FILL — ADA/USD S11-dc55-long 96562.3792970261@0.12814794 sl0.12711234 tp0.13125475
+- **12-17 18:38 UTC** SKIP — BTC/USD S22-rsi-bull-div: already have pending/position in play
+- **12-17 18:38 UTC** SKIP — ETH/USD S18-ma-revert-short: already have pending/position in play
+- **12-17 18:38 UTC** SKIP — ETH/USD S22-rsi-bear-div: already have pending/position in play
+- **12-17 18:38 UTC** SKIP — ETH/USD C-M15-tweezer-top: already have pending/position in play
+- **12-17 18:38 UTC** SKIP — XRP/USD S22-rsi-bear-div: already have pending/position in play
+- **12-17 18:38 UTC** NOTE — SOL/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-17 18:38 UTC** SKIP — DOGE/USD S18-ma-revert-short: already have pending/position in play
+- **12-17 18:38 UTC** SKIP — DOGE/USD C-M15-three-outside-down: already have pending/position in play
+- **12-17 18:38 UTC** SKIP — ADA/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-17 18:38 UTC** NOTE — BCH/USD C-H1-homing-pigeon: soft cap on open items (6) — advisory, skipping
+- **12-17 18:38 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 1 pendings · 5 positions equity $72095.68 · 11s · venue fees $741.00 to date @ 0.02/0.05%
