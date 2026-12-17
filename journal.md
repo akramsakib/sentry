@@ -2519,3 +2519,26 @@
 - **12-16 18:21 UTC** NOTE — BCH/USD C-H1-bull-harami: soft cap on open items (6) — advisory, skipping
 - **12-16 18:21 UTC** NOTE — AVAX/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
 - **12-16 18:21 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 5 new · 5 pendings · 1 positions equity $49102.76 · 9s · venue fees $692.80 to date @ 0.02/0.05%
+- **12-17 00:28 UTC** EXPIRED — BTC/USD S23-spring-long: entry trigger rested 6.1 h (>6 h), setup no longer valid
+- **12-17 00:28 UTC** EXPIRED — SOL/USD S23-spring-long: entry trigger rested 6.1 h (>6 h), setup no longer valid
+- **12-17 00:28 UTC** EXPIRED — SOL/USD C-H1-hammer/takuri: entry trigger rested 6.1 h (>6 h), setup no longer valid
+- **12-17 00:28 UTC** EXPIRED — DOGE/USD C-H1-tweezer-bottom: entry trigger rested 6.1 h (>6 h), setup no longer valid
+- **12-17 00:28 UTC** EXPIRED — LTC/USD C-H1-homing-pigeon: entry trigger rested 6.1 h (>6 h), setup no longer valid
+- **12-17 00:28 UTC** CANDIDATE(score 3/5) — BTC/USD S23-upthrust-short sell_stop 43676.44890971 sl44411.37772572 tp42554.71389439 — paper-graded (spot can't short)
+- **12-17 00:28 UTC** CAPPED — BTC/USD C-M15-bull-engulfing: notional $17,277 over 25% of equity of equity ($13,318) → size 0.301944, risk now $96
+- **12-17 00:28 UTC** ORDER BOOKED — BTC/USD C-M15-bull-engulfing (score 5/5) stop buy_stop qty 0.301944 @ 44109.15109029 sl43790.02227428 tp44587.8443143 · risk $96.36 · fees ~$13.27 (0.14R)
+- **12-17 00:28 UTC** CAPPED — BTC/USD C-M15-three-outside-up: notional $17,277 over 25% of equity of equity ($13,318) → size 0.301944, risk now $96
+- **12-17 00:28 UTC** ORDER BOOKED — BTC/USD C-M15-three-outside-up (score 5/5) stop buy_stop qty 0.301944 @ 44109.15109029 sl43790.02227428 tp44587.8443143 · risk $96.36 · fees ~$13.27 (0.14R)
+- **12-17 00:28 UTC** SKIP — ETH/USD C-H1-three-outside-up: already have pending/position in play
+- **12-17 00:28 UTC** SKIP — ETH/USD C-M15-three-outside-up: already have pending/position in play
+- **12-17 00:28 UTC** ORDER BOOKED — XRP/USD C-H1-bull-engulfing (score 5/5) stop buy_stop qty 11208.349772 @ 0.73732926 sl0.72617686 tp0.75405785 · risk $125.00 · fees ~$8.20 (0.07R)
+- **12-17 00:28 UTC** CANDIDATE(score 3/5) — XRP/USD C-M15-shooting-star sell_stop 0.73207074 sl0.73632314 tp0.72569215 — paper-graded (spot can't short)
+- **12-17 00:28 UTC** ORDER BOOKED — DOGE/USD C-H1-bull-engulfing (score 5/5) stop buy_stop qty 181657.002514 @ 0.04411089 sl0.04342278 tp0.04514304 · risk $125.00 · fees ~$7.95 (0.06R)
+- **12-17 00:28 UTC** ORDER BOOKED — DOGE/USD C-H1-three-outside-up (score 5/5) stop buy_stop qty 181657.002514 @ 0.04411089 sl0.04342278 tp0.04514304 · risk $125.00 · fees ~$7.95 (0.06R)
+- **12-17 00:28 UTC** NOTE — LINK/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-17 00:28 UTC** NOTE — LINK/USD C-M15-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-17 00:28 UTC** CANDIDATE(score 3/5) — LTC/USD S13-ichimoku-short sell_stop 39.84396458 sl41.46207084 tp38.53148049 — paper-graded (spot can't short)
+- **12-17 00:28 UTC** CANDIDATE(score 3/5) — BCH/USD S13-ichimoku-short sell_stop 175.66565302 sl178.64369396 tp171.50624429 — paper-graded (spot can't short)
+- **12-17 00:28 UTC** NOTE — AVAX/USD S11-dc20-long: soft cap on open items (6) — advisory, skipping
+- **12-17 00:28 UTC** NOTE — AVAX/USD S22-rsi-bull-div: soft cap on open items (6) — advisory, skipping
+- **12-17 00:28 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 5 new · 5 pendings · 1 positions equity $53273.95 · 12s · venue fees $704.04 to date @ 0.02/0.05%
