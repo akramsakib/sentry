@@ -2702,3 +2702,16 @@
 - **12-18 18:41 UTC** SKIP — ADA/USD S23-upthrust-short: already have pending/position in play
 - **12-18 18:41 UTC** NOTE — AVAX/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-18 18:41 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 2 pendings · 4 positions equity $69266.37 · 7s · venue fees $802.64 to date @ 0.02/0.05%
+- **12-18 22:28 UTC** EXPIRED — BCH/USD S4-band-fade-long: entry trigger rested 8.5 h (>6 h), setup no longer valid
+- **12-18 22:28 UTC** EXPIRED — BCH/USD S18-ma-revert-long: entry trigger rested 8.5 h (>6 h), setup no longer valid
+- **12-18 22:28 UTC** BE +1R: ETH/USD stop -> entry 1412.2011719
+- **12-18 22:28 UTC** ORDER BOOKED — BTC/USD S18-rsi2-long (score 4/5) limit buy_limit qty 0.178493 @ 45782.3 sl45110.0037927 tp46622.67025913 · risk $120.00 · fees ~$8.11 (0.07R)
+- **12-18 22:28 UTC** SKIP — ETH/USD S18-rsi2-long: already have pending/position in play
+- **12-18 22:28 UTC** SKIP — ADA/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-18 22:28 UTC** CANDIDATE(score 3/5) — LINK/USD C-H1-bear-engulfing sell_stop 7.66064513 sl7.79388717 tp7.46078206 — paper-graded (spot can't short)
+- **12-18 22:28 UTC** CANDIDATE(score 3/5) — LINK/USD C-H1-evening-star sell_stop 7.66064513 sl7.79388717 tp7.46078206 — paper-graded (spot can't short)
+- **12-18 22:28 UTC** SKIP — LTC/USD S4-band-fade-short: already have pending/position in play
+- **12-18 22:28 UTC** SKIP — LTC/USD S11-dc20-long: already have pending/position in play
+- **12-18 22:28 UTC** SKIP — LTC/USD C-H1-three-soldiers: already have pending/position in play
+- **12-18 22:28 UTC** SKIP — LTC/USD C-M15-three-outside-up: already have pending/position in play
+- **12-18 22:28 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 4 positions equity $70621.92 · 10s · venue fees $806.73 to date @ 0.02/0.05%
