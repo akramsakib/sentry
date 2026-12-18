@@ -2638,3 +2638,35 @@
 - **12-18 01:40 UTC** CANDIDATE(score 5/5) — AVAX/USD C-H1-three-crows sell_stop 5.86082682 sl6.00643295 tp5.64241763 — paper-graded (spot can't short)
 - **12-18 01:40 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-bear-harami sell_stop 5.96182682 sl6.01243295 tp5.88591763 — paper-graded (spot can't short)
 - **12-18 01:40 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $68330.70 · 16s · venue fees $750.42 to date @ 0.02/0.05%
+- **12-18 07:12 UTC** EXIT ADA/USD: price crossed stop 0.12814794 (cur 0.12744) — market close
+- **12-18 07:12 UTC** FILL — LTC/USD S21-pivot-R1-long 63.694267515923556@41.1 sl39.53 tp43.01
+- **12-18 07:12 UTC** SKIP — BTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — BTC/USD C-M15-hammer/takuri: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — BTC/USD C-M15-evening-star: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — ETH/USD S18-rsi2-short: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — ETH/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — ETH/USD C-H1-three-outside-up: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — XRP/USD S18-rsi2-short: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — XRP/USD S23-spring-long: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — XRP/USD C-M15-dragonfly: already have pending/position in play
+- **12-18 07:12 UTC** CANDIDATE(score 4/5) — SOL/USD S13-ichimoku-short sell_stop 55.63181762 sl57.06136475 tp54.2899918 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** NOTE — SOL/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-18 07:12 UTC** SKIP — DOGE/USD S18-rsi2-short: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — DOGE/USD C-M15-bear-engulfing: already have pending/position in play
+- **12-18 07:12 UTC** SKIP — ADA/USD S18-rsi2-short: already have pending/position in play
+- **12-18 07:12 UTC** NOTE — LINK/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-18 07:12 UTC** NOTE — LINK/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-18 07:12 UTC** SKIP — LTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-18 07:12 UTC** CANDIDATE(score 4/5) — BCH/USD S10-ma-cross-short sell_stop 177.45395247 sl180.36628519 tp172.87742963 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** CANDIDATE(score 4/5) — BCH/USD S13-ichimoku-short sell_stop 177.55796435 sl182.3640713 tp173.29347716 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** NOTE — BCH/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-18 07:12 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-marubozu sell_stop 177.26197623 sl178.66005941 tp175.16485147 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-bear-engulfing sell_stop 177.26197623 sl178.66005941 tp175.16485147 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-three-outside-down sell_stop 177.26197623 sl178.66005941 tp175.16485147 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** CANDIDATE(score 4/5) — AVAX/USD S18-rsi2-short sell_limit 5.917 sl5.98479896 tp5.8322513 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** NOTE — AVAX/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-18 07:12 UTC** NOTE — AVAX/USD C-H1-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-18 07:12 UTC** NOTE — AVAX/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-18 07:12 UTC** CANDIDATE(score 5/5) — AVAX/USD C-M15-marubozu sell_stop 5.88935009 sl5.93112478 tp5.82668804 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** CANDIDATE(score 5/5) — AVAX/USD C-M15-evening-star sell_stop 5.88935009 sl5.93112478 tp5.82668804 — paper-graded (spot can't short)
+- **12-18 07:12 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $64717.50 · 8s · venue fees $768.70 to date @ 0.02/0.05%
