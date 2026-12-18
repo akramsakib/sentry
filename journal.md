@@ -2693,3 +2693,12 @@
 - **12-18 13:58 UTC** ORDER BOOKED — BCH/USD S4-band-fade-long (score 3/5) limit buy_limit qty 72.838596 @ 172.03933612 sl171.00966224 tp179.7585 · risk $75.00 · fees ~$12.49 (0.17R)
 - **12-18 13:58 UTC** ORDER BOOKED — BCH/USD S18-ma-revert-long (score 3/5) limit buy_limit qty 37.804396 @ 172.2 sl170.21610373 tp178.35607081 · risk $75.00 · fees ~$6.47 (0.09R)
 - **12-18 13:58 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $61522.36 · 9s · venue fees $802.64 to date @ 0.02/0.05%
+- **12-18 18:41 UTC** CANDIDATE(score 4/5) — BTC/USD S23-upthrust-short sell_stop 44961.43586157 sl46148.16034608 tp43121.94082478 — paper-graded (spot can't short)
+- **12-18 18:41 UTC** SKIP — ETH/USD S4-band-fade-short: already have pending/position in play
+- **12-18 18:41 UTC** SKIP — ETH/USD S13-ichimoku-long: already have pending/position in play
+- **12-18 18:41 UTC** SKIP — ETH/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-18 18:41 UTC** CANDIDATE(score 4/5) — XRP/USD S23-upthrust-short sell_stop 0.75991734 sl0.77440665 tp0.7376171 — paper-graded (spot can't short)
+- **12-18 18:41 UTC** SKIP — DOGE/USD S4-band-fade-short: already have pending/position in play
+- **12-18 18:41 UTC** SKIP — ADA/USD S23-upthrust-short: already have pending/position in play
+- **12-18 18:41 UTC** NOTE — AVAX/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-18 18:41 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 2 pendings · 4 positions equity $69266.37 · 7s · venue fees $802.64 to date @ 0.02/0.05%
