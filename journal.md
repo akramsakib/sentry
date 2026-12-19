@@ -2778,3 +2778,21 @@
 - **12-19 12:55 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-three-crows sell_stop 184.08074229 sl185.65814428 tp181.7146393 — paper-graded (spot can't short)
 - **12-19 12:55 UTC** CANDIDATE(score 3/5) — AVAX/USD C-H1-evening-star sell_stop 6.15899965 sl6.20250088 tp6.0937478 — paper-graded (spot can't short)
 - **12-19 12:55 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $77021.31 · 10s · venue fees $808.27 to date @ 0.02/0.05%
+- **12-19 17:27 UTC** SKIP — BTC/USD S22-rsi-bear-div: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — BTC/USD C-H1-shooting-star: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — BTC/USD C-H1-evening-star: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — BTC/USD C-M15-bear-engulfing: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — BTC/USD C-M15-tweezer-top: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — ETH/USD S18-rsi2-long: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — ETH/USD S21-pivot-R1-long: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — ETH/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — ETH/USD C-M15-tweezer-top: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — XRP/USD S18-rsi2-long: already have pending/position in play
+- **12-19 17:27 UTC** NOTE — SOL/USD S18-rsi2-long: soft cap on open items (6) — advisory, skipping
+- **12-19 17:27 UTC** CANDIDATE(score 4/5) — SOL/USD S23-upthrust-short sell_stop 60.19007556 sl60.81981109 tp59.24242315 — paper-graded (spot can't short)
+- **12-19 17:27 UTC** SKIP — DOGE/USD S18-rsi2-long: already have pending/position in play
+- **12-19 17:27 UTC** NOTE — LINK/USD S21-pivot-R1-long: soft cap on open items (6) — advisory, skipping
+- **12-19 17:27 UTC** SKIP — LTC/USD S18-rsi2-long: already have pending/position in play
+- **12-19 17:27 UTC** SKIP — LTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-19 17:27 UTC** NOTE — AVAX/USD S22-rsi-bull-div: soft cap on open items (6) — advisory, skipping
+- **12-19 17:27 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $76852.36 · 9s · venue fees $808.27 to date @ 0.02/0.05%
