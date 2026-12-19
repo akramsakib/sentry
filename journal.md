@@ -2749,3 +2749,23 @@
 - **12-19 01:31 UTC** CANDIDATE(score 3/5) — AVAX/USD S18-ma-revert-short sell_limit 6.152 sl6.21443906 tp5.99088386 — paper-graded (spot can't short)
 - **12-19 01:31 UTC** NOTE — AVAX/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
 - **12-19 01:31 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $75356.33 · 8s · venue fees $806.73 to date @ 0.02/0.05%
+- **12-19 06:55 UTC** BE +1R: LTC/USD stop -> entry 41.1
+- **12-19 06:55 UTC** BE +1R: BTC/USD stop -> entry 45732.71
+- **12-19 06:55 UTC** FILL — XRP/USD S13-ichimoku-long 3921.201110954701@0.78676746 sl0.76126507 tp0.80545612
+- **12-19 06:55 UTC** SKIP — BTC/USD C-H1-gravestone: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — XRP/USD S23-upthrust-short: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — XRP/USD C-M15-evening-star: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — DOGE/USD C-M15-marubozu: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — ADA/USD S23-upthrust-short: already have pending/position in play
+- **12-19 06:55 UTC** CANDIDATE(score 4/5) — LINK/USD C-M15-evening-star sell_stop 7.95173829 sl8.03465428 tp7.82736429 — paper-graded (spot can't short)
+- **12-19 06:55 UTC** SKIP — LTC/USD S4-band-fade-short: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — LTC/USD S18-ma-revert-short: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — LTC/USD S11-dc20-long: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — LTC/USD S11-dc55-long: already have pending/position in play
+- **12-19 06:55 UTC** SKIP — LTC/USD C-M15-morning-star: already have pending/position in play
+- **12-19 06:55 UTC** CANDIDATE(score 3/5) — BCH/USD S18-ma-revert-short sell_limit 187.0 sl189.25428622 tp181.19426082 — paper-graded (spot can't short)
+- **12-19 06:55 UTC** NOTE — BCH/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-19 06:55 UTC** CANDIDATE(score 4/5) — BCH/USD C-H1-tweezer-top sell_stop 185.22457138 sl187.10357156 tp182.40607111 — paper-graded (spot can't short)
+- **12-19 06:55 UTC** NOTE — BCH/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-19 06:55 UTC** NOTE — BCH/USD C-M15-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-19 06:55 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $77250.45 · 11s · venue fees $808.27 to date @ 0.02/0.05%
