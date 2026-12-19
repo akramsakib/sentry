@@ -2796,3 +2796,14 @@
 - **12-19 17:27 UTC** SKIP — LTC/USD C-H1-tweezer-bottom: already have pending/position in play
 - **12-19 17:27 UTC** NOTE — AVAX/USD S22-rsi-bull-div: soft cap on open items (6) — advisory, skipping
 - **12-19 17:27 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $76852.36 · 9s · venue fees $808.27 to date @ 0.02/0.05%
+- **12-19 20:26 UTC** SKIP — BTC/USD C-H1-bull-harami: already have pending/position in play
+- **12-19 20:26 UTC** SKIP — BTC/USD C-M15-evening-star: already have pending/position in play
+- **12-19 20:26 UTC** SKIP — ETH/USD S18-rsi2-short: already have pending/position in play
+- **12-19 20:26 UTC** SKIP — XRP/USD C-M15-bear-engulfing: already have pending/position in play
+- **12-19 20:26 UTC** SKIP — XRP/USD C-M15-tweezer-top: already have pending/position in play
+- **12-19 20:26 UTC** SKIP — ADA/USD C-M15-bull-harami: already have pending/position in play
+- **12-19 20:26 UTC** NOTE — LINK/USD S4-band-fade-long: soft cap on open items (6) — advisory, skipping
+- **12-19 20:26 UTC** SKIP — LTC/USD C-H1-bull-harami: already have pending/position in play
+- **12-19 20:26 UTC** NOTE — BCH/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-19 20:26 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-evening-star sell_stop 6.09846007 sl6.13034982 tp6.05062545 — paper-graded (spot can't short)
+- **12-19 20:26 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $75358.33 · 12s · venue fees $808.27 to date @ 0.02/0.05%
