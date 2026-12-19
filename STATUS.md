@@ -2,7 +2,7 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-18 22:28 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-125,709.37 · equity $70,621.92
+**2026-12-19 01:31 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-133,876.41 · equity $75,356.33
 
 _Venue cost: 0.02 % maker / 0.05 % taker per side · **$806.73 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
@@ -10,39 +10,40 @@ _Venue cost: 0.02 % maker / 0.05 % taker per side · **$806.73 paid on this book
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| BTC/USD | buy_limit | 45782.3 | 0.178493 | $8,172 | $120.00 | 45930.1 | -0.32% | 0 min |
+| XRP/USD | buy_stop | 0.78676746 | 3921.2 | $3,085 | $100.00 | 0.7854 | +0.17% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
-## Positions (4)
+## Positions (5)
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| ADA/USD | 96562.4 | 0.12814794 | 0.13052 | $229.05 | 0.12711234 | 0.13125475 | +2.29R |
-| DOGE/USD | 181657 | 0.04411089 | 0.048 | $706.48 | 0.04342278 | 0.04514304 | +5.65R |
-| ETH/USD | 0.752377 | 1412.2012 | 1515.15 | $77.46 | 1312.5171 | 1561.7273 | +1.03R |
-| LTC/USD | 63.6943 | 41.1 | 42.277 | $74.97 | 39.53 | 43.01 | +0.75R |
+| ADA/USD | 96562.4 | 0.12814794 | 0.13389 | $554.47 | 0.12711234 | 0.13125475 | +5.54R |
+| BTC/USD | 0.178493 | 45732.71 | 46687.65 | $170.45 | 45110.004 | 46622.67 | +1.42R |
+| DOGE/USD | 181657 | 0.04411089 | 0.04936 | $953.54 | 0.04342278 | 0.04514304 | +7.63R |
+| ETH/USD | 0.752377 | 1412.2012 | 1553.09 | $106.00 | 1312.5171 | 1561.7273 | +1.41R |
+| LTC/USD | 63.6943 | 41.1 | 42.441 | $85.41 | 39.53 | 43.01 | +0.85R |
 
-## Last 12 signals (1593 ever logged)
+## Last 12 signals (1618 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-18 22:28 | LTC/USD | C-M15-three-outside-up | 5/5 | 42.324705 | 41.603236 | 43.406909 | $175.00 | not fired (guard/duplicate) |
-| 12-18 22:28 | LTC/USD | C-H1-three-soldiers | 4/5 | 42.004705 | 41.463236 | 42.816909 | $133.00 | not fired (guard/duplicate) |
-| 12-18 22:28 | LTC/USD | S11-dc20-long | 4/5 | 41.714705 | 41.331767 | 42.86352 | $133.00 | not fired (guard/duplicate) |
-| 12-18 22:28 | LTC/USD | S4-band-fade-short | 3/5 | 41.915678 | 42.758233 | 40.8545 | $100.00 | not fired (guard/duplicate) |
-| 12-18 22:28 | LINK/USD | C-H1-evening-star | 3/5 | 7.6606451 | 7.7938872 | 7.4607821 | $100.00 | paper-graded (spot cannot short) |
-| 12-18 22:28 | LINK/USD | C-H1-bear-engulfing | 3/5 | 7.6606451 | 7.7938872 | 7.4607821 | $100.00 | paper-graded (spot cannot short) |
-| 12-18 22:28 | ADA/USD | C-H1-tweezer-bottom | 3/5 | 0.13036307 | 0.12919232 | 0.13211921 | $100.00 | not fired (guard/duplicate) |
-| 12-18 22:28 | ETH/USD | S18-rsi2-long | 4/5 | 1518.4 | 1491.9516 | 1551.4604 | $120.00 | not fired (guard/duplicate) |
-| 12-18 22:28 | BTC/USD | S18-rsi2-long | 4/5 | 45782.3 | 45110.004 | 46622.67 | $120.00 | order placed |
-| 12-18 18:41 | ADA/USD | S23-upthrust-short | 4/5 | 0.1282314 | 0.1311215 | 0.12377585 | $133.00 | not fired (guard/duplicate) |
-| 12-18 18:41 | DOGE/USD | S4-band-fade-short | 3/5 | 0.04702214 | 0.04788203 | 0.0460665 | $100.00 | not fired (guard/duplicate) |
-| 12-18 18:41 | XRP/USD | S23-upthrust-short | 4/5 | 0.75991734 | 0.77440665 | 0.7376171 | $133.00 | paper-graded (spot cannot short) |
+| 12-19 01:31 | AVAX/USD | S18-ma-revert-short | 3/5 | 6.152 | 6.2144391 | 5.9908839 | $100.00 | paper-graded (spot cannot short) |
+| 12-19 01:31 | AVAX/USD | S4-band-fade-short | 3/5 | 6.1186903 | 6.1894634 | 5.9606 | $100.00 | paper-graded (spot cannot short) |
+| 12-19 01:31 | BCH/USD | S4-band-fade-short | 3/5 | 181.59393 | 184.22633 | 177.052 | $100.00 | paper-graded (spot cannot short) |
+| 12-19 01:31 | LTC/USD | S13-ichimoku-long | 4/5 | 42.516655 | 41.08169 | 43.70094 | $133.00 | not fired (guard/duplicate) |
+| 12-19 01:31 | LINK/USD | S18-ma-revert-short | 3/5 | 7.999 | 8.1078573 | 7.7051059 | $100.00 | paper-graded (spot cannot short) |
+| 12-19 01:31 | LINK/USD | S4-band-fade-short | 3/5 | 7.9139124 | 8.0643144 | 7.6788 | $100.00 | paper-graded (spot cannot short) |
+| 12-19 01:31 | ADA/USD | C-H1-tweezer-bottom | 3/5 | 0.13137313 | 0.12946717 | 0.13423207 | $100.00 | not fired (guard/duplicate) |
+| 12-19 01:31 | ADA/USD | S13-ichimoku-long | 3/5 | 0.1339597 | 0.12813061 | 0.13750888 | $100.00 | not fired (guard/duplicate) |
+| 12-19 01:31 | ADA/USD | S18-ma-revert-short | 3/5 | 0.1337 | 0.13543131 | 0.12929721 | $100.00 | not fired (guard/duplicate) |
+| 12-19 01:31 | ADA/USD | S4-band-fade-short | 3/5 | 0.13260531 | 0.13473879 | 0.128475 | $100.00 | not fired (guard/duplicate) |
+| 12-19 01:31 | DOGE/USD | C-M15-tweezer-bottom | 3/5 | 0.04907141 | 0.04849648 | 0.0499338 | $100.00 | not fired (guard/duplicate) |
+| 12-19 01:31 | DOGE/USD | C-H1-tweezer-bottom | 3/5 | 0.04813141 | 0.04756648 | 0.0489788 | $100.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
-26 graded outcomes (10 win / 14 loss / 2 scratch) · win rate 42% · avg -0.58R · sizing today: score 3 -> $100.00 · score 4 -> $133.00 · score 5 -> $167.00
+26 graded outcomes (10 win / 14 loss / 2 scratch) · win rate 42% · avg -0.58R · sizing today: score 3 -> $75.00 · score 4 -> $100.00 · score 5 -> $125.00
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
