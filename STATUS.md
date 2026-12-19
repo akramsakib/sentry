@@ -2,7 +2,7 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-19 12:55 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-136,963.03 · equity $77,021.31
+**2026-12-19 17:27 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-136,963.03 · equity $76,852.36
 
 _Venue cost: 0.02 % maker / 0.05 % taker per side · **$808.27 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
@@ -14,29 +14,29 @@ _None. Every symbol is scanned each cycle; a resting entry above is a trigger wa
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| ADA/USD | 96562.4 | 0.12814794 | 0.13466 | $628.82 | 0.12711234 | 0.13125475 | +6.29R |
-| BTC/USD | 0.178493 | 45732.71 | 47151.04 | $253.16 | 45110.004 | 46622.67 | +2.11R |
-| DOGE/USD | 181657 | 0.04411089 | 0.04988 | $1,048.00 | 0.04342278 | 0.04514304 | +8.38R |
-| ETH/USD | 0.752377 | 1412.2012 | 1561.85 | $112.59 | 1312.5171 | 1561.7273 | +1.50R |
-| LTC/USD | 63.6943 | 41.1 | 43.168 | $131.72 | 39.53 | 43.01 | +1.32R |
-| XRP/USD | 3921.2 | 0.78676746 | 0.7955 | $34.24 | 0.76126507 | 0.80545612 | +0.34R |
+| ADA/USD | 96562.4 | 0.12814794 | 0.13403 | $567.99 | 0.12711234 | 0.13125475 | +5.68R |
+| BTC/USD | 0.178493 | 45732.71 | 47159.99 | $254.76 | 45110.004 | 46622.67 | +2.12R |
+| DOGE/USD | 181657 | 0.04411089 | 0.0502 | $1,106.13 | 0.04342278 | 0.04514304 | +8.85R |
+| ETH/USD | 0.752377 | 1412.2012 | 1561.14 | $112.06 | 1312.5171 | 1561.7273 | +1.49R |
+| LTC/USD | 63.6943 | 41.1 | 43.258 | $137.45 | 39.53 | 43.01 | +1.37R |
+| XRP/USD | 3921.2 | 0.78676746 | 0.796 | $36.20 | 0.76126507 | 0.80545612 | +0.36R |
 
-## Last 12 signals (1639 ever logged)
+## Last 12 signals (1653 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-19 12:55 | AVAX/USD | C-H1-evening-star | 3/5 | 6.1589997 | 6.2025009 | 6.0937478 | $75.00 | paper-graded (spot cannot short) |
-| 12-19 12:55 | BCH/USD | C-M15-three-crows | 5/5 | 184.08074 | 185.65814 | 181.71464 | $125.00 | paper-graded (spot cannot short) |
-| 12-19 12:55 | LTC/USD | C-M15-tweezer-bottom | 5/5 | 43.180674 | 42.783315 | 43.776712 | $125.00 | not fired (guard/duplicate) |
-| 12-19 12:55 | LTC/USD | S23-upthrust-short | 3/5 | 43.299326 | 43.976685 | 42.266226 | $75.00 | not fired (guard/duplicate) |
-| 12-19 12:55 | LINK/USD | C-M15-three-outside-down | 5/5 | 7.92342 | 8.0074499 | 7.7973752 | $125.00 | paper-graded (spot cannot short) |
-| 12-19 12:55 | DOGE/USD | C-H1-three-outside-up | 4/5 | 0.05056729 | 0.04980677 | 0.05170808 | $100.00 | not fired (guard/duplicate) |
-| 12-19 12:55 | SOL/USD | C-M15-evening-star | 4/5 | 60.170731 | 60.653172 | 59.447069 | $100.00 | paper-graded (spot cannot short) |
-| 12-19 12:55 | XRP/USD | C-H1-morning-star | 3/5 | 0.79916352 | 0.79149121 | 0.81067198 | $75.00 | not fired (guard/duplicate) |
-| 12-19 06:55 | BCH/USD | C-H1-tweezer-top | 4/5 | 185.22457 | 187.10357 | 182.40607 | $100.00 | paper-graded (spot cannot short) |
-| 12-19 06:55 | BCH/USD | S18-ma-revert-short | 3/5 | 187 | 189.25429 | 181.19426 | $75.00 | paper-graded (spot cannot short) |
-| 12-19 06:55 | LTC/USD | C-M15-morning-star | 4/5 | 42.981714 | 42.660715 | 43.463212 | $100.00 | not fired (guard/duplicate) |
-| 12-19 06:55 | LTC/USD | S11-dc55-long | 4/5 | 42.851714 | 42.489716 | 43.937707 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | LTC/USD | C-H1-tweezer-bottom | 4/5 | 43.256304 | 42.734241 | 44.039397 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | LTC/USD | S18-rsi2-long | 4/5 | 43.07 | 42.514357 | 43.764553 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | DOGE/USD | S18-rsi2-long | 4/5 | 0.0499 | 0.0492764 | 0.0506795 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | SOL/USD | S23-upthrust-short | 4/5 | 60.190076 | 60.819811 | 59.242423 | $100.00 | paper-graded (spot cannot short) |
+| 12-19 17:27 | XRP/USD | S18-rsi2-long | 4/5 | 0.7927 | 0.78453305 | 0.80290869 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | ETH/USD | C-M15-tweezer-top | 3/5 | 1558.8929 | 1567.9829 | 1545.2578 | $75.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | ETH/USD | C-H1-tweezer-bottom | 4/5 | 1568.2571 | 1553.8871 | 1589.8122 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | ETH/USD | S21-pivot-R1-long | 4/5 | 1541.4205 | 1421.1167 | 1777.0567 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | ETH/USD | S18-rsi2-long | 4/5 | 1552.52 | 1532.6342 | 1577.3772 | $100.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | BTC/USD | C-M15-tweezer-top | 3/5 | 47062.459 | 47320.352 | 46675.619 | $75.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | BTC/USD | C-M15-bear-engulfing | 3/5 | 47062.459 | 47320.352 | 46675.619 | $75.00 | not fired (guard/duplicate) |
+| 12-19 17:27 | BTC/USD | C-H1-evening-star | 4/5 | 47181.659 | 47544.252 | 46637.769 | $100.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
