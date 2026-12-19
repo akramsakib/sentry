@@ -2769,3 +2769,12 @@
 - **12-19 06:55 UTC** NOTE — BCH/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-19 06:55 UTC** NOTE — BCH/USD C-M15-bull-harami: soft cap on open items (6) — advisory, skipping
 - **12-19 06:55 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $77250.45 · 11s · venue fees $808.27 to date @ 0.02/0.05%
+- **12-19 12:55 UTC** SKIP — XRP/USD C-H1-morning-star: already have pending/position in play
+- **12-19 12:55 UTC** CANDIDATE(score 4/5) — SOL/USD C-M15-evening-star sell_stop 60.17073104 sl60.65317239 tp59.44706902 — paper-graded (spot can't short)
+- **12-19 12:55 UTC** SKIP — DOGE/USD C-H1-three-outside-up: already have pending/position in play
+- **12-19 12:55 UTC** CANDIDATE(score 5/5) — LINK/USD C-M15-three-outside-down sell_stop 7.92342003 sl8.00744993 tp7.79737518 — paper-graded (spot can't short)
+- **12-19 12:55 UTC** SKIP — LTC/USD S23-upthrust-short: already have pending/position in play
+- **12-19 12:55 UTC** SKIP — LTC/USD C-M15-tweezer-bottom: already have pending/position in play
+- **12-19 12:55 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-three-crows sell_stop 184.08074229 sl185.65814428 tp181.7146393 — paper-graded (spot can't short)
+- **12-19 12:55 UTC** CANDIDATE(score 3/5) — AVAX/USD C-H1-evening-star sell_stop 6.15899965 sl6.20250088 tp6.0937478 — paper-graded (spot can't short)
+- **12-19 12:55 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $77021.31 · 10s · venue fees $808.27 to date @ 0.02/0.05%
