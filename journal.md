@@ -2909,3 +2909,20 @@
 - **12-20 17:59 UTC** NOTE — BCH/USD S1-pullback-long: soft cap on open items (6) — advisory, skipping
 - **12-20 17:59 UTC** NOTE — AVAX/USD C-H1-homing-pigeon: soft cap on open items (6) — advisory, skipping
 - **12-20 17:59 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $75896.62 · 10s · venue fees $820.08 to date @ 0.02/0.05%
+- **12-20 21:20 UTC** CLOSED BTC/USD — graded win (+1.35R net of 0.07R in venue fees) from exit 46684.86
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797663309 after close
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797684917 after close
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797701220 after close
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797711969 after close
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797722172 after close
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797731936 after close
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797752840 after close
+- **12-20 21:20 UTC** CANCEL leftover BTC/USD order sentryprot1797789542 after close
+- **12-20 21:20 UTC** CANDIDATE(score 5/5) — BTC/USD C-M15-marubozu sell_stop 46518.48838526 sl46847.67903684 tp46024.7024079 — paper-graded (spot can't short)
+- **12-20 21:20 UTC** SKIP — XRP/USD C-H1-tweezer-top: already have pending/position in play
+- **12-20 21:20 UTC** SKIP — ADA/USD S13-ichimoku-long: already have pending/position in play
+- **12-20 21:20 UTC** CAPPED — LINK/USD S13-ichimoku-long: notional $24,261 over 25% of equity of equity ($18,838) → size 2371.958492, risk now $78
+- **12-20 21:20 UTC** ORDER BOOKED — LINK/USD S13-ichimoku-long (score 4/5) stop buy_stop qty 2371.958492 @ 7.94191181 sl7.90917639 tp8.07737316 · risk $77.65 · fees ~$18.80 (0.24R)
+- **12-20 21:20 UTC** CANDIDATE(score 3/5) — LINK/USD C-H1-tweezer-top sell_stop 7.92539213 sl7.98151968 tp7.84120081 — paper-graded (spot can't short)
+- **12-20 21:20 UTC** CANDIDATE(score 3/5) — AVAX/USD S22-rsi-bear-div sell_stop 5.99633885 sl6.06665288 tp5.89086779 — paper-graded (spot can't short)
+- **12-20 21:20 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $75351.54 · 11s · venue fees $828.70 to date @ 0.02/0.05%
