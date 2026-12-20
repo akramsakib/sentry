@@ -2902,3 +2902,10 @@
 - **12-20 13:50 UTC** NOTE — AVAX/USD C-H1-bull-engulfing: soft cap on open items (6) — advisory, skipping
 - **12-20 13:50 UTC** NOTE — AVAX/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
 - **12-20 13:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $78855.23 · 8s · venue fees $817.50 to date @ 0.02/0.05%
+- **12-20 17:59 UTC** FILL — ADA/USD S21-pivot-R1-long 10526.315789473705@0.1347 sl0.1252 tp0.151
+- **12-20 17:59 UTC** SKIP — ADA/USD C-H1-shooting-star: already have pending/position in play
+- **12-20 17:59 UTC** SKIP — ADA/USD C-H1-homing-pigeon: already have pending/position in play
+- **12-20 17:59 UTC** SKIP — LTC/USD S4-band-fade-short: already have pending/position in play
+- **12-20 17:59 UTC** NOTE — BCH/USD S1-pullback-long: soft cap on open items (6) — advisory, skipping
+- **12-20 17:59 UTC** NOTE — AVAX/USD C-H1-homing-pigeon: soft cap on open items (6) — advisory, skipping
+- **12-20 17:59 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $75896.62 · 10s · venue fees $820.08 to date @ 0.02/0.05%
