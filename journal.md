@@ -2845,3 +2845,26 @@
 - **12-20 01:58 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-marubozu sell_stop 6.06981882 sl6.09745296 tp6.02836761 — paper-graded (spot can't short)
 - **12-20 01:58 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-three-crows sell_stop 6.06981882 sl6.09745296 tp6.02836761 — paper-graded (spot can't short)
 - **12-20 01:58 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $75628.24 · 12s · venue fees $808.27 to date @ 0.02/0.05%
+- **12-20 07:47 UTC** SKIP — BTC/USD S1-pullback-short: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — BTC/USD S18-rsi2-short: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — ETH/USD S18-rsi2-short: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — ETH/USD S21-pivot-R1-long: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — ETH/USD C-H1-bull-harami: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — XRP/USD S1-pullback-short: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — XRP/USD S18-rsi2-short: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — DOGE/USD C-H1-hammer/takuri: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — ADA/USD C-M15-shooting-star: already have pending/position in play
+- **12-20 07:47 UTC** CANDIDATE(score 4/5) — LINK/USD S18-rsi2-short sell_limit 7.88 sl7.95028832 tp7.7921396 — paper-graded (spot can't short)
+- **12-20 07:47 UTC** CANDIDATE(score 4/5) — LINK/USD C-M15-bear-engulfing sell_stop 7.85014264 sl7.8896434 tp7.7908915 — paper-graded (spot can't short)
+- **12-20 07:47 UTC** SKIP — LTC/USD S18-rsi2-short: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — LTC/USD S21-pivot-R1-long: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — LTC/USD S25-session-break-long: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — LTC/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — LTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-20 07:47 UTC** SKIP — LTC/USD C-M15-homing-pigeon: already have pending/position in play
+- **12-20 07:47 UTC** CANDIDATE(score 3/5) — BCH/USD S1-pullback-short sell_limit 183.17111773 sl184.98402574 tp180.45175573 — paper-graded (spot can't short)
+- **12-20 07:47 UTC** CANDIDATE(score 3/5) — BCH/USD S18-rsi2-short sell_limit 182.24 sl184.22732354 tp179.75584558 — paper-graded (spot can't short)
+- **12-20 07:47 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-three-crows sell_stop 181.77438971 sl182.71402574 tp180.36493566 — paper-graded (spot can't short)
+- **12-20 07:47 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-tweezer-top sell_stop 6.0088835 sl6.03429125 tp5.97077188 — paper-graded (spot can't short)
+- **12-20 07:47 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-three-outside-down sell_stop 6.0088835 sl6.03429125 tp5.97077188 — paper-graded (spot can't short)
+- **12-20 07:47 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $74807.24 · 11s · venue fees $816.79 to date @ 0.02/0.05%
