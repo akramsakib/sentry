@@ -2,32 +2,32 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-20 13:50 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-119,931.71 · equity $78,855.23
+**2026-12-20 17:59 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-116,196.90 · equity $75,896.62
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$817.50 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$820.08 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
-## Orders resting on the book now (1)
+## Orders resting on the book now (0)
 
-| symbol | order | trigger | size | notional | risk | tape | to trigger | age |
-|---|---|---|---|---|---|---|---|---|
-| ADA/USD | buy_stop | 0.1347 | 10526.3 | $1,418 | $100.00 | 0.1347 | +0.00% | 0 min |
+_None. Every symbol is scanned each cycle; a resting entry above is a trigger waiting to be hit, not a position._
 
-_Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
-
-## Positions (5)
+## Positions (6)
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 0.178493 | 45732.71 | 47213.41 | $264.29 | 45110.004 | 46622.67 | +2.20R |
-| DOGE/USD | 181657 | 0.04411089 | 0.05081 | $1,216.94 | 0.04342278 | 0.04514304 | +9.74R |
-| ETH/USD | 0.752377 | 1412.2012 | 1568.29 | $117.44 | 1312.5171 | 1561.7273 | +1.57R |
-| LTC/USD | 63.6943 | 41.1 | 43.929 | $180.19 | 39.53 | 43.01 | +1.80R |
-| XRP/USD | 3921.2 | 0.78676746 | 0.7967 | $38.95 | 0.76126507 | 0.80545612 | +0.39R |
+| ADA/USD | 10526.3 | 0.1347 | 0.13329 | $-14.84 | 0.1252 | 0.151 | -0.15R |
+| BTC/USD | 0.178493 | 45732.71 | 46684.86 | $169.95 | 45110.004 | 46622.67 | +1.42R |
+| DOGE/USD | 181657 | 0.04411089 | 0.04954 | $986.24 | 0.04342278 | 0.04514304 | +7.89R |
+| ETH/USD | 0.752377 | 1412.2012 | 1547.1 | $101.49 | 1312.5171 | 1561.7273 | +1.35R |
+| LTC/USD | 63.6943 | 41.1 | 44.084 | $190.06 | 39.53 | 43.01 | +1.90R |
+| XRP/USD | 3921.2 | 0.78676746 | 0.7856 | $-4.58 | 0.76126507 | 0.80545612 | -0.05R |
 
-## Last 12 signals (1733 ever logged)
+## Last 12 signals (1736 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
+| 12-20 17:59 | LTC/USD | S4-band-fade-short | 3/5 | 44.20359 | 44.553296 | 43.133 | $75.00 | not fired (guard/duplicate) |
+| 12-20 17:59 | ADA/USD | C-H1-homing-pigeon | 3/5 | 0.13312774 | 0.13168065 | 0.13529839 | $75.00 | not fired (guard/duplicate) |
+| 12-20 17:59 | ADA/USD | C-H1-shooting-star | 3/5 | 0.13187226 | 0.13331935 | 0.12970161 | $75.00 | not fired (guard/duplicate) |
 | 12-20 13:50 | BCH/USD | S18-ma-revert-short | 3/5 | 188.36 | 189.81983 | 183.11416 | $75.00 | paper-graded (spot cannot short) |
 | 12-20 13:50 | BCH/USD | S4-band-fade-short | 4/5 | 184.32578 | 189.2359 | 182.8605 | $100.00 | paper-graded (spot cannot short) |
 | 12-20 13:50 | LTC/USD | C-M15-three-soldiers | 4/5 | 43.528054 | 43.104866 | 44.162835 | $100.00 | not fired (guard/duplicate) |
@@ -37,9 +37,6 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 | 12-20 13:50 | ADA/USD | S21-pivot-R1-long | 4/5 | 0.1338961 | 0.1252 | 0.151 | $100.00 | order placed |
 | 12-20 13:50 | ADA/USD | S4-band-fade-short | 4/5 | 0.13402511 | 0.13527662 | 0.13235 | $100.00 | paper-graded (spot cannot short) |
 | 12-20 13:50 | DOGE/USD | C-H1-tweezer-bottom | 4/5 | 0.05020153 | 0.04964618 | 0.05103456 | $100.00 | not fired (guard/duplicate) |
-| 12-20 13:50 | SOL/USD | C-H1-morning-star | 4/5 | 59.976281 | 59.404298 | 60.834256 | $100.00 | not fired (guard/duplicate) |
-| 12-20 13:50 | SOL/USD | C-H1-tweezer-bottom | 4/5 | 59.976281 | 59.404298 | 60.834256 | $100.00 | not fired (guard/duplicate) |
-| 12-20 13:50 | SOL/USD | C-H1-bull-engulfing | 4/5 | 59.976281 | 59.404298 | 60.834256 | $100.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
@@ -47,7 +44,7 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 1 new order(s), 10 symbols scanned
+## This cycle: 0 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
