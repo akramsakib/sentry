@@ -2868,3 +2868,37 @@
 - **12-20 07:47 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-tweezer-top sell_stop 6.0088835 sl6.03429125 tp5.97077188 — paper-graded (spot can't short)
 - **12-20 07:47 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-three-outside-down sell_stop 6.0088835 sl6.03429125 tp5.97077188 — paper-graded (spot can't short)
 - **12-20 07:47 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 0 pendings · 6 positions equity $74807.24 · 11s · venue fees $816.79 to date @ 0.02/0.05%
+- **12-20 13:50 UTC** CLOSED ADA/USD — graded win (+3.57R net of 0.13R in venue fees) from exit 0.13198
+- **12-20 13:50 UTC** CANCEL leftover ADA/USD order sentryprot1797643915 after close
+- **12-20 13:50 UTC** CANCEL leftover ADA/USD order sentryprot1797684917 after close
+- **12-20 13:50 UTC** CANCEL leftover ADA/USD order sentryprot1797701220 after close
+- **12-20 13:50 UTC** CANCEL leftover ADA/USD order sentryprot1797711968 after close
+- **12-20 13:50 UTC** CANCEL leftover ADA/USD order sentryprot1797722172 after close
+- **12-20 13:50 UTC** CANCEL leftover ADA/USD order sentryprot1797731936 after close
+- **12-20 13:50 UTC** CANCEL leftover ADA/USD order sentryprot1797752840 after close
+- **12-20 13:50 UTC** SKIP — ETH/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-20 13:50 UTC** SKIP — XRP/USD S4-band-fade-short: already have pending/position in play
+- **12-20 13:50 UTC** SKIP — XRP/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-20 13:50 UTC** SKIP — XRP/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-20 13:50 UTC** SKIP — XRP/USD C-H1-three-outside-up: already have pending/position in play
+- **12-20 13:50 UTC** CANDIDATE(score 4/5) — SOL/USD S4-band-fade-short sell_limit 60.39459457 sl61.30768574 tp59.772 — paper-graded (spot can't short)
+- **12-20 13:50 UTC** CANDIDATE(score 3/5) — SOL/USD S18-ma-revert-short sell_limit 61.03 sl61.49280956 tp59.7084225 — paper-graded (spot can't short)
+- **12-20 13:50 UTC** SKIP — SOL/USD C-H1-bull-engulfing: target already inside the tape before entry
+- **12-20 13:50 UTC** SKIP — SOL/USD C-H1-tweezer-bottom: target already inside the tape before entry
+- **12-20 13:50 UTC** SKIP — SOL/USD C-H1-morning-star: target already inside the tape before entry
+- **12-20 13:50 UTC** SKIP — DOGE/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-20 13:50 UTC** CANDIDATE(score 4/5) — ADA/USD S4-band-fade-short sell_limit 0.13402511 sl0.13527662 tp0.13235 — paper-graded (spot can't short)
+- **12-20 13:50 UTC** RE-ANCHORED — ADA/USD S21-pivot-R1-long: trigger 0.1338961 is already through the tape 0.1347 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-20 13:50 UTC** ORDER BOOKED — ADA/USD S21-pivot-R1-long (score 4/5) stop buy_stop qty 10526.315789 @ 0.1347 sl0.1252 tp0.151 · risk $100.00 · fees ~$1.37 (0.01R)
+- **12-20 13:50 UTC** CANDIDATE(score 3/5) — LINK/USD S4-band-fade-short sell_limit 7.94129528 sl8.04040013 tp7.88275 — paper-graded (spot can't short)
+- **12-20 13:50 UTC** SKIP — LTC/USD S22-rsi-bull-div: already have pending/position in play
+- **12-20 13:50 UTC** SKIP — LTC/USD C-H1-shooting-star: already have pending/position in play
+- **12-20 13:50 UTC** SKIP — LTC/USD C-M15-three-soldiers: already have pending/position in play
+- **12-20 13:50 UTC** CANDIDATE(score 4/5) — BCH/USD S4-band-fade-short sell_limit 184.32578461 sl189.23589659 tp182.8605 — paper-graded (spot can't short)
+- **12-20 13:50 UTC** CANDIDATE(score 3/5) — BCH/USD S18-ma-revert-short sell_limit 188.36 sl189.81982765 tp183.11416361 — paper-graded (spot can't short)
+- **12-20 13:50 UTC** NOTE — BCH/USD C-H1-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-20 13:50 UTC** NOTE — BCH/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-20 13:50 UTC** NOTE — BCH/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-20 13:50 UTC** NOTE — AVAX/USD C-H1-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-20 13:50 UTC** NOTE — AVAX/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-20 13:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $78855.23 · 8s · venue fees $817.50 to date @ 0.02/0.05%
