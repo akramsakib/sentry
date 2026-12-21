@@ -2971,3 +2971,16 @@
 - **12-21 00:31 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-marubozu sell_stop 5.94475191 sl5.98912022 tp5.87819945 — paper-graded (spot can't short)
 - **12-21 00:31 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-three-inside-down sell_stop 5.94475191 sl5.98912022 tp5.87819945 — paper-graded (spot can't short)
 - **12-21 00:31 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 2 pendings · 4 positions equity $73503.96 · 9s · venue fees $837.70 to date @ 0.02/0.05%
+- **12-21 06:15 UTC** EXPIRED — LINK/USD S13-ichimoku-long: entry trigger rested 8.9 h (>6 h), setup no longer valid
+- **12-21 06:15 UTC** ORDER BOOKED — BTC/USD S23-spring-long (score 3/5) stop buy_stop qty 0.134224 @ 45751.00473328 sl45192.2381668 tp46601.92650637 · risk $75.00 · fees ~$6.10 (0.08R)
+- **12-21 06:15 UTC** NOTE — BTC/USD C-H1-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-21 06:15 UTC** SKIP — ETH/USD C-H1-morning-star: already have pending/position in play
+- **12-21 06:15 UTC** SKIP — ETH/USD C-M15-morning-star: already have pending/position in play
+- **12-21 06:15 UTC** SKIP — XRP/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-21 06:15 UTC** SKIP — ADA/USD C-M15-shooting-star: already have pending/position in play
+- **12-21 06:15 UTC** CANDIDATE(score 4/5) — LINK/USD S18-rsi2-short sell_limit 7.844 sl7.93200539 tp7.73399326 — paper-graded (spot can't short)
+- **12-21 06:15 UTC** CANDIDATE(score 3/5) — LINK/USD S13-ichimoku-short sell_stop 7.83299933 sl7.92100135 tp7.68265678 — paper-graded (spot can't short)
+- **12-21 06:15 UTC** SKIP — LTC/USD S22-rsi-bull-div: already have pending/position in play
+- **12-21 06:15 UTC** SKIP — LTC/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-21 06:15 UTC** SKIP — LTC/USD C-M15-shooting-star: already have pending/position in play
+- **12-21 06:15 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 2 pendings · 4 positions equity $73129.36 · 10s · venue fees $848.48 to date @ 0.02/0.05%
