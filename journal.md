@@ -2926,3 +2926,48 @@
 - **12-20 21:20 UTC** CANDIDATE(score 3/5) — LINK/USD C-H1-tweezer-top sell_stop 7.92539213 sl7.98151968 tp7.84120081 — paper-graded (spot can't short)
 - **12-20 21:20 UTC** CANDIDATE(score 3/5) — AVAX/USD S22-rsi-bear-div sell_stop 5.99633885 sl6.06665288 tp5.89086779 — paper-graded (spot can't short)
 - **12-20 21:20 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $75351.54 · 11s · venue fees $828.70 to date @ 0.02/0.05%
+- **12-21 00:31 UTC** CLOSED DOGE/USD — graded win (+7.15R net of 0.07R in venue fees) from exit 0.04908
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797514622 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797558002 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797577978 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797602302 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797619294 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797632920 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797643914 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797684917 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797711967 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797722172 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797731935 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797752840 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797789542 after close
+- **12-21 00:31 UTC** CANCEL leftover DOGE/USD order sentryprot1797801609 after close
+- **12-21 00:31 UTC** CANDIDATE(score 4/5) — BTC/USD S13-ichimoku-short sell_stop 46173.01388829 sl46713.72222342 tp45302.63702823 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 5/5) — BTC/USD C-M15-tweezer-top sell_stop 46168.64259219 sl46562.04351952 tp45578.5412012 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 5/5) — BTC/USD C-M15-three-inside-down sell_stop 46168.64259219 sl46562.04351952 tp45578.5412012 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** SKIP — ETH/USD S13-ichimoku-short: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — ETH/USD S21-pivot-R1-long: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — ETH/USD C-M15-tweezer-top: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — ETH/USD C-M15-three-inside-down: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — XRP/USD S11-dc20-short: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — XRP/USD S13-ichimoku-short: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — XRP/USD C-M15-marubozu: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — XRP/USD C-M15-tweezer-top: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — XRP/USD C-M15-three-inside-down: already have pending/position in play
+- **12-21 00:31 UTC** CANDIDATE(score 4/5) — SOL/USD S11-dc20-short sell_stop 58.75267104 sl59.22397376 tp57.3387629 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 4/5) — SOL/USD S13-ichimoku-short sell_stop 59.16900656 sl60.14198688 tp57.7887629 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 5/5) — SOL/USD C-M15-tweezer-top sell_stop 59.08267104 sl59.6583224 tp58.219194 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 5/5) — SOL/USD C-M15-three-inside-down sell_stop 59.08267104 sl59.6583224 tp58.219194 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 3/5) — DOGE/USD S11-dc20-short sell_stop 0.04845115 sl0.04886308 tp0.04721538 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 3/5) — DOGE/USD S13-ichimoku-short sell_stop 0.04849173 sl0.04973154 tp0.04728538 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** RE-ANCHORED — DOGE/USD S21-pivot-R1-long: trigger 0.04820218 is already through the tape 0.04858 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-21 00:31 UTC** ORDER BOOKED — DOGE/USD S21-pivot-R1-long (score 3/5) stop buy_stop qty 40035.658426 @ 0.04858 sl0.04670667 tp0.05101667 · risk $75.00 · fees ~$1.91 (0.03R)
+- **12-21 00:31 UTC** CANDIDATE(score 5/5) — DOGE/USD C-M15-tweezer-top sell_stop 0.04855115 sl0.04900712 tp0.04786721 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 5/5) — DOGE/USD C-M15-three-inside-down sell_stop 0.04855115 sl0.04900712 tp0.04786721 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** SKIP — ADA/USD S13-ichimoku-short: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — ADA/USD C-M15-marubozu: already have pending/position in play
+- **12-21 00:31 UTC** SKIP — ADA/USD C-M15-three-outside-down: already have pending/position in play
+- **12-21 00:31 UTC** CANDIDATE(score 4/5) — BCH/USD S13-ichimoku-short sell_stop 182.1124045 sl184.570191 tp178.04526597 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 3/5) — AVAX/USD S13-ichimoku-short sell_stop 5.94412787 sl6.04024426 tp5.83654207 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-marubozu sell_stop 5.94475191 sl5.98912022 tp5.87819945 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-three-inside-down sell_stop 5.94475191 sl5.98912022 tp5.87819945 — paper-graded (spot can't short)
+- **12-21 00:31 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 2 pendings · 4 positions equity $73503.96 · 9s · venue fees $837.70 to date @ 0.02/0.05%
