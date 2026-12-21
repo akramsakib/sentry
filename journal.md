@@ -2984,3 +2984,32 @@
 - **12-21 06:15 UTC** SKIP — LTC/USD C-H1-tweezer-bottom: already have pending/position in play
 - **12-21 06:15 UTC** SKIP — LTC/USD C-M15-shooting-star: already have pending/position in play
 - **12-21 06:15 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 2 pendings · 4 positions equity $73129.36 · 10s · venue fees $848.48 to date @ 0.02/0.05%
+- **12-21 15:38 UTC** EXPIRED — DOGE/USD S21-pivot-R1-long: entry trigger rested 15.1 h (>6 h), setup no longer valid
+- **12-21 15:38 UTC** EXPIRED — BTC/USD S23-spring-long: entry trigger rested 9.4 h (>6 h), setup no longer valid
+- **12-21 15:38 UTC** CLOSED LTC/USD — graded win (+1.05R net of 0.03R in venue fees) from exit 42.788
+- **12-21 15:38 UTC** CANCEL leftover LTC/USD order sentryprot1797602301 after close
+- **12-21 15:38 UTC** CANCEL leftover LTC/USD order sentryprot1797663308 after close
+- **12-21 15:38 UTC** CANCEL leftover LTC/USD order sentryprot1797731935 after close
+- **12-21 15:38 UTC** CANCEL leftover LTC/USD order sentryprot1797801609 after close
+- **12-21 15:38 UTC** CANCEL leftover LTC/USD order sentryprot1797813117 after close
+- **12-21 15:38 UTC** CLOSED XRP/USD — graded loss (-0.75R net of 0.03R in venue fees) from exit 0.7685
+- **12-21 15:38 UTC** CANDIDATE(score 4/5) — BTC/USD S2-breakdown-short sell_stop 44746.74808509 sl46181.85191491 tp42594.09234036 — paper-graded (spot can't short)
+- **12-21 15:38 UTC** ORDER BOOKED — BTC/USD C-H1-tweezer-bottom (score 3/5) stop buy_stop qty 0.184025 @ 45207.00076596 sl44799.44808509 tp45818.32978727 · risk $75.00 · fees ~$8.28 (0.11R)
+- **12-21 15:38 UTC** ORDER BOOKED — BTC/USD C-H1-three-outside-up (score 3/5) stop buy_stop qty 0.184025 @ 45207.00076596 sl44799.44808509 tp45818.32978727 · risk $75.00 · fees ~$8.28 (0.11R)
+- **12-21 15:38 UTC** SKIP — ETH/USD S23-spring-long: already have pending/position in play
+- **12-21 15:38 UTC** SKIP — ETH/USD C-H1-bull-harami: already have pending/position in play
+- **12-21 15:38 UTC** CANDIDATE(score 4/5) — XRP/USD S11-dc55-short sell_stop 0.75387671 sl0.75823973 tp0.74078765 — paper-graded (spot can't short)
+- **12-21 15:38 UTC** CANDIDATE(score 4/5) — DOGE/USD S2-breakdown-short sell_stop 0.04747249 sl0.04881751 tp0.04545495 — paper-graded (spot can't short)
+- **12-21 15:38 UTC** ORDER BOOKED — DOGE/USD C-H1-tweezer-bottom (score 4/5) stop buy_stop qty 215275.983811 @ 0.04800701 sl0.04754249 tp0.04870378 · risk $100.00 · fees ~$10.28 (0.10R)
+- **12-21 15:38 UTC** ORDER BOOKED — DOGE/USD C-H1-bull-harami (score 4/5) stop buy_stop qty 215275.983811 @ 0.04800701 sl0.04754249 tp0.04870378 · risk $100.00 · fees ~$10.28 (0.10R)
+- **12-21 15:38 UTC** SKIP — ADA/USD S22-rsi-bull-div: already have pending/position in play
+- **12-21 15:38 UTC** NOTE — LINK/USD C-H1-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-21 15:38 UTC** NOTE — LINK/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-21 15:38 UTC** CANDIDATE(score 3/5) — LTC/USD S13-ichimoku-short sell_stop 41.56374244 sl42.92751511 tp40.6582225 — paper-graded (spot can't short)
+- **12-21 15:38 UTC** NOTE — LTC/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-21 15:38 UTC** NOTE — BCH/USD S18-ma-revert-long: soft cap on open items (6) — advisory, skipping
+- **12-21 15:38 UTC** CANDIDATE(score 4/5) — BCH/USD S11-dc20-short sell_stop 173.45290351 sl174.69257892 tp169.73387731 — paper-graded (spot can't short)
+- **12-21 15:38 UTC** CANDIDATE(score 4/5) — BCH/USD S11-dc55-short sell_stop 173.45290351 sl174.69257892 tp169.73387731 — paper-graded (spot can't short)
+- **12-21 15:38 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-bear-harami sell_stop 173.09290351 sl174.52274122 tp170.94814696 — paper-graded (spot can't short)
+- **12-21 15:38 UTC** NOTE — AVAX/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-21 15:38 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $69604.10 · 9s · venue fees $851.34 to date @ 0.02/0.05%
