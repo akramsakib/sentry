@@ -3013,3 +3013,25 @@
 - **12-21 15:38 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-bear-harami sell_stop 173.09290351 sl174.52274122 tp170.94814696 — paper-graded (spot can't short)
 - **12-21 15:38 UTC** NOTE — AVAX/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-21 15:38 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $69604.10 · 9s · venue fees $851.34 to date @ 0.02/0.05%
+- **12-21 22:44 UTC** EXPIRED — BTC/USD C-H1-tweezer-bottom: entry trigger rested 7.1 h (>6 h), setup no longer valid
+- **12-21 22:44 UTC** EXPIRED — BTC/USD C-H1-three-outside-up: entry trigger rested 7.1 h (>6 h), setup no longer valid
+- **12-21 22:44 UTC** EXPIRED — DOGE/USD C-H1-tweezer-bottom: entry trigger rested 7.1 h (>6 h), setup no longer valid
+- **12-21 22:44 UTC** EXPIRED — DOGE/USD C-H1-bull-harami: entry trigger rested 7.1 h (>6 h), setup no longer valid
+- **12-21 22:44 UTC** CANDIDATE(score 4/5) — BTC/USD S1-pullback-short sell_limit 45258.71782052 sl45553.89790352 tp44815.94769602 — paper-graded (spot can't short)
+- **12-21 22:44 UTC** CANDIDATE(score 4/5) — BTC/USD S18-rsi2-short sell_limit 45118.4 sl45578.70993692 tp44543.01257886 — paper-graded (spot can't short)
+- **12-21 22:44 UTC** CANDIDATE(score 4/5) — BTC/USD S24-fib-short sell_stop 44384.64083859 sl45336.93780705 tp43600.04503154 — paper-graded (spot can't short)
+- **12-21 22:44 UTC** SKIP — ETH/USD S18-rsi2-short: already have pending/position in play
+- **12-21 22:44 UTC** CANDIDATE(score 4/5) — XRP/USD S18-rsi2-short sell_limit 0.7561 sl0.76352573 tp0.74681784 — paper-graded (spot can't short)
+- **12-21 22:44 UTC** RE-ANCHORED — XRP/USD S23-spring-long: trigger 0.75151881 is already through the tape 0.7561 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-21 22:44 UTC** ORDER BOOKED — XRP/USD S23-spring-long (score 3/5) stop buy_stop qty 5120.492004 @ 0.7561 sl0.74145297 tp0.76700534 · risk $75.00 · fees ~$3.83 (0.05R)
+- **12-21 22:44 UTC** RE-ANCHORED — SOL/USD C-H1-hammer/takuri: trigger 57.28533635 is already through the tape 58.11 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-21 22:44 UTC** ORDER BOOKED — SOL/USD C-H1-hammer/takuri (score 4/5) stop buy_stop qty 58.880995 @ 58.11 sl56.41165914 tp58.59585216 · risk $100.00 · fees ~$3.37 (0.03R)
+- **12-21 22:44 UTC** CANDIDATE(score 4/5) — DOGE/USD S18-rsi2-short sell_limit 0.04787 sl0.04841349 tp0.04719064 — paper-graded (spot can't short)
+- **12-21 22:44 UTC** SKIP — ADA/USD S18-rsi2-short: already have pending/position in play
+- **12-21 22:44 UTC** SKIP — ADA/USD C-M15-morning-star: already have pending/position in play
+- **12-21 22:44 UTC** SKIP — ADA/USD C-M15-three-inside-up: already have pending/position in play
+- **12-21 22:44 UTC** RE-ANCHORED — LTC/USD S23-spring-long: trigger 41.64251732 is already through the tape 41.69 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-21 22:44 UTC** ORDER BOOKED — LTC/USD S23-spring-long (score 4/5) stop buy_stop qty 147.864837 @ 41.69 sl41.01370669 tp42.60609701 · risk $100.00 · fees ~$6.11 (0.06R)
+- **12-21 22:44 UTC** ORDER BOOKED — LTC/USD C-M15-tweezer-bottom (score 4/5) stop buy_stop qty 386.382893 @ 41.77251732 sl41.51370669 tp42.16073327 · risk $100.00 · fees ~$16.09 (0.16R)
+- **12-21 22:44 UTC** CANDIDATE(score 3/5) — AVAX/USD S18-rsi2-short sell_limit 5.762 sl5.81622069 tp5.69422413 — paper-graded (spot can't short)
+- **12-21 22:44 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $70249.55 · 12s · venue fees $851.34 to date @ 0.02/0.05%
