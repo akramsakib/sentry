@@ -3084,3 +3084,18 @@
 - **12-22 10:44 UTC** ORDER BOOKED — BCH/USD C-H1-tweezer-bottom (score 5/5) stop buy_stop qty 26.217404 @ 179.72795009 sl174.96012478 tp186.87968806 · risk $125.00 · fees ~$4.65 (0.04R)
 - **12-22 10:44 UTC** CANDIDATE(score 4/5) — AVAX/USD S18-rsi2-short sell_limit 5.706 sl5.76251355 tp5.63535806 — paper-graded (spot can't short)
 - **12-22 10:44 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 3 positions equity $70116.56 · 7s · venue fees $862.49 to date @ 0.02/0.05%
+- **12-22 17:43 UTC** EXPIRED — SOL/USD C-M15-tweezer-bottom: entry trigger rested 7.0 h (>6 h), setup no longer valid
+- **12-22 17:43 UTC** EXPIRED — BCH/USD C-H1-tweezer-bottom: entry trigger rested 7.0 h (>6 h), setup no longer valid
+- **12-22 17:43 UTC** CLOSED ADA/USD — graded loss (-0.96R net of 0.01R in venue fees) from exit 0.12574
+- **12-22 17:43 UTC** EXIT LTC/USD: price crossed stop 41.77251732 (cur 41.459) — market close
+- **12-22 17:43 UTC** CANDIDATE(score 4/5) — BTC/USD S22-rsi-bear-div sell_stop 45111.58115707 sl45746.04710733 tp44159.88223168 — paper-graded (spot can't short)
+- **12-22 17:43 UTC** CANDIDATE(score 3/5) — SOL/USD S22-rsi-bear-div sell_stop 57.1515658 sl57.9060855 tp56.01978625 — paper-graded (spot can't short)
+- **12-22 17:43 UTC** ORDER BOOKED — DOGE/USD C-H1-hammer/takuri (score 4/5) stop buy_stop qty 125470.514429 @ 0.04780057 sl0.04700357 tp0.04899609 · risk $100.00 · fees ~$5.95 (0.06R)
+- **12-22 17:43 UTC** CANDIDATE(score 3/5) — ADA/USD S13-ichimoku-short sell_stop 0.12240409 sl0.12509182 tp0.11972667 — paper-graded (spot can't short)
+- **12-22 17:43 UTC** CANDIDATE(score 3/5) — ADA/USD C-M15-evening-star sell_stop 0.12246939 sl0.12322651 tp0.12133371 — paper-graded (spot can't short)
+- **12-22 17:43 UTC** CANDIDATE(score 4/5) — BCH/USD S13-ichimoku-short sell_stop 175.4169459 sl179.0311082 tp171.00187319 — paper-graded (spot can't short)
+- **12-22 17:43 UTC** RE-ANCHORED — AVAX/USD S4-band-fade-long: trigger 5.57603635 is already through the tape 5.559 — entering at market, R recomputed (limit must rest on the far side of the tape (pullback), or it fills instantly)
+- **12-22 17:43 UTC** ORDER BOOKED — AVAX/USD S4-band-fade-long (score 3/5) limit buy_limit qty 2589.070051 @ 5.5506615 (collar on 5.559) sl5.53003207 tp5.6778 · risk $75.00 · fees ~$14.36 (0.19R)
+- **12-22 17:43 UTC** ORDER BOOKED — AVAX/USD S23-spring-long (score 4/5) stop buy_stop qty 1283.730665 @ 5.63282799 sl5.55493003 tp5.75263674 · risk $100.00 · fees ~$7.18 (0.07R)
+- **12-22 17:44 UTC** ORDER BOOKED — AVAX/USD C-M15-hammer/takuri (score 3/5) stop buy_stop qty 2895.980996 @ 5.57982799 sl5.55393003 tp5.61867493 · risk $75.00 · fees ~$16.12 (0.21R)
+- **12-22 17:44 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $67873.30 · 9s · venue fees $881.43 to date @ 0.02/0.05%
