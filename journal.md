@@ -3151,3 +3151,25 @@
 - **12-22 22:30 UTC** SKIP — AVAX/USD C-H1-marubozu: already have pending/position in play
 - **12-22 22:30 UTC** SKIP — AVAX/USD C-M15-three-soldiers: already have pending/position in play
 - **12-22 22:30 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 3 new · 3 pendings · 3 positions equity $79560.70 · 10s · venue fees $897.30 to date @ 0.02/0.05%
+- **12-23 02:53 UTC** CLOSED ETH/USD — graded win (+1.56R net of 0.01R in venue fees) from exit 1568.79
+- **12-23 02:53 UTC** CANCEL leftover ETH/USD order sentryprot1796506925 after close
+- **12-23 02:53 UTC** CANCEL leftover ETH/USD order sentryprot1797632919 after close
+- **12-23 02:53 UTC** CANCEL leftover ETH/USD order sentryprot1797701219 after close
+- **12-23 02:53 UTC** CANCEL leftover ETH/USD order sentryprot1797752839 after close
+- **12-23 02:53 UTC** CANCEL leftover ETH/USD order sentryprot1797789541 after close
+- **12-23 02:53 UTC** BE +1R: AVAX/USD stop -> entry 5.57982799
+- **12-23 02:53 UTC** BE +1R: DOGE/USD stop -> entry 0.04780057
+- **12-23 02:53 UTC** FILL — BTC/USD S13-ichimoku-long 0.016017474678814984@48708.51356677 sl45586.92286645 tp49863.53231267
+- **12-23 02:53 UTC** FILL — BTC/USD C-H1-marubozu 0.014886464162449532@48624.0 sl45265.24405538 tp49965.23986155
+- **12-23 02:53 UTC** FILL — SOL/USD S13-ichimoku-long 13.693467474650259@61.57879204 sl57.92741593 tp63.2022832
+- **12-23 02:53 UTC** SKIP — BTC/USD S13-ichimoku-long: already have pending/position in play
+- **12-23 02:53 UTC** ORDER BOOKED — ETH/USD S13-ichimoku-long (score 4/5) stop buy_stop qty 2.836868 @ 1525.53835631 sl1507.91328738 tp1569.24922585 · risk $50.00 · fees ~$4.30 (0.09R)
+- **12-23 02:53 UTC** RE-ANCHORED — ETH/USD C-M15-homing-pigeon: trigger 1519.942238 is already through the tape 1522.34 — entering at market, R recomputed (stop must sit beyond the tape (breakout trigger), not under it)
+- **12-23 02:53 UTC** ORDER BOOKED — ETH/USD C-M15-homing-pigeon (score 3/5) stop buy_stop qty 2.376359 @ 1522.34 sl1501.29940615 tp1547.90648462 · risk $50.00 · fees ~$3.59 (0.07R)
+- **12-23 02:53 UTC** CANDIDATE(score 4/5) — XRP/USD S21-pivot-S1-short sell_stop 0.76740108 sl0.78483333 tp0.73543333 — paper-graded (spot can't short)
+- **12-23 02:53 UTC** SKIP — SOL/USD C-M15-homing-pigeon: already have pending/position in play
+- **12-23 02:53 UTC** SKIP — DOGE/USD C-H1-marubozu: already have pending/position in play
+- **12-23 02:53 UTC** CANDIDATE(score 3/5) — LTC/USD C-M15-evening-star sell_stop 41.25840007 sl41.86399984 tp40.35000041 — paper-graded (spot can't short)
+- **12-23 02:53 UTC** CANDIDATE(score 4/5) — BCH/USD S21-pivot-S1-short sell_stop 179.63182534 sl184.27333333 tp171.14333333 — paper-graded (spot can't short)
+- **12-23 02:53 UTC** SKIP — AVAX/USD C-M15-homing-pigeon: already have pending/position in play
+- **12-23 02:53 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $71758.43 · 8s · venue fees $898.74 to date @ 0.02/0.05%
