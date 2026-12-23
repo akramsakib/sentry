@@ -3220,3 +3220,17 @@
 - **12-23 16:50 UTC** SKIP — AVAX/USD S23-spring-long: already have pending/position in play
 - **12-23 16:50 UTC** SKIP — AVAX/USD C-M15-three-soldiers: already have pending/position in play
 - **12-23 16:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $71536.04 · 13s · venue fees $906.11 to date @ 0.02/0.05%
+- **12-23 21:40 UTC** FILL — XRP/USD S23-spring-long 4168.15678271649@0.7632 sl0.75120429 tp0.77925039
+- **12-23 21:40 UTC** FILL — XRP/USD C-M15-tweezer-bottom 10651.918730121026@0.76349828 sl0.75880429 tp0.77053928
+- **12-23 21:40 UTC** CANDIDATE(score 4/5) — ETH/USD C-M15-evening-star sell_stop 1509.53317911 sl1527.32205221 tp1482.84986947 — paper-graded (spot can't short)
+- **12-23 21:40 UTC** SKIP — XRP/USD S22-rsi-bear-div: already have pending/position in play
+- **12-23 21:40 UTC** SKIP — XRP/USD S23-upthrust-short: already have pending/position in play
+- **12-23 21:40 UTC** SKIP — XRP/USD C-H1-tweezer-top: already have pending/position in play
+- **12-23 21:40 UTC** SKIP — DOGE/USD C-M15-evening-star: already have pending/position in play
+- **12-23 21:40 UTC** CANDIDATE(score 5/5) — ADA/USD C-M15-evening-star sell_stop 0.12624862 sl0.12757844 tp0.12425389 — paper-graded (spot can't short)
+- **12-23 21:40 UTC** CANDIDATE(score 3/5) — LINK/USD C-H1-tweezer-top sell_stop 7.6650569 sl7.74585775 tp7.54385561 — paper-graded (spot can't short)
+- **12-23 21:40 UTC** CANDIDATE(score 4/5) — LINK/USD C-M15-evening-star sell_stop 7.6530569 sl7.73485775 tp7.53035561 — paper-graded (spot can't short)
+- **12-23 21:40 UTC** ORDER BOOKED — BCH/USD S1-pullback-long (score 4/5) limit buy_limit qty 18.383927 @ 181.35261765 sl178.63285056 tp185.43226829 · risk $50.00 · fees ~$3.31 (0.07R)
+- **12-23 21:40 UTC** CANDIDATE(score 4/5) — BCH/USD C-H1-shooting-star sell_stop 181.82714022 sl183.85714944 tp178.7821264 — paper-graded (spot can't short)
+- **12-23 21:40 UTC** SKIP — AVAX/USD C-M15-evening-star: already have pending/position in play
+- **12-23 21:40 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $72592.20 · 9s · venue fees $906.11 to date @ 0.02/0.05%
