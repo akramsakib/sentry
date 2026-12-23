@@ -3173,3 +3173,26 @@
 - **12-23 02:53 UTC** CANDIDATE(score 4/5) — BCH/USD S21-pivot-S1-short sell_stop 179.63182534 sl184.27333333 tp171.14333333 — paper-graded (spot can't short)
 - **12-23 02:53 UTC** SKIP — AVAX/USD C-M15-homing-pigeon: already have pending/position in play
 - **12-23 02:53 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $71758.43 · 8s · venue fees $898.74 to date @ 0.02/0.05%
+- **12-23 09:30 UTC** EXPIRED — ETH/USD S13-ichimoku-long: entry trigger rested 6.6 h (>6 h), setup no longer valid
+- **12-23 09:30 UTC** EXPIRED — ETH/USD C-M15-homing-pigeon: entry trigger rested 6.6 h (>6 h), setup no longer valid
+- **12-23 09:30 UTC** ORDER BOOKED — XRP/USD S13-ichimoku-long (score 3/5) stop buy_stop qty 6641.014641 @ 0.77299299 sl0.76546402 tp0.79066389 · risk $50.00 · fees ~$5.11 (0.10R)
+- **12-23 09:30 UTC** CANDIDATE(score 4/5) — XRP/USD C-M15-three-outside-down sell_stop 0.76863801 sl0.77465499 tp0.75961253 — paper-graded (spot can't short)
+- **12-23 09:30 UTC** SKIP — SOL/USD S18-rsi2-long: already have pending/position in play
+- **12-23 09:30 UTC** SKIP — SOL/USD C-H1-marubozu: already have pending/position in play
+- **12-23 09:30 UTC** SKIP — DOGE/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-23 09:30 UTC** SKIP — DOGE/USD C-H1-morning-star: already have pending/position in play
+- **12-23 09:30 UTC** SKIP — DOGE/USD C-H1-three-inside-up: already have pending/position in play
+- **12-23 09:30 UTC** ORDER BOOKED — ADA/USD C-H1-bull-engulfing (score 5/5) stop buy_stop qty 26870.070209 @ 0.12757354 sl0.12526614 tp0.13103465 · risk $62.00 · fees ~$3.40 (0.06R)
+- **12-23 09:30 UTC** NOTE — ADA/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-23 09:30 UTC** NOTE — ADA/USD C-H1-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-23 09:30 UTC** NOTE — LINK/USD C-H1-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-23 09:30 UTC** NOTE — LINK/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-23 09:30 UTC** NOTE — LINK/USD C-H1-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-23 09:30 UTC** NOTE — LINK/USD C-M15-bull-harami: soft cap on open items (6) — advisory, skipping
+- **12-23 09:30 UTC** CANDIDATE(score 3/5) — LTC/USD S13-ichimoku-short sell_stop 42.00962944 sl42.45574113 tp40.91123173 — paper-graded (spot can't short)
+- **12-23 09:30 UTC** NOTE — LTC/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-23 09:30 UTC** CANDIDATE(score 3/5) — BCH/USD C-H1-tweezer-top sell_stop 179.69160159 sl181.87099602 tp176.42250996 — paper-graded (spot can't short)
+- **12-23 09:30 UTC** SKIP — AVAX/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-23 09:30 UTC** SKIP — AVAX/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-23 09:30 UTC** SKIP — AVAX/USD C-H1-three-outside-up: already have pending/position in play
+- **12-23 09:30 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $72557.77 · 12s · venue fees $900.46 to date @ 0.02/0.05%
