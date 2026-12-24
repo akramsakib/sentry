@@ -3304,3 +3304,17 @@
 - **12-24 15:45 UTC** CANDIDATE(score 4/5) — LTC/USD C-M15-bear-harami sell_stop 41.97825562 sl42.67436094 tp40.93409764 — paper-graded (spot can't short)
 - **12-24 15:45 UTC** CANDIDATE(score 4/5) — BCH/USD C-M15-tweezer-top sell_stop 184.40196806 sl187.58507985 tp179.62730038 — paper-graded (spot can't short)
 - **12-24 15:45 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $81067.28 · 9s · venue fees $907.67 to date @ 0.02/0.05%
+- **12-24 20:54 UTC** CLOSED DOGE/USD — graded win (+3.91R net of 0.06R in venue fees) from exit 0.05097
+- **12-24 20:54 UTC** CANCEL leftover DOGE/USD order sentryprot1797994400 after close
+- **12-24 20:54 UTC** CANCEL leftover DOGE/USD order sentryprot1798018201 after close
+- **12-24 20:54 UTC** CANCEL leftover DOGE/USD order sentryprot1798044599 after close
+- **12-24 20:54 UTC** CANCEL leftover DOGE/USD order sentryprot1798062007 after close
+- **12-24 20:54 UTC** CANCEL leftover DOGE/USD order sentryprot1798077306 after close
+- **12-24 20:54 UTC** CANCEL leftover DOGE/USD order sentryprot1798127108 after close
+- **12-24 20:54 UTC** SKIP — BTC/USD C-H1-evening-star: already have pending/position in play
+- **12-24 20:54 UTC** ORDER BOOKED — ETH/USD C-M15-three-inside-up (score 5/5) stop buy_stop qty 5.498773 @ 1546.76638428 sl1524.03403931 tp1580.86490173 · risk $125.00 · fees ~$8.44 (0.07R)
+- **12-24 20:54 UTC** NOTE — LINK/USD S21-pivot-R1-long: soft cap on open items (6) — advisory, skipping
+- **12-24 20:54 UTC** CANDIDATE(score 3/5) — LTC/USD S13-ichimoku-short sell_stop 42.14593017 sl42.39813967 tp41.27030911 — paper-graded (spot can't short)
+- **12-24 20:54 UTC** CANDIDATE(score 4/5) — LTC/USD C-H1-three-outside-down sell_stop 41.81728678 sl42.45678306 tp40.85804236 — paper-graded (spot can't short)
+- **12-24 20:54 UTC** NOTE — BCH/USD C-M15-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-24 20:54 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 2 pendings · 4 positions equity $76540.30 · 13s · venue fees $913.47 to date @ 0.02/0.05%
