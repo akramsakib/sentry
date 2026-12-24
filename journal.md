@@ -3251,3 +3251,37 @@
 - **12-24 01:55 UTC** SKIP — AVAX/USD S22-rsi-bear-div: already have pending/position in play
 - **12-24 01:55 UTC** SKIP — AVAX/USD C-M15-tweezer-top: already have pending/position in play
 - **12-24 01:55 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 1 pendings · 5 positions equity $74514.99 · 12s · venue fees $906.11 to date @ 0.02/0.05%
+- **12-24 08:13 UTC** EXPIRED — BCH/USD S1-pullback-long: entry trigger rested 10.6 h (>6 h), setup no longer valid
+- **12-24 08:13 UTC** SKIP — BTC/USD S13-ichimoku-long: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — BTC/USD S23-upthrust-short: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — BTC/USD C-H1-tweezer-top: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — BTC/USD C-M15-bear-harami: already have pending/position in play
+- **12-24 08:13 UTC** CANDIDATE(score 3/5) — ETH/USD S4-band-fade-short sell_limit 1551.1175758 sl1568.67705576 tp1522.0285 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** ORDER BOOKED — ETH/USD S13-ichimoku-long (score 4/5) stop buy_stop qty 1.995698 @ 1562.22926394 sl1512.12147212 tp1591.60253778 · risk $100.00 · fees ~$3.07 (0.03R)
+- **12-24 08:13 UTC** CANDIDATE(score 3/5) — ETH/USD S23-upthrust-short sell_stop 1536.16715737 sl1555.41210657 tp1506.80808129 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** SKIP — XRP/USD S18-ma-revert-short: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — XRP/USD S13-ichimoku-long: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — XRP/USD S23-upthrust-short: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — XRP/USD C-H1-gravestone: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — SOL/USD S13-ichimoku-long: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — SOL/USD S22-rsi-bear-div: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — SOL/USD C-H1-tweezer-top: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — DOGE/USD S13-ichimoku-long: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — DOGE/USD S23-upthrust-short: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — DOGE/USD C-H1-tweezer-top: already have pending/position in play
+- **12-24 08:13 UTC** NOTE — ADA/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-24 08:13 UTC** CANDIDATE(score 4/5) — ADA/USD S23-upthrust-short sell_stop 0.12807553 sl0.12961117 tp0.12574299 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** CANDIDATE(score 4/5) — ADA/USD C-H1-tweezer-top sell_stop 0.12807553 sl0.12961117 tp0.12577208 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** NOTE — LINK/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-24 08:13 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-24 08:13 UTC** CANDIDATE(score 3/5) — LTC/USD S23-upthrust-short sell_stop 42.17952311 sl42.74119222 tp41.32132944 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** CANDIDATE(score 4/5) — LTC/USD C-M15-tweezer-top sell_stop 42.23952311 sl42.58119222 tp41.72701946 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** CANDIDATE(score 4/5) — LTC/USD C-M15-three-outside-down sell_stop 42.23952311 sl42.58119222 tp41.72701946 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** NOTE — BCH/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-24 08:13 UTC** CANDIDATE(score 4/5) — BCH/USD S23-upthrust-short sell_stop 183.0316821 sl184.50579474 tp180.83141978 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** CANDIDATE(score 4/5) — BCH/USD C-H1-bear-harami sell_stop 183.0316821 sl184.50579474 tp180.82051315 — paper-graded (spot can't short)
+- **12-24 08:13 UTC** SKIP — AVAX/USD S4-band-fade-short: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — AVAX/USD S18-ma-revert-short: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — AVAX/USD S13-ichimoku-long: already have pending/position in play
+- **12-24 08:13 UTC** SKIP — AVAX/USD S23-upthrust-short: already have pending/position in play
+- **12-24 08:13 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $77132.01 · 10s · venue fees $906.11 to date @ 0.02/0.05%
