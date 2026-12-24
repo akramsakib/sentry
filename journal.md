@@ -3285,3 +3285,22 @@
 - **12-24 08:13 UTC** SKIP — AVAX/USD S13-ichimoku-long: already have pending/position in play
 - **12-24 08:13 UTC** SKIP — AVAX/USD S23-upthrust-short: already have pending/position in play
 - **12-24 08:13 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $77132.01 · 10s · venue fees $906.11 to date @ 0.02/0.05%
+- **12-24 15:45 UTC** EXPIRED — ETH/USD S13-ichimoku-long: entry trigger rested 7.5 h (>6 h), setup no longer valid
+- **12-24 15:45 UTC** SKIP — BTC/USD S4-band-fade-short: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — BTC/USD S18-ma-revert-short: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — BTC/USD C-M15-marubozu: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — XRP/USD S16-inside-long: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — XRP/USD S16-inside-short: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — SOL/USD S18-ma-revert-short: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — SOL/USD S16-inside-long: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — SOL/USD S16-inside-short: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — SOL/USD S23-upthrust-short: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — DOGE/USD S16-inside-long: already have pending/position in play
+- **12-24 15:45 UTC** SKIP — DOGE/USD S16-inside-short: already have pending/position in play
+- **12-24 15:45 UTC** CANDIDATE(score 3/5) — ADA/USD S18-ma-revert-short sell_limit 0.1324 sl0.13364845 tp0.12905687 — paper-graded (spot can't short)
+- **12-24 15:45 UTC** ORDER BOOKED — ADA/USD S16-inside-long (score 3/5) stop buy_stop qty 21204.710273 @ 0.13462484 sl0.13108789 tp0.13637267 · risk $75.00 · fees ~$2.82 (0.04R)
+- **12-24 15:45 UTC** CANDIDATE(score 4/5) — ADA/USD S16-inside-short sell_stop 0.13127516 sl0.13481211 tp0.12952733 — paper-graded (spot can't short)
+- **12-24 15:45 UTC** NOTE — ADA/USD C-M15-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-24 15:45 UTC** CANDIDATE(score 4/5) — LTC/USD C-M15-bear-harami sell_stop 41.97825562 sl42.67436094 tp40.93409764 — paper-graded (spot can't short)
+- **12-24 15:45 UTC** CANDIDATE(score 4/5) — BCH/USD C-M15-tweezer-top sell_stop 184.40196806 sl187.58507985 tp179.62730038 — paper-graded (spot can't short)
+- **12-24 15:45 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $81067.28 · 9s · venue fees $907.67 to date @ 0.02/0.05%
