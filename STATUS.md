@@ -2,7 +2,7 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-23 21:40 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-110,504.85 · equity $72,592.20
+**2026-12-24 01:55 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-110,504.85 · equity $74,514.99
 
 _Venue cost: 0.02 % maker / 0.05 % taker per side · **$906.11 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
@@ -10,7 +10,7 @@ _Venue cost: 0.02 % maker / 0.05 % taker per side · **$906.11 paid on this book
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| BCH/USD | buy_limit | 181.35262 | 18.3839 | $3,334 | $50.00 | 181.83 | -0.26% | 0 min |
+| BCH/USD | buy_limit | 181.35262 | 18.3839 | $3,334 | $50.00 | 182.75 | -0.76% | 255 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
@@ -18,36 +18,36 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| AVAX/USD | 2895.98 | 5.579828 | 5.774 | $562.32 | 5.55393 | 5.6186749 | +7.50R |
-| BTC/USD | 0.0148865 | 48624 | 46859.24 | $-26.27 | 45265.244 | 49965.24 | -0.53R |
-| DOGE/USD | 125471 | 0.04780057 | 0.04932 | $190.64 | 0.04700357 | 0.04899609 | +1.91R |
-| SOL/USD | 13.6935 | 61.578792 | 58.65 | $-40.11 | 57.927416 | 63.202283 | -0.80R |
-| XRP/USD | 10651.9 | 0.76349828 | 0.7686 | $54.34 | 0.75880429 | 0.77053928 | +1.09R |
+| AVAX/USD | 2895.98 | 5.579828 | 5.846 | $770.83 | 5.55393 | 5.6186749 | +10.28R |
+| BTC/USD | 0.0148865 | 48624 | 47074.22 | $-23.07 | 45265.244 | 49965.24 | -0.46R |
+| DOGE/USD | 125471 | 0.04780057 | 0.04971 | $239.58 | 0.04700357 | 0.04899609 | +2.40R |
+| SOL/USD | 13.6935 | 61.578792 | 59.08 | $-34.22 | 57.927416 | 63.202283 | -0.68R |
+| XRP/USD | 10651.9 | 0.76349828 | 0.7743 | $115.06 | 0.75880429 | 0.77053928 | +2.30R |
 
-## Last 12 signals (1923 ever logged)
+## Last 12 signals (1935 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-23 21:40 | AVAX/USD | C-M15-evening-star | 5/5 | 5.7244271 | 5.7959322 | 5.6171695 | $62.00 | not fired (guard/duplicate) |
-| 12-23 21:40 | BCH/USD | C-H1-shooting-star | 4/5 | 181.82714 | 183.85715 | 178.78213 | $50.00 | paper-graded (spot cannot short) |
-| 12-23 21:40 | BCH/USD | S1-pullback-long | 4/5 | 181.35262 | 178.63285 | 185.43227 | $50.00 | order placed |
-| 12-23 21:40 | LINK/USD | C-M15-evening-star | 4/5 | 7.6530569 | 7.7348577 | 7.5303556 | $50.00 | paper-graded (spot cannot short) |
-| 12-23 21:40 | LINK/USD | C-H1-tweezer-top | 3/5 | 7.6650569 | 7.7458577 | 7.5438556 | $50.00 | paper-graded (spot cannot short) |
-| 12-23 21:40 | ADA/USD | C-M15-evening-star | 5/5 | 0.12624862 | 0.12757844 | 0.12425389 | $62.00 | paper-graded (spot cannot short) |
-| 12-23 21:40 | DOGE/USD | C-M15-evening-star | 5/5 | 0.0492154 | 0.04969651 | 0.04849372 | $62.00 | not fired (guard/duplicate) |
-| 12-23 21:40 | XRP/USD | C-H1-tweezer-top | 4/5 | 0.76937487 | 0.77611283 | 0.75926793 | $50.00 | not fired (guard/duplicate) |
-| 12-23 21:40 | XRP/USD | S23-upthrust-short | 4/5 | 0.76937487 | 0.77611283 | 0.75931926 | $50.00 | not fired (guard/duplicate) |
-| 12-23 21:40 | XRP/USD | S22-rsi-bear-div | 4/5 | 0.76757487 | 0.77721283 | 0.75311793 | $50.00 | not fired (guard/duplicate) |
-| 12-23 21:40 | ETH/USD | C-M15-evening-star | 4/5 | 1509.5332 | 1527.3221 | 1482.8499 | $50.00 | paper-graded (spot cannot short) |
-| 12-23 16:50 | AVAX/USD | C-M15-three-soldiers | 4/5 | 5.6871053 | 5.6457368 | 5.7491579 | $50.00 | not fired (guard/duplicate) |
+| 12-24 01:55 | AVAX/USD | C-M15-tweezer-top | 3/5 | 5.8233258 | 5.8591854 | 5.7695366 | $50.00 | not fired (guard/duplicate) |
+| 12-24 01:55 | AVAX/USD | S22-rsi-bear-div | 4/5 | 5.8233258 | 5.8871854 | 5.7275366 | $50.00 | not fired (guard/duplicate) |
+| 12-24 01:55 | LTC/USD | C-M15-marubozu | 3/5 | 42.042379 | 42.289052 | 41.672371 | $50.00 | paper-graded (spot cannot short) |
+| 12-24 01:55 | LINK/USD | C-M15-gravestone | 3/5 | 7.7135163 | 7.7567094 | 7.6487266 | $50.00 | paper-graded (spot cannot short) |
+| 12-24 01:55 | LINK/USD | C-M15-shooting-star | 3/5 | 7.7135163 | 7.7567094 | 7.6487266 | $50.00 | paper-graded (spot cannot short) |
+| 12-24 01:55 | ADA/USD | C-M15-tweezer-top | 4/5 | 0.12685981 | 0.12775048 | 0.12552381 | $50.00 | paper-graded (spot cannot short) |
+| 12-24 01:55 | DOGE/USD | C-M15-tweezer-top | 4/5 | 0.04956804 | 0.04986989 | 0.04911527 | $50.00 | not fired (guard/duplicate) |
+| 12-24 01:55 | SOL/USD | C-M15-tweezer-top | 4/5 | 58.953743 | 59.325643 | 58.395891 | $50.00 | not fired (guard/duplicate) |
+| 12-24 01:55 | SOL/USD | C-H1-morning-star | 3/5 | 59.336257 | 58.554357 | 60.509109 | $50.00 | not fired (guard/duplicate) |
+| 12-24 01:55 | ETH/USD | C-M15-bear-harami | 3/5 | 1524.7921 | 1535.5898 | 1508.5954 | $50.00 | paper-graded (spot cannot short) |
+| 12-24 01:55 | ETH/USD | C-M15-tweezer-top | 3/5 | 1524.7921 | 1535.5898 | 1508.5954 | $50.00 | paper-graded (spot cannot short) |
+| 12-24 01:55 | BTC/USD | C-M15-tweezer-top | 5/5 | 46988.314 | 47322.916 | 46486.411 | $62.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
-34 graded outcomes (15 win / 17 loss / 2 scratch) · win rate 47% · avg -0.10R · sizing today: score 3 -> $50.00 · score 4 -> $50.00 · score 5 -> $62.00
+34 graded outcomes (15 win / 17 loss / 2 scratch) · win rate 47% · avg -0.10R · sizing today: score 3 -> $75.00 · score 4 -> $100.00 · score 5 -> $125.00
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 1 new order(s), 10 symbols scanned
+## This cycle: 0 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
