@@ -3234,3 +3234,20 @@
 - **12-23 21:40 UTC** CANDIDATE(score 4/5) — BCH/USD C-H1-shooting-star sell_stop 181.82714022 sl183.85714944 tp178.7821264 — paper-graded (spot can't short)
 - **12-23 21:40 UTC** SKIP — AVAX/USD C-M15-evening-star: already have pending/position in play
 - **12-23 21:40 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $72592.20 · 9s · venue fees $906.11 to date @ 0.02/0.05%
+- **12-24 01:55 UTC** BE +1R: XRP/USD stop -> entry 0.76349828
+- **12-24 01:55 UTC** SKIP — BTC/USD C-M15-tweezer-top: already have pending/position in play
+- **12-24 01:55 UTC** NOTE — ETH/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-24 01:55 UTC** CANDIDATE(score 3/5) — ETH/USD C-M15-tweezer-top sell_stop 1524.79207186 sl1535.58982034 tp1508.59544915 — paper-graded (spot can't short)
+- **12-24 01:55 UTC** CANDIDATE(score 3/5) — ETH/USD C-M15-bear-harami sell_stop 1524.79207186 sl1535.58982034 tp1508.59544915 — paper-graded (spot can't short)
+- **12-24 01:55 UTC** SKIP — SOL/USD C-H1-morning-star: already have pending/position in play
+- **12-24 01:55 UTC** SKIP — SOL/USD C-M15-tweezer-top: already have pending/position in play
+- **12-24 01:55 UTC** SKIP — DOGE/USD C-M15-tweezer-top: already have pending/position in play
+- **12-24 01:55 UTC** CANDIDATE(score 4/5) — ADA/USD C-M15-tweezer-top sell_stop 0.12685981 sl0.12775048 tp0.12552381 — paper-graded (spot can't short)
+- **12-24 01:55 UTC** NOTE — LINK/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-24 01:55 UTC** CANDIDATE(score 3/5) — LINK/USD C-M15-shooting-star sell_stop 7.71351626 sl7.75670935 tp7.64872663 — paper-graded (spot can't short)
+- **12-24 01:55 UTC** CANDIDATE(score 3/5) — LINK/USD C-M15-gravestone sell_stop 7.71351626 sl7.75670935 tp7.64872663 — paper-graded (spot can't short)
+- **12-24 01:55 UTC** NOTE — LTC/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-24 01:55 UTC** CANDIDATE(score 3/5) — LTC/USD C-M15-marubozu sell_stop 42.04237934 sl42.28905165 tp41.67237088 — paper-graded (spot can't short)
+- **12-24 01:55 UTC** SKIP — AVAX/USD S22-rsi-bear-div: already have pending/position in play
+- **12-24 01:55 UTC** SKIP — AVAX/USD C-M15-tweezer-top: already have pending/position in play
+- **12-24 01:55 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 1 pendings · 5 positions equity $74514.99 · 12s · venue fees $906.11 to date @ 0.02/0.05%
