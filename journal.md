@@ -3361,3 +3361,11 @@
 - **12-25 07:37 UTC** SKIP — AVAX/USD C-M15-marubozu: already have pending/position in play
 - **12-25 07:37 UTC** SKIP — AVAX/USD C-M15-tweezer-top: already have pending/position in play
 - **12-25 07:37 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $79742.45 · 11s · venue fees $927.58 to date @ 0.02/0.05%
+- **12-25 15:10 UTC** EXPIRED — DOGE/USD S25-session-break-long: entry trigger rested 7.5 h (>6 h), setup no longer valid
+- **12-25 15:10 UTC** SKIP — XRP/USD C-H1-evening-star: already have pending/position in play
+- **12-25 15:10 UTC** SKIP — XRP/USD C-M15-evening-star: already have pending/position in play
+- **12-25 15:10 UTC** ORDER BOOKED — LTC/USD S23-spring-long (score 4/5) stop buy_stop qty 184.133425 @ 42.50802413 sl41.96493968 tp43.33893512 · risk $100.00 · fees ~$7.78 (0.08R)
+- **12-25 15:10 UTC** NOTE — LTC/USD C-H1-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-25 15:10 UTC** NOTE — LTC/USD C-H1-dragonfly: soft cap on open items (6) — advisory, skipping
+- **12-25 15:10 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-evening-star sell_stop 185.71007065 sl188.04482337 tp182.20794156 — paper-graded (spot can't short)
+- **12-25 15:10 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $77717.65 · 12s · venue fees $927.58 to date @ 0.02/0.05%
