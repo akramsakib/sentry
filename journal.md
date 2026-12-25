@@ -3369,3 +3369,17 @@
 - **12-25 15:10 UTC** NOTE — LTC/USD C-H1-dragonfly: soft cap on open items (6) — advisory, skipping
 - **12-25 15:10 UTC** CANDIDATE(score 5/5) — BCH/USD C-M15-evening-star sell_stop 185.71007065 sl188.04482337 tp182.20794156 — paper-graded (spot can't short)
 - **12-25 15:10 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $77717.65 · 12s · venue fees $927.58 to date @ 0.02/0.05%
+- **12-25 20:36 UTC** SKIP — BTC/USD S21-pivot-R1-long: already have pending/position in play
+- **12-25 20:36 UTC** SKIP — BTC/USD C-M15-evening-star: already have pending/position in play
+- **12-25 20:36 UTC** SKIP — ETH/USD S21-pivot-R1-long: already have pending/position in play
+- **12-25 20:36 UTC** SKIP — ETH/USD C-M15-evening-star: already have pending/position in play
+- **12-25 20:36 UTC** SKIP — ETH/USD C-M15-three-inside-down: already have pending/position in play
+- **12-25 20:36 UTC** SKIP — XRP/USD C-H1-three-outside-up: already have pending/position in play
+- **12-25 20:36 UTC** SKIP — SOL/USD C-M15-evening-star: already have pending/position in play
+- **12-25 20:36 UTC** CANDIDATE(score 4/5) — DOGE/USD C-M15-three-inside-down sell_stop 0.04974434 sl0.05011415 tp0.04918962 — paper-graded (spot can't short)
+- **12-25 20:36 UTC** NOTE — ADA/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-25 20:36 UTC** NOTE — LINK/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-25 20:36 UTC** CANDIDATE(score 3/5) — LINK/USD C-M15-three-outside-down sell_stop 7.8062044 sl7.859989 tp7.72552749 — paper-graded (spot can't short)
+- **12-25 20:36 UTC** NOTE — BCH/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-25 20:36 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-bear-harami sell_stop 185.9364783 sl187.00880426 tp184.32798936 — paper-graded (spot can't short)
+- **12-25 20:36 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 1 pendings · 5 positions equity $77573.64 · 11s · venue fees $927.58 to date @ 0.02/0.05%
