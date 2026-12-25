@@ -3318,3 +3318,18 @@
 - **12-24 20:54 UTC** CANDIDATE(score 4/5) — LTC/USD C-H1-three-outside-down sell_stop 41.81728678 sl42.45678306 tp40.85804236 — paper-graded (spot can't short)
 - **12-24 20:54 UTC** NOTE — BCH/USD C-M15-three-inside-up: soft cap on open items (6) — advisory, skipping
 - **12-24 20:54 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 2 pendings · 4 positions equity $76540.30 · 13s · venue fees $913.47 to date @ 0.02/0.05%
+- **12-25 01:02 UTC** EXPIRED — ADA/USD S16-inside-long: entry trigger rested 9.3 h (>6 h), setup no longer valid
+- **12-25 01:02 UTC** FILL — ETH/USD C-M15-three-inside-up 5.498772791146855@1546.76638428 sl1524.03403931 tp1580.86490173
+- **12-25 01:02 UTC** SKIP — BTC/USD S13-ichimoku-long: already have pending/position in play
+- **12-25 01:02 UTC** SKIP — ETH/USD C-M15-morning-star: already have pending/position in play
+- **12-25 01:02 UTC** SKIP — XRP/USD S13-ichimoku-long: already have pending/position in play
+- **12-25 01:02 UTC** SKIP — SOL/USD S13-ichimoku-long: already have pending/position in play
+- **12-25 01:02 UTC** ORDER BOOKED — ADA/USD S13-ichimoku-long (score 4/5) stop buy_stop qty 150856.867005 @ 0.13072096 sl0.13005808 tp0.13374073 · risk $100.00 · fees ~$19.67 (0.20R)
+- **12-25 01:02 UTC** NOTE — LINK/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-25 01:02 UTC** NOTE — LINK/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-25 01:02 UTC** NOTE — LINK/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-25 01:02 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-25 01:02 UTC** NOTE — BCH/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
+- **12-25 01:02 UTC** SKIP — AVAX/USD S22-rsi-bear-div: already have pending/position in play
+- **12-25 01:02 UTC** SKIP — AVAX/USD C-M15-three-outside-down: already have pending/position in play
+- **12-25 01:02 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $78962.19 · 9s · venue fees $917.72 to date @ 0.02/0.05%
