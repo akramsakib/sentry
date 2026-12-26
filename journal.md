@@ -3468,3 +3468,13 @@
 - **12-26 18:27 UTC** NOTE — AVAX/USD S22-rsi-bull-div: soft cap on open items (6) — advisory, skipping
 - **12-26 18:27 UTC** NOTE — AVAX/USD C-M15-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-26 18:27 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 2 pendings · 4 positions equity $76051.50 · 7s · venue fees $963.42 to date @ 0.02/0.05%
+- **12-26 22:16 UTC** EXPIRED — DOGE/USD C-M15-morning-star: entry trigger rested 8.6 h (>6 h), setup no longer valid
+- **12-26 22:16 UTC** EXPIRED — DOGE/USD C-M15-three-inside-up: entry trigger rested 8.6 h (>6 h), setup no longer valid
+- **12-26 22:16 UTC** SKIP — XRP/USD C-H1-homing-pigeon: already have pending/position in play
+- **12-26 22:16 UTC** SKIP — XRP/USD C-M15-morning-star: already have pending/position in play
+- **12-26 22:16 UTC** SKIP — SOL/USD C-H1-homing-pigeon: already have pending/position in play
+- **12-26 22:16 UTC** ORDER BOOKED — DOGE/USD C-H1-tweezer-bottom (score 4/5) stop buy_stop qty 342947.289002 @ 0.04926474 sl0.04897315 tp0.04970212 · risk $100.00 · fees ~$16.85 (0.17R)
+- **12-26 22:16 UTC** ORDER BOOKED — ADA/USD C-H1-tweezer-bottom (score 4/5) stop buy_stop qty 92327.578248 @ 0.12800946 sl0.12692636 tp0.12963411 · risk $100.00 · fees ~$11.77 (0.12R)
+- **12-26 22:16 UTC** NOTE — LINK/USD C-H1-homing-pigeon: soft cap on open items (6) — advisory, skipping
+- **12-26 22:16 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-26 22:16 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $75457.71 · 9s · venue fees $963.42 to date @ 0.02/0.05%
