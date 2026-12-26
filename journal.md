@@ -3440,3 +3440,19 @@
 - **12-26 06:35 UTC** NOTE — AVAX/USD S4-band-fade-long: soft cap on open items (6) — advisory, skipping
 - **12-26 06:35 UTC** NOTE — AVAX/USD S18-ma-revert-long: soft cap on open items (6) — advisory, skipping
 - **12-26 06:35 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $74882.84 · 10s · venue fees $963.42 to date @ 0.02/0.05%
+- **12-26 13:41 UTC** EXPIRED — DOGE/USD S23-spring-long: entry trigger rested 7.1 h (>6 h), setup no longer valid
+- **12-26 13:41 UTC** EXPIRED — DOGE/USD C-H1-hammer/takuri: entry trigger rested 7.1 h (>6 h), setup no longer valid
+- **12-26 13:41 UTC** SKIP — BTC/USD S21-pivot-R1-long: already have pending/position in play
+- **12-26 13:41 UTC** SKIP — BTC/USD C-M15-morning-star: already have pending/position in play
+- **12-26 13:41 UTC** SKIP — ETH/USD C-H1-tweezer-top: already have pending/position in play
+- **12-26 13:41 UTC** SKIP — XRP/USD S13-ichimoku-short: already have pending/position in play
+- **12-26 13:41 UTC** SKIP — XRP/USD C-H1-tweezer-top: already have pending/position in play
+- **12-26 13:41 UTC** CANDIDATE(score 3/5) — DOGE/USD C-H1-tweezer-top sell_stop 0.04914964 sl0.0495609 tp0.04853276 — paper-graded (spot can't short)
+- **12-26 13:41 UTC** ORDER BOOKED — DOGE/USD C-M15-morning-star (score 4/5) stop buy_stop qty 249214.972836 @ 0.04939036 sl0.0489891 tp0.04999224 · risk $100.00 · fees ~$12.26 (0.12R)
+- **12-26 13:41 UTC** ORDER BOOKED — DOGE/USD C-M15-three-inside-up (score 4/5) stop buy_stop qty 249214.972836 @ 0.04939036 sl0.0489891 tp0.04999224 · risk $100.00 · fees ~$12.26 (0.12R)
+- **12-26 13:41 UTC** NOTE — LINK/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-26 13:41 UTC** NOTE — LINK/USD C-M15-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-26 13:41 UTC** NOTE — BCH/USD C-H1-homing-pigeon: soft cap on open items (6) — advisory, skipping
+- **12-26 13:41 UTC** NOTE — AVAX/USD C-M15-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-26 13:41 UTC** NOTE — AVAX/USD C-M15-three-inside-up: soft cap on open items (6) — advisory, skipping
+- **12-26 13:41 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $75716.86 · 11s · venue fees $963.42 to date @ 0.02/0.05%
