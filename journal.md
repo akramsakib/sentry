@@ -3404,3 +3404,39 @@
 - **12-26 00:32 UTC** SKIP — AVAX/USD C-M15-marubozu: already have pending/position in play
 - **12-26 00:32 UTC** SKIP — AVAX/USD C-M15-evening-star: already have pending/position in play
 - **12-26 00:32 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $79512.21 · 11s · venue fees $936.57 to date @ 0.02/0.05%
+- **12-26 06:35 UTC** EXPIRED — LTC/USD C-M15-morning-star: entry trigger rested 6.1 h (>6 h), setup no longer valid
+- **12-26 06:35 UTC** CLOSED AVAX/USD — graded win (+12.87R net of 0.22R in venue fees) from exit 5.919
+- **12-26 06:35 UTC** CANCEL leftover AVAX/USD order sentryprot1797994399 after close
+- **12-26 06:35 UTC** CANCEL leftover AVAX/USD order sentryprot1798018200 after close
+- **12-26 06:35 UTC** CANCEL leftover AVAX/USD order sentryprot1798044598 after close
+- **12-26 06:35 UTC** CANCEL leftover AVAX/USD order sentryprot1798062006 after close
+- **12-26 06:35 UTC** CANCEL leftover AVAX/USD order sentryprot1798077306 after close
+- **12-26 06:35 UTC** CANCEL leftover AVAX/USD order sentryprot1798230982 after close
+- **12-26 06:35 UTC** CANCEL leftover AVAX/USD order sentryprot1798245170 after close
+- **12-26 06:35 UTC** SKIP — BTC/USD S23-spring-long: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — BTC/USD C-H1-hammer/takuri: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — BTC/USD C-H1-bull-harami: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — BTC/USD C-M15-evening-star: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — ETH/USD S13-ichimoku-short: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — ETH/USD S23-spring-long: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — ETH/USD C-M15-tweezer-top: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — XRP/USD S21-pivot-R1-long: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — XRP/USD S23-spring-long: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — XRP/USD C-H1-hammer/takuri: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — SOL/USD S13-ichimoku-short: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — SOL/USD S23-spring-long: already have pending/position in play
+- **12-26 06:35 UTC** SKIP — SOL/USD C-H1-hammer/takuri: already have pending/position in play
+- **12-26 06:35 UTC** CANDIDATE(score 3/5) — DOGE/USD S13-ichimoku-short sell_stop 0.04910975 sl0.0502455 tp0.04814963 — paper-graded (spot can't short)
+- **12-26 06:35 UTC** ORDER BOOKED — DOGE/USD S23-spring-long (score 4/5) stop buy_stop qty 155298.794881 @ 0.04935683 sl0.04871291 tp0.05034028 · risk $100.00 · fees ~$7.62 (0.08R)
+- **12-26 06:35 UTC** ORDER BOOKED — DOGE/USD C-H1-hammer/takuri (score 3/5) stop buy_stop qty 116474.096161 @ 0.04935683 sl0.04871291 tp0.05032272 · risk $75.00 · fees ~$5.71 (0.08R)
+- **12-26 06:35 UTC** NOTE — DOGE/USD C-H1-dragonfly: soft cap on open items (6) — advisory, skipping
+- **12-26 06:35 UTC** NOTE — ADA/USD C-H1-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-26 06:35 UTC** CANDIDATE(score 3/5) — ADA/USD C-M15-shooting-star sell_stop 0.12756434 sl0.12833916 tp0.1264021 — paper-graded (spot can't short)
+- **12-26 06:35 UTC** CANDIDATE(score 3/5) — LINK/USD S13-ichimoku-short sell_stop 7.76876928 sl7.93596144 tp7.62894947 — paper-graded (spot can't short)
+- **12-26 06:35 UTC** NOTE — LINK/USD S23-spring-long: soft cap on open items (6) — advisory, skipping
+- **12-26 06:35 UTC** NOTE — LINK/USD C-H1-hammer/takuri: soft cap on open items (6) — advisory, skipping
+- **12-26 06:35 UTC** CANDIDATE(score 3/5) — LTC/USD S13-ichimoku-short sell_stop 41.59609189 sl42.21281623 tp40.85934768 — paper-graded (spot can't short)
+- **12-26 06:35 UTC** CANDIDATE(score 3/5) — BCH/USD S13-ichimoku-short sell_stop 183.70289218 sl187.83421564 tp180.325752 — paper-graded (spot can't short)
+- **12-26 06:35 UTC** NOTE — AVAX/USD S4-band-fade-long: soft cap on open items (6) — advisory, skipping
+- **12-26 06:35 UTC** NOTE — AVAX/USD S18-ma-revert-long: soft cap on open items (6) — advisory, skipping
+- **12-26 06:35 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $74882.84 · 10s · venue fees $963.42 to date @ 0.02/0.05%
