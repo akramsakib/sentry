@@ -2,15 +2,15 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-25 20:36 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-130,277.30 · equity $77,573.64
+**2026-12-26 00:32 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-130,277.30 · equity $79,512.21
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$927.58 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$936.57 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
 ## Orders resting on the book now (1)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| LTC/USD | buy_stop | 42.508024 | 184.133 | $7,827 | $100.00 | 41.53 | +2.35% | 326 min |
+| LTC/USD | buy_stop | 42.36847 | 424.238 | $17,974 | $125.00 | 42.28 | +0.21% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
@@ -18,28 +18,28 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| AVAX/USD | 2895.98 | 5.579828 | 5.892 | $904.04 | 5.55393 | 5.6186749 | +12.05R |
-| BTC/USD | 0.0148865 | 48624 | 49292.24 | $9.95 | 45265.244 | 49965.24 | +0.20R |
-| ETH/USD | 5.49877 | 1546.7664 | 1573.2 | $145.35 | 1524.034 | 1580.8649 | +1.16R |
-| SOL/USD | 13.6935 | 61.578792 | 60.82 | $-10.39 | 57.927416 | 63.202283 | -0.21R |
-| XRP/USD | 10651.9 | 0.76349828 | 0.8123 | $519.83 | 0.75880429 | 0.77053928 | +10.40R |
+| AVAX/USD | 2895.98 | 5.579828 | 5.919 | $982.24 | 5.55393 | 5.6186749 | +13.10R |
+| BTC/USD | 0.0148865 | 48624 | 49902.08 | $19.03 | 45265.244 | 49965.24 | +0.38R |
+| ETH/USD | 5.49877 | 1546.7664 | 1587.48 | $223.87 | 1524.034 | 1580.8649 | +1.79R |
+| SOL/USD | 13.6935 | 61.578792 | 61.3 | $-3.82 | 57.927416 | 63.202283 | -0.08R |
+| XRP/USD | 10651.9 | 0.76349828 | 0.8176 | $576.29 | 0.75880429 | 0.77053928 | +11.53R |
 
-## Last 12 signals (2019 ever logged)
+## Last 12 signals (2038 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-25 20:36 | BCH/USD | C-M15-bear-harami | 3/5 | 185.93648 | 187.0088 | 184.32799 | $75.00 | paper-graded (spot cannot short) |
-| 12-25 20:36 | LINK/USD | C-M15-three-outside-down | 3/5 | 7.8062044 | 7.859989 | 7.7255275 | $75.00 | paper-graded (spot cannot short) |
-| 12-25 20:36 | DOGE/USD | C-M15-three-inside-down | 4/5 | 0.04974434 | 0.05011415 | 0.04918962 | $100.00 | paper-graded (spot cannot short) |
-| 12-25 20:36 | SOL/USD | C-M15-evening-star | 4/5 | 60.747079 | 61.132303 | 60.169242 | $100.00 | not fired (guard/duplicate) |
-| 12-25 20:36 | XRP/USD | C-H1-three-outside-up | 5/5 | 0.81545422 | 0.80691445 | 0.82826388 | $125.00 | not fired (guard/duplicate) |
-| 12-25 20:36 | ETH/USD | C-M15-three-inside-down | 4/5 | 1571.8389 | 1580.9078 | 1558.2356 | $100.00 | not fired (guard/duplicate) |
-| 12-25 20:36 | ETH/USD | C-M15-evening-star | 4/5 | 1571.8389 | 1580.9078 | 1558.2356 | $100.00 | not fired (guard/duplicate) |
-| 12-25 20:36 | ETH/USD | S21-pivot-R1-long | 4/5 | 1572.9278 | 1513.5033 | 1687.4233 | $100.00 | not fired (guard/duplicate) |
-| 12-25 20:36 | BTC/USD | C-M15-evening-star | 4/5 | 49279.871 | 49582.823 | 48825.443 | $100.00 | not fired (guard/duplicate) |
-| 12-25 20:36 | BTC/USD | S21-pivot-R1-long | 4/5 | 49223.396 | 47054.533 | 53434.133 | $100.00 | not fired (guard/duplicate) |
-| 12-25 15:10 | BCH/USD | C-M15-evening-star | 5/5 | 185.71007 | 188.04482 | 182.20794 | $125.00 | paper-graded (spot cannot short) |
-| 12-25 15:10 | LTC/USD | S23-spring-long | 4/5 | 42.508024 | 41.96494 | 43.338935 | $100.00 | order placed |
+| 12-26 00:32 | AVAX/USD | C-M15-evening-star | 4/5 | 5.9034903 | 5.9422743 | 5.8453143 | $100.00 | not fired (guard/duplicate) |
+| 12-26 00:32 | AVAX/USD | C-M15-marubozu | 4/5 | 5.9034903 | 5.9422743 | 5.8453143 | $100.00 | not fired (guard/duplicate) |
+| 12-26 00:32 | AVAX/USD | S13-ichimoku-short | 3/5 | 5.8932354 | 5.9900291 | 5.8007864 | $75.00 | not fired (guard/duplicate) |
+| 12-26 00:32 | BCH/USD | S23-upthrust-short | 3/5 | 186.28943 | 189.02141 | 182.07883 | $75.00 | paper-graded (spot cannot short) |
+| 12-26 00:32 | LTC/USD | C-M15-morning-star | 5/5 | 42.36847 | 42.073824 | 42.810439 | $125.00 | order placed |
+| 12-26 00:32 | LINK/USD | C-M15-evening-star | 3/5 | 7.911317 | 7.9637075 | 7.8327311 | $75.00 | paper-graded (spot cannot short) |
+| 12-26 00:32 | ADA/USD | C-M15-evening-star | 4/5 | 0.12967482 | 0.13091294 | 0.12781766 | $100.00 | paper-graded (spot cannot short) |
+| 12-26 00:32 | ADA/USD | C-M15-marubozu | 4/5 | 0.12967482 | 0.13091294 | 0.12781766 | $100.00 | paper-graded (spot cannot short) |
+| 12-26 00:32 | ADA/USD | C-H1-bear-harami | 3/5 | 0.12907482 | 0.13111294 | 0.12601766 | $75.00 | paper-graded (spot cannot short) |
+| 12-26 00:32 | ADA/USD | S13-ichimoku-short | 3/5 | 0.12991224 | 0.13167553 | 0.12734615 | $75.00 | paper-graded (spot cannot short) |
+| 12-26 00:32 | DOGE/USD | C-M15-marubozu | 4/5 | 0.04997395 | 0.05041513 | 0.04931218 | $100.00 | paper-graded (spot cannot short) |
+| 12-26 00:32 | SOL/USD | C-M15-marubozu | 4/5 | 61.067948 | 61.480131 | 60.449672 | $100.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
@@ -47,7 +47,7 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 0 new order(s), 10 symbols scanned
+## This cycle: 1 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
