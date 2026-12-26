@@ -3383,3 +3383,24 @@
 - **12-25 20:36 UTC** NOTE — BCH/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-25 20:36 UTC** CANDIDATE(score 3/5) — BCH/USD C-M15-bear-harami sell_stop 185.9364783 sl187.00880426 tp184.32798936 — paper-graded (spot can't short)
 - **12-25 20:36 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 1 pendings · 5 positions equity $77573.64 · 11s · venue fees $927.58 to date @ 0.02/0.05%
+- **12-26 00:32 UTC** EXPIRED — LTC/USD S23-spring-long: entry trigger rested 9.4 h (>6 h), setup no longer valid
+- **12-26 00:32 UTC** SKIP — BTC/USD S13-ichimoku-long: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — BTC/USD S23-upthrust-short: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — BTC/USD C-M15-marubozu: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — ETH/USD S1-pullback-long: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — ETH/USD S21-pivot-R1-long: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — XRP/USD S13-ichimoku-long: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — XRP/USD C-M15-marubozu: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — SOL/USD C-M15-marubozu: already have pending/position in play
+- **12-26 00:32 UTC** CANDIDATE(score 4/5) — DOGE/USD C-M15-marubozu sell_stop 0.04997395 sl0.05041513 tp0.04931218 — paper-graded (spot can't short)
+- **12-26 00:32 UTC** CANDIDATE(score 3/5) — ADA/USD S13-ichimoku-short sell_stop 0.12991224 sl0.13167553 tp0.12734615 — paper-graded (spot can't short)
+- **12-26 00:32 UTC** CANDIDATE(score 3/5) — ADA/USD C-H1-bear-harami sell_stop 0.12907482 sl0.13111294 tp0.12601766 — paper-graded (spot can't short)
+- **12-26 00:32 UTC** CANDIDATE(score 4/5) — ADA/USD C-M15-marubozu sell_stop 0.12967482 sl0.13091294 tp0.12781766 — paper-graded (spot can't short)
+- **12-26 00:32 UTC** CANDIDATE(score 4/5) — ADA/USD C-M15-evening-star sell_stop 0.12967482 sl0.13091294 tp0.12781766 — paper-graded (spot can't short)
+- **12-26 00:32 UTC** CANDIDATE(score 3/5) — LINK/USD C-M15-evening-star sell_stop 7.91131698 sl7.96370755 tp7.83273112 — paper-graded (spot can't short)
+- **12-26 00:32 UTC** ORDER BOOKED — LTC/USD C-M15-morning-star (score 5/5) stop buy_stop qty 424.237769 @ 42.36847031 sl42.07382422 tp42.81043946 · risk $125.00 · fees ~$17.91 (0.14R)
+- **12-26 00:32 UTC** CANDIDATE(score 3/5) — BCH/USD S23-upthrust-short sell_stop 186.28943457 sl189.02141358 tp182.07883359 — paper-graded (spot can't short)
+- **12-26 00:32 UTC** SKIP — AVAX/USD S13-ichimoku-short: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — AVAX/USD C-M15-marubozu: already have pending/position in play
+- **12-26 00:32 UTC** SKIP — AVAX/USD C-M15-evening-star: already have pending/position in play
+- **12-26 00:32 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $79512.21 · 11s · venue fees $936.57 to date @ 0.02/0.05%
