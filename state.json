@@ -45,32 +45,45 @@
   "FIRE|LTC/USD|S13-ichimoku-short|2026-12-26",
   "FIRE|BCH/USD|S13-ichimoku-short|2026-12-26",
   "FIRE|AVAX/USD|S4-band-fade-long|2026-12-26",
-  "FIRE|AVAX/USD|S18-ma-revert-long|2026-12-26"
+  "FIRE|AVAX/USD|S18-ma-revert-long|2026-12-26",
+  "FIRE|BTC/USD|S21-pivot-R1-long|2026-12-26",
+  "FIRE|BTC/USD|C-M15-morning-star|2026-12-26",
+  "FIRE|ETH/USD|C-H1-tweezer-top|2026-12-26",
+  "FIRE|XRP/USD|S13-ichimoku-short|2026-12-26",
+  "FIRE|XRP/USD|C-H1-tweezer-top|2026-12-26",
+  "FIRE|DOGE/USD|C-H1-tweezer-top|2026-12-26",
+  "FIRE|DOGE/USD|C-M15-morning-star|2026-12-26",
+  "FIRE|DOGE/USD|C-M15-three-inside-up|2026-12-26",
+  "FIRE|LINK/USD|C-M15-morning-star|2026-12-26",
+  "FIRE|LINK/USD|C-M15-three-inside-up|2026-12-26",
+  "FIRE|BCH/USD|C-H1-homing-pigeon|2026-12-26",
+  "FIRE|AVAX/USD|C-M15-morning-star|2026-12-26",
+  "FIRE|AVAX/USD|C-M15-three-inside-up|2026-12-26"
  ],
  "open_cids": {
-  "sentryDOGEUSD1798266956853n316": {
+  "sentryDOGEUSD1798292462633n318": {
    "sym": "DOGE/USD",
-   "skill": "S23-spring-long",
+   "skill": "C-M15-morning-star",
    "otype": "buy_stop",
-   "entry": 0.04935683,
-   "sl": 0.04871291,
-   "tp": 0.05034028,
-   "qty": 155298.79488135,
-   "r_dist": 0.0006439199999999992,
+   "entry": 0.04939036,
+   "sl": 0.0489891,
+   "tp": 0.04999224,
+   "qty": 249214.97283557,
+   "r_dist": 0.0004012600000000005,
    "score": 4,
    "risk": 100
   },
-  "sentryDOGEUSD1798266957080n317": {
+  "sentryDOGEUSD1798292463009n319": {
    "sym": "DOGE/USD",
-   "skill": "C-H1-hammer/takuri",
+   "skill": "C-M15-three-inside-up",
    "otype": "buy_stop",
-   "entry": 0.04935683,
-   "sl": 0.04871291,
-   "tp": 0.05032272,
-   "qty": 116474.09616101,
-   "r_dist": 0.0006439199999999992,
-   "score": 3,
-   "risk": 75
+   "entry": 0.04939036,
+   "sl": 0.0489891,
+   "tp": 0.04999224,
+   "qty": 249214.97283557,
+   "r_dist": 0.0004012600000000005,
+   "score": 4,
+   "risk": 100
   }
  },
  "pos_state": {
@@ -84,7 +97,7 @@
    "skill": "C-H1-marubozu",
    "be": null,
    "sent_sl": 45265.24405538,
-   "last_price": 48927.29
+   "last_price": 49334.97
   },
   "SOL/USD": {
    "side": "long",
@@ -96,7 +109,7 @@
    "skill": "S13-ichimoku-long",
    "be": null,
    "sent_sl": 57.92741593,
-   "last_price": 59.87
+   "last_price": 60.18
   },
   "XRP/USD": {
    "side": "long",
@@ -107,8 +120,8 @@
    "qty": 10651.918730121026,
    "skill": "C-M15-tweezer-bottom",
    "be": 0.76349828,
-   "sent_sl": 0.78895356,
-   "last_price": 0.8031
+   "sent_sl": 0.79266485,
+   "last_price": 0.8051
   },
   "ETH/USD": {
    "side": "long",
@@ -120,27 +133,12 @@
    "skill": "C-M15-three-inside-up",
    "be": 1546.76638428,
    "sent_sl": 1546.76638428,
-   "last_price": 1556.88
+   "last_price": 1576.04
   }
  },
- "cid_seq": 317,
- "last_cycle": 1798266957.32977,
+ "cid_seq": 319,
+ "last_cycle": 1798292463.464322,
  "seen_candles": [
-  "LTC/USD|H1|bear-harami|2026-12-19T23:00:00Z",
-  "LTC/USD|M15|evening-star|2026-12-20T01:15:00Z",
-  "BCH/USD|M15|marubozu|2026-12-20T01:15:00Z",
-  "AVAX/USD|H1|tweezer-top|2026-12-19T23:00:00Z",
-  "AVAX/USD|M15|marubozu|2026-12-20T01:15:00Z",
-  "AVAX/USD|M15|three-crows|2026-12-20T01:15:00Z",
-  "BTC/USD|H1|bull-harami|2026-12-20T05:00:00Z",
-  "BTC/USD|M15|homing-pigeon|2026-12-20T07:15:00Z",
-  "ETH/USD|H1|bull-harami|2026-12-20T05:00:00Z",
-  "ETH/USD|M15|homing-pigeon|2026-12-20T07:15:00Z",
-  "XRP/USD|M15|homing-pigeon|2026-12-20T07:15:00Z",
-  "DOGE/USD|H1|hammer/takuri|2026-12-20T05:00:00Z",
-  "ADA/USD|M15|shooting-star|2026-12-20T07:15:00Z",
-  "LINK/USD|M15|bear-engulfing|2026-12-20T07:15:00Z",
-  "LTC/USD|H1|bull-engulfing|2026-12-20T05:00:00Z",
   "LTC/USD|H1|tweezer-bottom|2026-12-20T05:00:00Z",
   "LTC/USD|M15|homing-pigeon|2026-12-20T07:15:00Z",
   "BCH/USD|M15|three-crows|2026-12-20T07:15:00Z",
@@ -425,6 +423,21 @@
   "ADA/USD|M15|shooting-star|2026-12-26T06:00:00Z",
   "LINK/USD|H1|hammer/takuri|2026-12-26T04:00:00Z",
   "AVAX/USD|M15|marubozu|2026-12-26T06:00:00Z",
-  "AVAX/USD|M15|evening-star|2026-12-26T06:00:00Z"
+  "AVAX/USD|M15|evening-star|2026-12-26T06:00:00Z",
+  "BTC/USD|M15|morning-star|2026-12-26T13:00:00Z",
+  "ETH/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
+  "XRP/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
+  "SOL/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
+  "DOGE/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
+  "DOGE/USD|M15|morning-star|2026-12-26T13:00:00Z",
+  "DOGE/USD|M15|three-inside-up|2026-12-26T13:00:00Z",
+  "ADA/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
+  "ADA/USD|H1|bear-harami|2026-12-26T11:00:00Z",
+  "LINK/USD|M15|morning-star|2026-12-26T13:00:00Z",
+  "LINK/USD|M15|three-inside-up|2026-12-26T13:00:00Z",
+  "LTC/USD|M15|morning-star|2026-12-26T13:00:00Z",
+  "BCH/USD|H1|homing-pigeon|2026-12-26T11:00:00Z",
+  "AVAX/USD|M15|morning-star|2026-12-26T13:00:00Z",
+  "AVAX/USD|M15|three-inside-up|2026-12-26T13:00:00Z"
  ]
 }
