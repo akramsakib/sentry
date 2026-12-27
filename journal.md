@@ -3567,3 +3567,29 @@
 - **12-27 14:50 UTC** NOTE — AVAX/USD S16-inside-long: soft cap on open items (6) — advisory, skipping
 - **12-27 14:50 UTC** CANDIDATE(score 3/5) — AVAX/USD S16-inside-short sell_stop 5.75100454 sl5.80598865 tp5.69506808 — paper-graded (spot can't short)
 - **12-27 14:50 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 3 new · 3 pendings · 3 positions equity $76940.74 · 8s · venue fees $982.71 to date @ 0.02/0.05%
+- **12-27 19:23 UTC** FILL — XRP/USD S16-inside-long 11025.358324145507@0.80666286 sl0.79759286 tp0.81454284
+- **12-27 19:23 UTC** FILL — DOGE/USD S16-inside-long 183220.65263196555@0.0487788 sl0.04823301 tp0.04932193
+- **12-27 19:23 UTC** FILL — DOGE/USD C-M15-hammer/takuri 272486.98874628916@0.04863 sl0.04826301 tp0.04900247
+- **12-27 19:23 UTC** SKIP — BTC/USD C-H1-three-outside-up: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — BTC/USD C-M15-bull-engulfing: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — ETH/USD S11-dc20-long: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — ETH/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — ETH/USD C-H1-three-outside-up: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — XRP/USD C-H1-bull-engulfing: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — XRP/USD C-H1-three-outside-up: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — SOL/USD S11-dc20-long: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — SOL/USD S13-ichimoku-long: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — SOL/USD C-H1-tweezer-bottom: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — SOL/USD C-H1-three-outside-up: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — SOL/USD C-M15-morning-star: already have pending/position in play
+- **12-27 19:23 UTC** SKIP — DOGE/USD C-H1-three-outside-up: already have pending/position in play
+- **12-27 19:23 UTC** ORDER BOOKED — ADA/USD C-H1-three-outside-up (score 5/5) stop buy_stop qty 65283.014926 @ 0.1271185 sl0.12520376 tp0.1299906 · risk $125.00 · fees ~$8.24 (0.07R)
+- **12-27 19:23 UTC** NOTE — LINK/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** NOTE — LINK/USD S3-momentum-long: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** NOTE — LTC/USD S21-pivot-R1-long: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** NOTE — LTC/USD C-H1-three-outside-up: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** NOTE — LTC/USD C-M15-bull-engulfing: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** NOTE — BCH/USD S11-dc20-long: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** NOTE — AVAX/USD S1-pullback-long: soft cap on open items (6) — advisory, skipping
+- **12-27 19:23 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $78402.98 · 8s · venue fees $991.62 to date @ 0.02/0.05%
