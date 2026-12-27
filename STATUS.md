@@ -2,32 +2,32 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-27 19:23 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-133,907.76 · equity $78,402.98
+**2026-12-27 23:06 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-125,198.47 · equity $73,673.29
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$991.62 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,006.92 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
 ## Orders resting on the book now (1)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| ADA/USD | buy_stop | 0.1271185 | 65283 | $8,299 | $125.00 | 0.1263 | +0.65% | 0 min |
+| ADA/USD | buy_stop | 0.1271185 | 65283 | $8,299 | $125.00 | 0.1246 | +2.02% | 223 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
-## Positions (5)
+## Positions (4)
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 0.0148865 | 48624 | 50253.95 | $24.26 | 45265.244 | 49965.24 | +0.49R |
-| DOGE/USD | 272487 | 0.04863 | 0.04908 | $122.62 | 0.04826301 | 0.04900247 | +1.23R |
-| ETH/USD | 5.49877 | 1546.7664 | 1609.35 | $344.13 | 1524.034 | 1580.8649 | +2.75R |
-| SOL/USD | 13.6935 | 61.578792 | 61.18 | $-5.46 | 57.927416 | 63.202283 | -0.11R |
-| XRP/USD | 11025.4 | 0.80666286 | 0.807 | $3.72 | 0.79759286 | 0.81454284 | +0.04R |
+| BTC/USD | 0.0148865 | 48624 | 49381.6 | $11.28 | 45265.244 | 49965.24 | +0.23R |
+| DOGE/USD | 272487 | 0.04863 | 0.04818 | $-122.62 | 0.04826301 | 0.04900247 | -1.23R |
+| SOL/USD | 13.6935 | 61.578792 | 59.91 | $-22.85 | 57.927416 | 63.202283 | -0.46R |
+| XRP/USD | 11025.4 | 0.80666286 | 0.7944 | $-135.20 | 0.79759286 | 0.81454284 | -1.35R |
 
-## Last 12 signals (2138 ever logged)
+## Last 12 signals (2139 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
+| 12-27 23:06 | XRP/USD | S13-ichimoku-short | 3/5 | 0.79476114 | 0.80332773 | 0.78192998 | $75.00 | not fired (guard/duplicate) |
 | 12-27 19:23 | ADA/USD | C-H1-three-outside-up | 5/5 | 0.1271185 | 0.12520376 | 0.1299906 | $125.00 | order placed |
 | 12-27 19:23 | DOGE/USD | C-H1-three-outside-up | 5/5 | 0.04925098 | 0.04833756 | 0.0506211 | $125.00 | not fired (guard/duplicate) |
 | 12-27 19:23 | SOL/USD | C-M15-morning-star | 3/5 | 61.185797 | 60.855507 | 61.681233 | $75.00 | not fired (guard/duplicate) |
@@ -39,15 +39,14 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 | 12-27 19:23 | XRP/USD | C-H1-bull-engulfing | 5/5 | 0.80917991 | 0.79845023 | 0.82527441 | $125.00 | not fired (guard/duplicate) |
 | 12-27 19:23 | ETH/USD | C-H1-three-outside-up | 5/5 | 1619.4649 | 1590.2728 | 1663.2529 | $125.00 | not fired (guard/duplicate) |
 | 12-27 19:23 | ETH/USD | C-H1-bull-engulfing | 5/5 | 1619.4649 | 1590.2728 | 1663.2529 | $125.00 | not fired (guard/duplicate) |
-| 12-27 19:23 | ETH/USD | S11-dc20-long | 4/5 | 1606.2249 | 1597.5808 | 1632.157 | $100.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
-37 graded outcomes (18 win / 17 loss / 2 scratch) · win rate 51% · avg +0.59R · sizing today: score 3 -> $75.00 · score 4 -> $100.00 · score 5 -> $125.00
+38 graded outcomes (19 win / 17 loss / 2 scratch) · win rate 53% · avg +0.64R · sizing today: score 3 -> $75.00 · score 4 -> $100.00 · score 5 -> $125.00
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 1 new order(s), 10 symbols scanned
+## This cycle: 0 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
