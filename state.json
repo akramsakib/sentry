@@ -86,7 +86,8 @@
   "FIRE|LTC/USD|C-H1-three-outside-up|2026-12-27",
   "FIRE|LTC/USD|C-M15-bull-engulfing|2026-12-27",
   "FIRE|BCH/USD|S11-dc20-long|2026-12-27",
-  "FIRE|AVAX/USD|S1-pullback-long|2026-12-27"
+  "FIRE|AVAX/USD|S1-pullback-long|2026-12-27",
+  "FIRE|XRP/USD|S13-ichimoku-short|2026-12-27"
  ],
  "open_cids": {
   "sentryADAUSD1798399426978n329": {
@@ -113,7 +114,7 @@
    "skill": "C-H1-marubozu",
    "be": null,
    "sent_sl": 45265.24405538,
-   "last_price": 50253.95
+   "last_price": 49381.6
   },
   "SOL/USD": {
    "side": "long",
@@ -125,19 +126,7 @@
    "skill": "S13-ichimoku-long",
    "be": null,
    "sent_sl": 57.92741593,
-   "last_price": 61.18
-  },
-  "ETH/USD": {
-   "side": "long",
-   "entry": 1546.76638428,
-   "sl": 1524.03403931,
-   "tp": 1580.86490173,
-   "r_dist": 22.732344969999986,
-   "qty": 5.498772791146855,
-   "skill": "C-M15-three-inside-up",
-   "be": 1546.76638428,
-   "sent_sl": 1584.65272331,
-   "last_price": 1609.35
+   "last_price": 59.91
   },
   "XRP/USD": {
    "side": "long",
@@ -149,7 +138,7 @@
    "skill": "S16-inside-long",
    "be": null,
    "sent_sl": null,
-   "last_price": null
+   "last_price": 0.7944
   },
   "DOGE/USD": {
    "side": "long",
@@ -161,11 +150,11 @@
    "skill": "C-M15-hammer/takuri",
    "be": null,
    "sent_sl": null,
-   "last_price": null
+   "last_price": 0.04818
   }
  },
  "cid_seq": 329,
- "last_cycle": 1798399427.2752247,
+ "last_cycle": 1798412796.8682458,
  "seen_candles": [
   "LTC/USD|H1|evening-star|2026-12-21T20:00:00Z",
   "LTC/USD|M15|tweezer-bottom|2026-12-21T22:00:00Z",
