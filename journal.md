@@ -3593,3 +3593,14 @@
 - **12-27 19:23 UTC** NOTE — BCH/USD S11-dc20-long: soft cap on open items (6) — advisory, skipping
 - **12-27 19:23 UTC** NOTE — AVAX/USD S1-pullback-long: soft cap on open items (6) — advisory, skipping
 - **12-27 19:23 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 5 positions equity $78402.98 · 8s · venue fees $991.62 to date @ 0.02/0.05%
+- **12-27 23:06 UTC** CLOSED ETH/USD — graded win (+2.68R net of 0.07R in venue fees) from exit 1609.35
+- **12-27 23:06 UTC** CANCEL leftover ETH/USD order sentryprot1798184255 after close
+- **12-27 23:06 UTC** CANCEL leftover ETH/USD order sentryprot1798266956 after close
+- **12-27 23:06 UTC** CANCEL leftover ETH/USD order sentryprot1798309656 after close
+- **12-27 23:06 UTC** CANCEL leftover ETH/USD order sentryprot1798323407 after close
+- **12-27 23:06 UTC** CANCEL leftover ETH/USD order sentryprot1798357604 after close
+- **12-27 23:06 UTC** CANCEL leftover ETH/USD order sentryprot1798383055 after close
+- **12-27 23:06 UTC** EXIT DOGE/USD: price crossed stop 0.04826301 (cur 0.04818) — market close
+- **12-27 23:06 UTC** EXIT XRP/USD: price crossed stop 0.79759286 (cur 0.7944) — market close
+- **12-27 23:06 UTC** SKIP — XRP/USD S13-ichimoku-short: already have pending/position in play
+- **12-27 23:06 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 0 new · 1 pendings · 4 positions equity $73673.29 · 7s · venue fees $1,006.92 to date @ 0.02/0.05%
