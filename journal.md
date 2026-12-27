@@ -3478,3 +3478,23 @@
 - **12-26 22:16 UTC** NOTE — LINK/USD C-H1-homing-pigeon: soft cap on open items (6) — advisory, skipping
 - **12-26 22:16 UTC** NOTE — LTC/USD S13-ichimoku-long: soft cap on open items (6) — advisory, skipping
 - **12-26 22:16 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 4 positions equity $75457.71 · 9s · venue fees $963.42 to date @ 0.02/0.05%
+- **12-27 01:40 UTC** CLOSED XRP/USD — graded win (+8.40R net of 0.17R in venue fees) from exit 0.8037
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798077307 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798100031 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798145647 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798160521 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798184255 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798211431 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798230982 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798266956 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798292462 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798309655 after close
+- **12-27 01:40 UTC** CANCEL leftover XRP/USD order sentryprot1798323407 after close
+- **12-27 01:40 UTC** SKIP — BTC/USD C-H1-morning-star: already have pending/position in play
+- **12-27 01:40 UTC** SKIP — ETH/USD C-H1-morning-star: already have pending/position in play
+- **12-27 01:40 UTC** SKIP — SOL/USD S13-ichimoku-short: already have pending/position in play
+- **12-27 01:40 UTC** ORDER BOOKED — LINK/USD C-H1-morning-star (score 4/5) stop buy_stop qty 2142.321256 @ 7.82633667 sl7.77965833 tp7.89635417 · risk $100.00 · fees ~$16.72 (0.17R)
+- **12-27 01:40 UTC** NOTE — LTC/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-27 01:40 UTC** NOTE — BCH/USD C-H1-morning-star: soft cap on open items (6) — advisory, skipping
+- **12-27 01:40 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-marubozu sell_stop 5.70316362 sl5.73459094 tp5.65602265 — paper-graded (spot can't short)
+- **12-27 01:40 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 3 pendings · 3 positions equity $74954.48 · 7s · venue fees $967.70 to date @ 0.02/0.05%
