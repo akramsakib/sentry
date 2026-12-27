@@ -2,17 +2,17 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-27 01:40 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-86,035.24 · equity $74,954.48
+**2026-12-27 07:46 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-102,810.15 · equity $76,119.19
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$967.70 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$976.08 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
 ## Orders resting on the book now (3)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| ADA/USD | buy_stop | 0.12800946 | 92327.6 | $11,819 | $100.00 | 0.1265 | +1.19% | 203 min |
-| DOGE/USD | buy_stop | 0.04926474 | 342947 | $16,895 | $100.00 | 0.04866 | +1.24% | 203 min |
-| LINK/USD | buy_stop | 7.8263367 | 2142.32 | $16,767 | $100.00 | 7.793 | +0.43% | 0 min |
+| DOGE/USD | buy_stop | 0.0489 | 158657 | $7,758 | $100.00 | 0.0489 | +0.00% | 0 min |
+| DOGE/USD | buy_stop | 0.0489 | 158657 | $7,758 | $100.00 | 0.0489 | +0.00% | 0 min |
+| XRP/USD | buy_stop | 0.8076 | 12743.8 | $10,292 | $100.00 | 0.8076 | +0.00% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
@@ -20,26 +20,26 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 0.0148865 | 48624 | 49230.37 | $9.03 | 45265.244 | 49965.24 | +0.18R |
-| ETH/USD | 5.49877 | 1546.7664 | 1578.76 | $175.93 | 1524.034 | 1580.8649 | +1.41R |
-| SOL/USD | 13.6935 | 61.578792 | 59.79 | $-24.49 | 57.927416 | 63.202283 | -0.49R |
+| BTC/USD | 0.0148865 | 48624 | 49587.09 | $14.34 | 45265.244 | 49965.24 | +0.29R |
+| ETH/USD | 5.49877 | 1546.7664 | 1590.5 | $240.48 | 1524.034 | 1580.8649 | +1.92R |
+| SOL/USD | 13.6935 | 61.578792 | 60.29 | $-17.65 | 57.927416 | 63.202283 | -0.35R |
 
-## Last 12 signals (2081 ever logged)
+## Last 12 signals (2104 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-27 01:40 | AVAX/USD | C-M15-marubozu | 4/5 | 5.7031636 | 5.7345909 | 5.6560226 | $100.00 | paper-graded (spot cannot short) |
-| 12-27 01:40 | LINK/USD | C-H1-morning-star | 4/5 | 7.8263367 | 7.7796583 | 7.8963542 | $100.00 | order placed |
-| 12-27 01:40 | SOL/USD | S13-ichimoku-short | 3/5 | 59.731114 | 60.787773 | 58.926332 | $75.00 | not fired (guard/duplicate) |
-| 12-27 01:40 | ETH/USD | C-H1-morning-star | 4/5 | 1580.2613 | 1570.9618 | 1594.2105 | $100.00 | not fired (guard/duplicate) |
-| 12-27 01:40 | BTC/USD | C-H1-morning-star | 4/5 | 49382.045 | 49140.888 | 49743.781 | $100.00 | not fired (guard/duplicate) |
-| 12-26 22:16 | ADA/USD | C-H1-tweezer-bottom | 4/5 | 0.12800946 | 0.12692636 | 0.12963411 | $100.00 | order placed |
-| 12-26 22:16 | DOGE/USD | C-H1-tweezer-bottom | 4/5 | 0.04926474 | 0.04897315 | 0.04970212 | $100.00 | order placed |
-| 12-26 22:16 | SOL/USD | C-H1-homing-pigeon | 4/5 | 60.340517 | 59.978709 | 60.883229 | $100.00 | not fired (guard/duplicate) |
-| 12-26 22:16 | XRP/USD | C-M15-morning-star | 5/5 | 0.804037 | 0.8003575 | 0.80955626 | $125.00 | not fired (guard/duplicate) |
-| 12-26 22:16 | XRP/USD | C-H1-homing-pigeon | 4/5 | 0.807937 | 0.8033575 | 0.81480626 | $100.00 | not fired (guard/duplicate) |
-| 12-26 18:27 | BCH/USD | C-H1-tweezer-top | 3/5 | 184.94263 | 186.57343 | 182.49641 | $75.00 | paper-graded (spot cannot short) |
-| 12-26 18:27 | SOL/USD | C-M15-homing-pigeon | 3/5 | 60.100573 | 59.878567 | 60.433583 | $75.00 | not fired (guard/duplicate) |
+| 12-27 07:46 | AVAX/USD | C-M15-bear-harami | 3/5 | 5.7433707 | 5.7690732 | 5.704817 | $75.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | AVAX/USD | S13-ichimoku-short | 3/5 | 5.7555561 | 5.7463878 | 5.6811558 | $75.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | LTC/USD | C-M15-tweezer-top | 3/5 | 41.892172 | 42.079569 | 41.611078 | $75.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | LINK/USD | C-M15-bear-harami | 4/5 | 7.7991793 | 7.8390518 | 7.7393704 | $100.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | LINK/USD | C-M15-tweezer-top | 4/5 | 7.7991793 | 7.8390518 | 7.7393704 | $100.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | LINK/USD | S13-ichimoku-short | 3/5 | 7.8327689 | 7.8129622 | 7.7339439 | $75.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | ADA/USD | C-M15-bear-engulfing | 4/5 | 0.12689924 | 0.12775191 | 0.12562023 | $100.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | ADA/USD | C-M15-marubozu | 4/5 | 0.12689924 | 0.12775191 | 0.12562023 | $100.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | ADA/USD | S13-ichimoku-short | 3/5 | 0.12734886 | 0.12715229 | 0.12528321 | $75.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | DOGE/USD | C-M15-tweezer-top | 4/5 | 0.04863789 | 0.04891029 | 0.04822928 | $100.00 | paper-graded (spot cannot short) |
+| 12-27 07:46 | DOGE/USD | C-H1-tweezer-bottom | 4/5 | 0.04852211 | 0.04826971 | 0.04890072 | $100.00 | order placed |
+| 12-27 07:46 | DOGE/USD | C-H1-bull-engulfing | 4/5 | 0.04852211 | 0.04826971 | 0.04890072 | $100.00 | order placed |
 
 ## Accuracy so far
 
@@ -47,7 +47,7 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 1 new order(s), 10 symbols scanned
+## This cycle: 3 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
