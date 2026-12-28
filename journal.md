@@ -3655,3 +3655,14 @@
 - **12-28 10:27 UTC** NOTE — BCH/USD C-H1-tweezer-bottom: soft cap on open items (6) — advisory, skipping
 - **12-28 10:27 UTC** CANDIDATE(score 3/5) — AVAX/USD S13-ichimoku-short sell_stop 5.56647672 sl5.68454655 tp5.46365863 — paper-graded (spot can't short)
 - **12-28 10:27 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 4 new · 4 pendings · 2 positions equity $69169.90 · 12s · venue fees $1,020.76 to date @ 0.02/0.05%
+- **12-28 21:00 UTC** EXPIRED — XRP/USD C-M15-bull-engulfing: entry trigger rested 10.5 h (>6 h), setup no longer valid
+- **12-28 21:00 UTC** EXPIRED — XRP/USD C-M15-three-outside-up: entry trigger rested 10.5 h (>6 h), setup no longer valid
+- **12-28 21:00 UTC** EXPIRED — DOGE/USD C-H1-homing-pigeon: entry trigger rested 10.5 h (>6 h), setup no longer valid
+- **12-28 21:00 UTC** EXPIRED — LINK/USD S18-ma-revert-long: entry trigger rested 10.5 h (>6 h), setup no longer valid
+- **12-28 21:00 UTC** SKIP — BTC/USD C-H1-evening-star: already have pending/position in play
+- **12-28 21:00 UTC** ORDER BOOKED — XRP/USD S22-rsi-bull-div (score 4/5) stop buy_stop qty 5063.573161 @ 0.7681927 sl0.75831825 tp0.78300437 · risk $50.00 · fees ~$3.86 (0.08R)
+- **12-28 21:00 UTC** SKIP — SOL/USD C-H1-tweezer-top: already have pending/position in play
+- **12-28 21:00 UTC** CANDIDATE(score 3/5) — DOGE/USD C-H1-evening-star sell_stop 0.04696135 sl0.04731663 tp0.04642843 — paper-graded (spot can't short)
+- **12-28 21:00 UTC** ORDER BOOKED — BCH/USD C-M15-morning-star (score 4/5) stop buy_stop qty 29.450959 @ 182.16363931 sl180.46590172 tp184.7102457 · risk $50.00 · fees ~$5.34 (0.11R)
+- **12-28 21:00 UTC** CANDIDATE(score 4/5) — AVAX/USD C-M15-shooting-star sell_stop 5.56555703 sl5.60710744 tp5.50323141 — paper-graded (spot can't short)
+- **12-28 21:00 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 2 positions equity $69102.54 · 9s · venue fees $1,020.76 to date @ 0.02/0.05%
