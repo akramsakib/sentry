@@ -3723,3 +3723,22 @@
 - **12-29 11:36 UTC** CANDIDATE(score 4/5) — AVAX/USD S18-rsi2-short sell_limit 5.585 sl5.63801617 tp5.51872979 — paper-graded (spot can't short)
 - **12-29 11:36 UTC** CANDIDATE(score 4/5) — AVAX/USD S21-pivot-S1-short sell_stop 5.61258199 sl5.782 tp5.287 — paper-graded (spot can't short)
 - **12-29 11:36 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 1 new · 1 pendings · 2 positions equity $70139.10 · 7s · venue fees $1,029.71 to date @ 0.02/0.05%
+- **12-29 19:04 UTC** EXPIRED — LTC/USD C-M15-homing-pigeon: entry trigger rested 7.5 h (>6 h), setup no longer valid
+- **12-29 19:04 UTC** SKIP — BTC/USD S18-rsi2-short: already have pending/position in play
+- **12-29 19:04 UTC** SKIP — BTC/USD S13-ichimoku-short: already have pending/position in play
+- **12-29 19:04 UTC** CANDIDATE(score 3/5) — ETH/USD S13-ichimoku-short sell_stop 1531.07258508 sl1563.62982983 tp1503.91124789 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 3/5) — ETH/USD C-M15-shooting-star sell_stop 1527.72505672 sl1537.57235819 tp1512.95410451 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — XRP/USD S13-ichimoku-short sell_stop 0.74671709 sl0.76196583 tp0.7346506 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — XRP/USD C-H1-tweezer-top sell_stop 0.74541139 sl0.75337152 tp0.73347119 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 3/5) — DOGE/USD S13-ichimoku-short sell_stop 0.04597979 sl0.04695541 tp0.04502031 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** ORDER BOOKED — DOGE/USD S22-rsi-bull-div (score 4/5) stop buy_stop qty 97312.236041 @ 0.0460368 sl0.04552299 tp0.04680753 · risk $50.00 · fees ~$4.45 (0.09R)
+- **12-29 19:04 UTC** ORDER BOOKED — DOGE/USD C-M15-bull-harami (score 3/5) stop buy_stop qty 149785.806297 @ 0.0460368 sl0.04570299 tp0.04653753 · risk $50.00 · fees ~$6.87 (0.14R)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — ADA/USD S13-ichimoku-short sell_stop 0.12190979 sl0.12398043 tp0.11931021 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — ADA/USD C-H1-shooting-star sell_stop 0.12177319 sl0.12381702 tp0.11870745 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — LINK/USD S13-ichimoku-short sell_stop 7.37915518 sl7.60368965 tp7.21727593 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — LTC/USD S23-upthrust-short sell_stop 39.96760674 sl40.61598316 tp38.97259772 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — LTC/USD C-H1-gravestone sell_stop 39.96760674 sl40.61598316 tp38.9950421 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 3/5) — BCH/USD S13-ichimoku-short sell_stop 178.93668405 sl183.76663191 tp175.47469934 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 4/5) — AVAX/USD S13-ichimoku-short sell_stop 5.50615201 sl5.61369597 tp5.41256287 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** CANDIDATE(score 3/5) — AVAX/USD C-M15-shooting-star sell_stop 5.48443468 sl5.52441331 tp5.42446672 — paper-graded (spot can't short)
+- **12-29 19:04 UTC** scan ok · venue shadow-ledger(okx-no-key) · 10 symbols · 2 new · 2 pendings · 2 positions equity $67635.34 · 10s · venue fees $1,029.71 to date @ 0.02/0.05%
