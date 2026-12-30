@@ -2,52 +2,52 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-30 15:00 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-183,264.44 · equity $73,637.49
+**2026-12-30 21:15 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-171,891.42 · equity $67,632.15
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,055.57 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,061.26 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
-## Orders resting on the book now (3)
+## Orders resting on the book now (4)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| ADA/USD | buy_stop | 0.12607263 | 22950.6 | $2,893 | $75.00 | 0.1259 | +0.14% | 0 min |
-| ETH/USD | buy_stop | 1585.27 | 5.66317 | $8,978 | $100.00 | 1585.27 | +0.00% | 0 min |
-| ETH/USD | buy_stop | 1585.27 | 5.66317 | $8,978 | $100.00 | 1585.27 | +0.00% | 0 min |
+| DOGE/USD | buy_stop | 0.04600266 | 96239 | $4,427 | $75.00 | 0.04567 | +0.73% | 0 min |
+| DOGE/USD | buy_stop | 0.04600266 | 96239 | $4,427 | $75.00 | 0.04567 | +0.73% | 0 min |
+| XRP/USD | buy_stop | 0.74586119 | 8860.89 | $6,609 | $75.00 | 0.7417 | +0.56% | 0 min |
+| XRP/USD | buy_stop | 0.74586119 | 8860.89 | $6,609 | $75.00 | 0.7417 | +0.56% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
-## Positions (3)
+## Positions (2)
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 0.0148865 | 48624 | 49081.73 | $6.81 | 45265.244 | 49965.24 | +0.14R |
-| DOGE/USD | 149786 | 0.0460368 | 0.04688 | $126.30 | 0.04570299 | 0.04653753 | +2.53R |
-| SOL/USD | 13.6935 | 61.578792 | 60.44 | $-15.59 | 57.927416 | 63.202283 | -0.31R |
+| BTC/USD | 0.0148865 | 48624 | 48364.91 | $-3.86 | 45265.244 | 49965.24 | -0.08R |
+| SOL/USD | 13.6935 | 61.578792 | 58.85 | $-37.37 | 57.927416 | 63.202283 | -0.75R |
 
-## Last 12 signals (2273 ever logged)
+## Last 12 signals (2297 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-30 15:00 | AVAX/USD | S22-rsi-bear-div | 4/5 | 5.5914297 | 5.6894259 | 5.4444354 | $100.00 | paper-graded (spot cannot short) |
-| 12-30 15:00 | ADA/USD | S13-ichimoku-long | 3/5 | 0.12607263 | 0.12280474 | 0.12843193 | $75.00 | order placed |
-| 12-30 15:00 | DOGE/USD | C-H1-tweezer-bottom | 3/5 | 0.04695112 | 0.04659719 | 0.04748201 | $75.00 | not fired (guard/duplicate) |
-| 12-30 15:00 | DOGE/USD | S22-rsi-bear-div | 3/5 | 0.04652888 | 0.04733281 | 0.04532299 | $75.00 | not fired (guard/duplicate) |
-| 12-30 15:00 | DOGE/USD | S13-ichimoku-long | 4/5 | 0.04693168 | 0.04624163 | 0.04777469 | $100.00 | not fired (guard/duplicate) |
-| 12-30 15:00 | SOL/USD | C-H1-bull-engulfing | 3/5 | 60.471353 | 60.011618 | 61.160955 | $75.00 | not fired (guard/duplicate) |
-| 12-30 15:00 | XRP/USD | C-M15-bear-harami | 4/5 | 0.750561 | 0.75994749 | 0.73648126 | $100.00 | paper-graded (spot cannot short) |
-| 12-30 15:00 | XRP/USD | S22-rsi-bear-div | 4/5 | 0.750561 | 0.76174749 | 0.73378126 | $100.00 | paper-graded (spot cannot short) |
-| 12-30 15:00 | ETH/USD | C-H1-tweezer-bottom | 4/5 | 1582.7412 | 1567.612 | 1605.4349 | $100.00 | order placed |
-| 12-30 15:00 | ETH/USD | C-H1-bull-engulfing | 4/5 | 1582.7412 | 1567.612 | 1605.4349 | $100.00 | order placed |
-| 12-30 15:00 | ETH/USD | S22-rsi-bear-div | 3/5 | 1572.6588 | 1602.258 | 1528.2601 | $75.00 | paper-graded (spot cannot short) |
-| 12-30 15:00 | BTC/USD | S13-ichimoku-long | 4/5 | 49158.69 | 48208.07 | 49927.983 | $100.00 | not fired (guard/duplicate) |
+| 12-30 21:15 | AVAX/USD | C-M15-three-inside-down | 5/5 | 5.4763146 | 5.5187135 | 5.4127164 | $125.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | BCH/USD | C-M15-tweezer-top | 3/5 | 179.3431 | 180.78724 | 177.1769 | $75.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | LINK/USD | C-M15-tweezer-top | 4/5 | 7.3574863 | 7.4277842 | 7.2520394 | $100.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | LINK/USD | C-M15-bear-engulfing | 4/5 | 7.3574863 | 7.4277842 | 7.2520394 | $100.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | ADA/USD | C-M15-tweezer-top | 5/5 | 0.12207798 | 0.12320505 | 0.12038737 | $125.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | ADA/USD | S10-ma-cross-short | 4/5 | 0.12245596 | 0.12416425 | 0.1197715 | $100.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | DOGE/USD | C-M15-three-inside-down | 5/5 | 0.04553734 | 0.04591665 | 0.04496838 | $125.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | DOGE/USD | C-M15-evening-star | 5/5 | 0.04553734 | 0.04591665 | 0.04496838 | $125.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | DOGE/USD | C-M15-marubozu | 5/5 | 0.04553734 | 0.04591665 | 0.04496838 | $125.00 | paper-graded (spot cannot short) |
+| 12-30 21:15 | DOGE/USD | C-H1-bull-harami | 3/5 | 0.04600266 | 0.04522335 | 0.04717162 | $75.00 | order placed |
+| 12-30 21:15 | DOGE/USD | S23-spring-long | 3/5 | 0.04600266 | 0.04522335 | 0.04720689 | $75.00 | order placed |
+| 12-30 21:15 | DOGE/USD | S21-pivot-S1-short | 4/5 | 0.04598067 | 0.04764667 | 0.04277667 | $100.00 | paper-graded (spot cannot short) |
 
 ## Accuracy so far
 
-40 graded outcomes (19 win / 19 loss / 2 scratch) · win rate 50% · avg +0.49R · sizing today: score 3 -> $75.00 · score 4 -> $100.00 · score 5 -> $125.00
+41 graded outcomes (20 win / 19 loss / 2 scratch) · win rate 51% · avg +0.54R · sizing today: score 3 -> $112.00 · score 4 -> $150.00 · score 5 -> $188.00
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 3 new order(s), 10 symbols scanned
+## This cycle: 4 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
