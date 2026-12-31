@@ -2,44 +2,44 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-30 21:15 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-171,891.42 · equity $67,632.15
+**2026-12-31 01:45 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-193,974.94 · equity $79,768.23
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,061.26 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,076.40 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
-## Orders resting on the book now (4)
+## Orders resting on the book now (2)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| DOGE/USD | buy_stop | 0.04600266 | 96239 | $4,427 | $75.00 | 0.04567 | +0.73% | 0 min |
-| DOGE/USD | buy_stop | 0.04600266 | 96239 | $4,427 | $75.00 | 0.04567 | +0.73% | 0 min |
-| XRP/USD | buy_stop | 0.74586119 | 8860.89 | $6,609 | $75.00 | 0.7417 | +0.56% | 0 min |
-| XRP/USD | buy_stop | 0.74586119 | 8860.89 | $6,609 | $75.00 | 0.7417 | +0.56% | 0 min |
+| ETH/USD | buy_limit | 1634.83 | 5.0152 | $8,199 | $112.00 | 1634.83 | +0.00% | 0 min |
+| ETH/USD | buy_stop | 1637.6215 | 1.48159 | $2,426 | $112.00 | 1634.83 | +0.17% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
-## Positions (2)
+## Positions (4)
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 0.0148865 | 48624 | 48364.91 | $-3.86 | 45265.244 | 49965.24 | -0.08R |
-| SOL/USD | 13.6935 | 61.578792 | 58.85 | $-37.37 | 57.927416 | 63.202283 | -0.75R |
+| BTC/USD | 0.0148865 | 48624 | 50731.66 | $31.38 | 45265.244 | 49965.24 | +0.63R |
+| DOGE/USD | 96239 | 0.04600266 | 0.04758 | $151.80 | 0.04522335 | 0.04717162 | +2.02R |
+| SOL/USD | 13.6935 | 61.578792 | 60.94 | $-8.75 | 57.927416 | 63.202283 | -0.17R |
+| XRP/USD | 8860.89 | 0.74586119 | 0.7651 | $170.47 | 0.73739703 | 0.75855742 | +2.27R |
 
-## Last 12 signals (2297 ever logged)
+## Last 12 signals (2322 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-30 21:15 | AVAX/USD | C-M15-three-inside-down | 5/5 | 5.4763146 | 5.5187135 | 5.4127164 | $125.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | BCH/USD | C-M15-tweezer-top | 3/5 | 179.3431 | 180.78724 | 177.1769 | $75.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | LINK/USD | C-M15-tweezer-top | 4/5 | 7.3574863 | 7.4277842 | 7.2520394 | $100.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | LINK/USD | C-M15-bear-engulfing | 4/5 | 7.3574863 | 7.4277842 | 7.2520394 | $100.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | ADA/USD | C-M15-tweezer-top | 5/5 | 0.12207798 | 0.12320505 | 0.12038737 | $125.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | ADA/USD | S10-ma-cross-short | 4/5 | 0.12245596 | 0.12416425 | 0.1197715 | $100.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | DOGE/USD | C-M15-three-inside-down | 5/5 | 0.04553734 | 0.04591665 | 0.04496838 | $125.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | DOGE/USD | C-M15-evening-star | 5/5 | 0.04553734 | 0.04591665 | 0.04496838 | $125.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | DOGE/USD | C-M15-marubozu | 5/5 | 0.04553734 | 0.04591665 | 0.04496838 | $125.00 | paper-graded (spot cannot short) |
-| 12-30 21:15 | DOGE/USD | C-H1-bull-harami | 3/5 | 0.04600266 | 0.04522335 | 0.04717162 | $75.00 | order placed |
-| 12-30 21:15 | DOGE/USD | S23-spring-long | 3/5 | 0.04600266 | 0.04522335 | 0.04720689 | $75.00 | order placed |
-| 12-30 21:15 | DOGE/USD | S21-pivot-S1-short | 4/5 | 0.04598067 | 0.04764667 | 0.04277667 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | AVAX/USD | S16-inside-short | 4/5 | 5.7735966 | 5.8590086 | 5.6839487 | $150.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | AVAX/USD | S18-ma-revert-short | 3/5 | 5.766 | 5.8300342 | 5.5815147 | $112.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | BCH/USD | S16-inside-short | 4/5 | 190.92269 | 194.40828 | 187.74034 | $150.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | BCH/USD | S18-ma-revert-short | 3/5 | 189.71 | 191.98311 | 183.29498 | $112.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | LTC/USD | S18-ma-revert-short | 3/5 | 40.96 | 41.377866 | 39.771462 | $112.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | LTC/USD | S4-band-fade-short | 3/5 | 40.421837 | 41.210719 | 39.7545 | $112.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | LINK/USD | C-M15-tweezer-top | 3/5 | 7.8871036 | 7.9687409 | 7.7646476 | $112.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | LINK/USD | S18-ma-revert-short | 3/5 | 7.813 | 7.9119638 | 7.5082038 | $112.00 | paper-graded (spot cannot short) |
+| 12-31 01:45 | DOGE/USD | S16-inside-short | 4/5 | 0.0477953 | 0.04848675 | 0.04702951 | $150.00 | not fired (guard/duplicate) |
+| 12-31 01:45 | DOGE/USD | S16-inside-long | 3/5 | 0.0484047 | 0.04771325 | 0.04917049 | $112.00 | not fired (guard/duplicate) |
+| 12-31 01:45 | DOGE/USD | S18-rsi2-long | 3/5 | 0.04761 | 0.04695361 | 0.04843049 | $112.00 | not fired (guard/duplicate) |
+| 12-31 01:45 | SOL/USD | S16-inside-short | 4/5 | 61.413686 | 62.285784 | 60.485296 | $150.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
@@ -47,7 +47,7 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 4 new order(s), 10 symbols scanned
+## This cycle: 2 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
