@@ -2,16 +2,16 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-31 08:39 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-202,174.19 · equity $79,915.70
+**2026-12-31 16:45 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-193,853.72 · equity $69,714.66
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,076.40 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,083.81 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
 ## Orders resting on the book now (2)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| LINK/USD | buy_stop | 7.7433979 | 740.772 | $5,736 | $112.00 | 7.736 | +0.10% | 0 min |
-| LTC/USD | buy_stop | 41.689597 | 76.2532 | $3,179 | $112.00 | 41.6 | +0.22% | 0 min |
+| ETH/USD | buy_stop | 1585.48 | 3.22096 | $5,107 | $100.00 | 1585.48 | +0.00% | 0 min |
+| LINK/USD | buy_limit | 7.388 | 1717.62 | $12,690 | $100.00 | 7.388 | +0.00% | 0 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
@@ -19,27 +19,27 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 0.0148865 | 48624 | 51037.59 | $35.93 | 45265.244 | 49965.24 | +0.72R |
-| DOGE/USD | 96239 | 0.04600266 | 0.04808 | $199.92 | 0.04522335 | 0.04717162 | +2.67R |
-| SOL/USD | 13.6935 | 61.578792 | 60.85 | $-9.98 | 57.927416 | 63.202283 | -0.20R |
-| XRP/USD | 8860.89 | 0.74586119 | 0.7631 | $152.75 | 0.73739703 | 0.75855742 | +2.04R |
+| BTC/USD | 0.0148865 | 48624 | 49093.34 | $6.99 | 45265.244 | 49965.24 | +0.14R |
+| DOGE/USD | 96239 | 0.04600266 | 0.04608 | $7.44 | 0.04522335 | 0.04717162 | +0.10R |
+| SOL/USD | 13.6935 | 61.578792 | 59.24 | $-32.03 | 57.927416 | 63.202283 | -0.64R |
+| XRP/USD | 8860.89 | 0.74586119 | 0.7343 | $-102.44 | 0.73739703 | 0.75855742 | -1.37R |
 
-## Last 12 signals (2347 ever logged)
+## Last 12 signals (2371 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-31 08:39 | AVAX/USD | C-H1-evening-star | 4/5 | 5.7252621 | 5.7733449 | 5.6531379 | $150.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | BCH/USD | C-M15-evening-star | 4/5 | 191.17761 | 193.38599 | 187.86503 | $150.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | BCH/USD | C-H1-bear-harami | 3/5 | 190.85761 | 192.76599 | 187.99503 | $112.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | BCH/USD | C-H1-shooting-star | 3/5 | 190.85761 | 192.76599 | 187.99503 | $112.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | LTC/USD | C-M15-evening-star | 3/5 | 41.370269 | 41.689328 | 40.89168 | $112.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | LTC/USD | S23-upthrust-short | 4/5 | 41.230269 | 41.769328 | 40.407505 | $150.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | LTC/USD | S22-rsi-bear-div | 4/5 | 41.370269 | 41.769328 | 40.77168 | $150.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | LTC/USD | S13-ichimoku-long | 3/5 | 41.689597 | 40.220806 | 42.504086 | $112.00 | order placed |
-| 12-31 08:39 | LINK/USD | C-H1-three-outside-down | 4/5 | 7.7560681 | 7.8603298 | 7.5996755 | $150.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | LINK/USD | C-H1-tweezer-top | 4/5 | 7.7560681 | 7.8603298 | 7.5996755 | $150.00 | paper-graded (spot cannot short) |
-| 12-31 08:39 | LINK/USD | S13-ichimoku-long | 3/5 | 7.7433979 | 7.5922042 | 7.9265022 | $112.00 | order placed |
-| 12-31 08:39 | ADA/USD | S22-rsi-bear-div | 4/5 | 0.12904675 | 0.13068313 | 0.12659217 | $150.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | AVAX/USD | C-H1-three-inside-down | 5/5 | 5.5655323 | 5.7421692 | 5.3005769 | $125.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | AVAX/USD | C-H1-tweezer-top | 5/5 | 5.5655323 | 5.7421692 | 5.3005769 | $125.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | AVAX/USD | S21-pivot-S1-short | 4/5 | 5.485199 | 5.5853333 | 5.3043333 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | LTC/USD | C-H1-three-inside-down | 5/5 | 40.827034 | 41.817415 | 39.341463 | $125.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | LTC/USD | C-H1-tweezer-top | 5/5 | 40.827034 | 41.817415 | 39.341463 | $125.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | LTC/USD | C-H1-bear-engulfing | 5/5 | 40.827034 | 41.817415 | 39.341463 | $125.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | LTC/USD | S16-inside-short | 4/5 | 40.107034 | 40.557415 | 39.505512 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | LINK/USD | C-M15-three-crows | 4/5 | 7.3462967 | 7.4622583 | 7.1723541 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | LINK/USD | C-H1-evening-star | 5/5 | 7.6032967 | 7.8192584 | 7.2793541 | $125.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | LINK/USD | S4-band-fade-long | 4/5 | 7.4165598 | 7.32978 | 7.6994 | $100.00 | order placed |
+| 12-31 16:45 | ADA/USD | C-M15-three-crows | 4/5 | 0.12433396 | 0.1258151 | 0.12211225 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 16:45 | ADA/USD | C-H1-three-inside-down | 5/5 | 0.12783396 | 0.1316151 | 0.12216225 | $125.00 | paper-graded (spot cannot short) |
 
 ## Accuracy so far
 
