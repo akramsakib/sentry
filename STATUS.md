@@ -2,44 +2,44 @@
 
 _Written by the bot at the end of every cycle. Never edited by hand — if it disagrees with `journal.md`, the journal is right._
 
-**2026-12-31 16:45 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-193,853.72 · equity $69,714.66
+**2026-12-31 22:18 UTC** · venue `shadow-ledger(okx-no-key)` → shadow book (paper) · cash $-192,459.74 · equity $72,063.12
 
-_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,083.81 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
+_Venue cost: 0.02 % maker / 0.05 % taker per side · **$1,089.65 paid on this book to date** · every graded R is net of it · live orders refused when the fee costs more than 0.25R of the trade's own risk_
 
-## Orders resting on the book now (2)
+## Orders resting on the book now (1)
 
 | symbol | order | trigger | size | notional | risk | tape | to trigger | age |
 |---|---|---|---|---|---|---|---|---|
-| ETH/USD | buy_stop | 1585.48 | 3.22096 | $5,107 | $100.00 | 1585.48 | +0.00% | 0 min |
-| LINK/USD | buy_limit | 7.388 | 1717.62 | $12,690 | $100.00 | 7.388 | +0.00% | 0 min |
+| LINK/USD | buy_limit | 7.388 | 1717.62 | $12,690 | $100.00 | 7.462 | -0.99% | 333 min |
 
 _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago is not the same trade, it is just an old order._
 
-## Positions (4)
+## Positions (5)
 
 | symbol | qty | entry | mark | P&L | stop | target | R held |
 |---|---|---|---|---|---|---|---|
-| BTC/USD | 0.0148865 | 48624 | 49093.34 | $6.99 | 45265.244 | 49965.24 | +0.14R |
-| DOGE/USD | 96239 | 0.04600266 | 0.04608 | $7.44 | 0.04522335 | 0.04717162 | +0.10R |
-| SOL/USD | 13.6935 | 61.578792 | 59.24 | $-32.03 | 57.927416 | 63.202283 | -0.64R |
-| XRP/USD | 8860.89 | 0.74586119 | 0.7343 | $-102.44 | 0.73739703 | 0.75855742 | -1.37R |
+| BTC/USD | 0.0148865 | 48624 | 49525.07 | $13.41 | 45265.244 | 49965.24 | +0.27R |
+| DOGE/USD | 96239 | 0.04600266 | 0.04627 | $25.73 | 0.04522335 | 0.04717162 | +0.34R |
+| ETH/USD | 3.22096 | 1585.48 | 1603.25 | $57.24 | 1554.4333 | 1623.6833 | +0.57R |
+| SOL/USD | 13.6935 | 61.578792 | 60.19 | $-19.02 | 57.927416 | 63.202283 | -0.38R |
+| XRP/USD | 8860.89 | 0.74586119 | 0.7421 | $-33.33 | 0.73739703 | 0.75855742 | -0.44R |
 
-## Last 12 signals (2371 ever logged)
+## Last 12 signals (2389 ever logged)
 
 | time | symbol | skill | score | entry | stop | target | size | outcome |
 |---|---|---|---|---|---|---|---|---|
-| 12-31 16:45 | AVAX/USD | C-H1-three-inside-down | 5/5 | 5.5655323 | 5.7421692 | 5.3005769 | $125.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | AVAX/USD | C-H1-tweezer-top | 5/5 | 5.5655323 | 5.7421692 | 5.3005769 | $125.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | AVAX/USD | S21-pivot-S1-short | 4/5 | 5.485199 | 5.5853333 | 5.3043333 | $100.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | LTC/USD | C-H1-three-inside-down | 5/5 | 40.827034 | 41.817415 | 39.341463 | $125.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | LTC/USD | C-H1-tweezer-top | 5/5 | 40.827034 | 41.817415 | 39.341463 | $125.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | LTC/USD | C-H1-bear-engulfing | 5/5 | 40.827034 | 41.817415 | 39.341463 | $125.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | LTC/USD | S16-inside-short | 4/5 | 40.107034 | 40.557415 | 39.505512 | $100.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | LINK/USD | C-M15-three-crows | 4/5 | 7.3462967 | 7.4622583 | 7.1723541 | $100.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | LINK/USD | C-H1-evening-star | 5/5 | 7.6032967 | 7.8192584 | 7.2793541 | $125.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | LINK/USD | S4-band-fade-long | 4/5 | 7.4165598 | 7.32978 | 7.6994 | $100.00 | order placed |
-| 12-31 16:45 | ADA/USD | C-M15-three-crows | 4/5 | 0.12433396 | 0.1258151 | 0.12211225 | $100.00 | paper-graded (spot cannot short) |
-| 12-31 16:45 | ADA/USD | C-H1-three-inside-down | 5/5 | 0.12783396 | 0.1316151 | 0.12216225 | $125.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | AVAX/USD | S13-ichimoku-short | 4/5 | 5.5431481 | 5.6612039 | 5.4221715 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | AVAX/USD | S18-rsi2-short | 4/5 | 5.552 | 5.6228156 | 5.4634805 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | BCH/USD | C-M15-bear-engulfing | 4/5 | 184.21235 | 185.74414 | 181.91466 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | BCH/USD | S13-ichimoku-short | 3/5 | 184.50352 | 187.23296 | 180.45161 | $75.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | LTC/USD | S11-dc20-short | 4/5 | 39.689803 | 39.971179 | 38.845675 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | LTC/USD | S18-rsi2-short | 3/5 | 40.15 | 40.632359 | 39.547051 | $75.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | ADA/USD | C-M15-evening-star | 3/5 | 0.12344402 | 0.12448995 | 0.12187511 | $75.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | ADA/USD | C-H1-tweezer-top | 4/5 | 0.12294402 | 0.12458995 | 0.12047511 | $100.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | ADA/USD | S18-rsi2-short | 3/5 | 0.1244 | 0.12627178 | 0.12206027 | $75.00 | paper-graded (spot cannot short) |
+| 12-31 22:18 | DOGE/USD | S23-spring-long | 3/5 | 0.04608721 | 0.04562198 | 0.04678436 | $75.00 | not fired (guard/duplicate) |
+| 12-31 22:18 | DOGE/USD | S18-rsi2-short | 3/5 | 0.04628 | 0.04684649 | 0.04557189 | $75.00 | not fired (guard/duplicate) |
+| 12-31 22:18 | SOL/USD | S18-rsi2-short | 4/5 | 60.2 | 61.045962 | 59.142547 | $100.00 | not fired (guard/duplicate) |
 
 ## Accuracy so far
 
@@ -47,7 +47,7 @@ _Entries expire after 6 h (`pending_ttl_h`): a breakout trigger from 6 hours ago
 
 _Risk per trade is this bot's own decision: it scales with the accuracy it has demonstrated on its own fills, bounded by `min_risk`/`max_risk`, then by `live_max_risk` on a live venue._
 
-## This cycle: 2 new order(s), 10 symbols scanned
+## This cycle: 0 new order(s), 10 symbols scanned
 
 | line starts with | meaning |
 |---|---|
