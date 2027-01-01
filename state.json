@@ -22,18 +22,46 @@
   "FIRE|BCH/USD|S13-ichimoku-short|2027-01-01",
   "FIRE|BCH/USD|S22-rsi-bull-div|2027-01-01",
   "FIRE|AVAX/USD|C-H1-shooting-star|2027-01-01",
-  "FIRE|AVAX/USD|C-M15-bear-harami|2027-01-01"
+  "FIRE|AVAX/USD|C-M15-bear-harami|2027-01-01",
+  "FIRE|BTC/USD|C-H1-bear-engulfing|2027-01-01",
+  "FIRE|BTC/USD|C-H1-tweezer-top|2027-01-01",
+  "FIRE|ETH/USD|C-H1-shooting-star|2027-01-01",
+  "FIRE|ETH/USD|C-H1-bull-harami|2027-01-01",
+  "FIRE|XRP/USD|S4-band-fade-short|2027-01-01",
+  "FIRE|SOL/USD|S10-ma-cross-long|2027-01-01",
+  "FIRE|SOL/USD|S21-pivot-R1-long|2027-01-01",
+  "FIRE|SOL/USD|C-M15-shooting-star|2027-01-01",
+  "FIRE|DOGE/USD|C-M15-marubozu|2027-01-01",
+  "FIRE|DOGE/USD|C-M15-three-outside-up|2027-01-01",
+  "FIRE|ADA/USD|S4-band-fade-short|2027-01-01",
+  "FIRE|ADA/USD|S23-upthrust-short|2027-01-01",
+  "FIRE|LTC/USD|C-H1-tweezer-bottom|2027-01-01",
+  "FIRE|AVAX/USD|S4-band-fade-short|2027-01-01",
+  "FIRE|AVAX/USD|C-M15-marubozu|2027-01-01",
+  "FIRE|AVAX/USD|C-M15-three-outside-up|2027-01-01"
  ],
  "open_cids": {
-  "sentryBCHUSD1798771991427n365": {
-   "sym": "BCH/USD",
-   "skill": "S22-rsi-bull-div",
+  "sentryLTCUSD1798799883918n366": {
+   "sym": "LTC/USD",
+   "skill": "C-H1-tweezer-bottom",
    "otype": "buy_stop",
-   "entry": 183.6,
-   "sl": 181.73816782,
-   "tp": 185.96958044,
-   "qty": 53.71053367,
-   "r_dist": 1.8618321799999933,
+   "entry": 39.88,
+   "sl": 39.478279,
+   "tp": 40.31430249,
+   "qty": 186.69673729,
+   "r_dist": 0.401721000000002,
+   "score": 3,
+   "risk": 75
+  },
+  "sentryAVAXUSD1798799884148n367": {
+   "sym": "AVAX/USD",
+   "skill": "C-M15-marubozu",
+   "otype": "buy_stop",
+   "entry": 5.59,
+   "sl": 5.5571657,
+   "tp": 5.62508576,
+   "qty": 3045.59561191,
+   "r_dist": 0.032834300000000205,
    "score": 4,
    "risk": 100
   }
@@ -49,7 +77,7 @@
    "skill": "C-H1-marubozu",
    "be": null,
    "sent_sl": 45265.24405538,
-   "last_price": 49228.66
+   "last_price": 49438.81
   },
   "SOL/USD": {
    "side": "long",
@@ -61,7 +89,7 @@
    "skill": "S13-ichimoku-long",
    "be": null,
    "sent_sl": 57.92741593,
-   "last_price": 59.95
+   "last_price": 60.66
   },
   "DOGE/USD": {
    "side": "long",
@@ -73,7 +101,7 @@
    "skill": "C-H1-bull-harami",
    "be": 0.04600266,
    "sent_sl": 0.04600266,
-   "last_price": 0.04613
+   "last_price": 0.04653
   },
   "ETH/USD": {
    "side": "long",
@@ -85,22 +113,12 @@
    "skill": "S21-pivot-R1-long",
    "be": null,
    "sent_sl": 1554.43333333,
-   "last_price": 1590.87
+   "last_price": 1613.01
   }
  },
- "cid_seq": 365,
- "last_cycle": 1798771991.768527,
+ "cid_seq": 367,
+ "last_cycle": 1798799884.6321115,
  "seen_candles": [
-  "ADA/USD|M15|shooting-star|2026-12-26T06:00:00Z",
-  "LINK/USD|H1|hammer/takuri|2026-12-26T04:00:00Z",
-  "AVAX/USD|M15|marubozu|2026-12-26T06:00:00Z",
-  "AVAX/USD|M15|evening-star|2026-12-26T06:00:00Z",
-  "BTC/USD|M15|morning-star|2026-12-26T13:00:00Z",
-  "ETH/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
-  "XRP/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
-  "SOL/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
-  "DOGE/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
-  "DOGE/USD|M15|morning-star|2026-12-26T13:00:00Z",
   "DOGE/USD|M15|three-inside-up|2026-12-26T13:00:00Z",
   "ADA/USD|H1|tweezer-top|2026-12-26T11:00:00Z",
   "ADA/USD|H1|bear-harami|2026-12-26T11:00:00Z",
@@ -390,6 +408,16 @@
   "LINK/USD|M15|gravestone|2027-01-01T02:15:00Z",
   "AVAX/USD|H1|shooting-star|2027-01-01T00:00:00Z",
   "AVAX/USD|H1|homing-pigeon|2027-01-01T00:00:00Z",
-  "AVAX/USD|M15|bear-harami|2027-01-01T02:15:00Z"
+  "AVAX/USD|M15|bear-harami|2027-01-01T02:15:00Z",
+  "BTC/USD|H1|bear-engulfing|2027-01-01T08:00:00Z",
+  "BTC/USD|H1|tweezer-top|2027-01-01T08:00:00Z",
+  "ETH/USD|H1|shooting-star|2027-01-01T08:00:00Z",
+  "ETH/USD|H1|bull-harami|2027-01-01T08:00:00Z",
+  "SOL/USD|M15|shooting-star|2027-01-01T10:00:00Z",
+  "DOGE/USD|M15|marubozu|2027-01-01T10:00:00Z",
+  "DOGE/USD|M15|three-outside-up|2027-01-01T10:00:00Z",
+  "LTC/USD|H1|tweezer-bottom|2027-01-01T08:00:00Z",
+  "AVAX/USD|M15|marubozu|2027-01-01T10:00:00Z",
+  "AVAX/USD|M15|three-outside-up|2027-01-01T10:00:00Z"
  ]
 }
