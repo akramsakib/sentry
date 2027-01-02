@@ -43,33 +43,37 @@
   "FIRE|AVAX/USD|S11-dc55-short|2027-01-02",
   "FIRE|AVAX/USD|S16-inside-long|2027-01-02",
   "FIRE|AVAX/USD|S16-inside-short|2027-01-02",
-  "FIRE|AVAX/USD|C-M15-marubozu|2027-01-02"
+  "FIRE|AVAX/USD|C-M15-marubozu|2027-01-02",
+  "FIRE|BTC/USD|C-M15-three-outside-down|2027-01-02",
+  "FIRE|ETH/USD|S18-ma-revert-long|2027-01-02",
+  "FIRE|ETH/USD|S13-ichimoku-short|2027-01-02",
+  "FIRE|ETH/USD|C-M15-tweezer-top|2027-01-02",
+  "FIRE|ETH/USD|C-M15-three-outside-down|2027-01-02",
+  "FIRE|SOL/USD|S18-ma-revert-long|2027-01-02",
+  "FIRE|SOL/USD|S13-ichimoku-short|2027-01-02",
+  "FIRE|SOL/USD|C-H1-tweezer-bottom|2027-01-02",
+  "FIRE|ADA/USD|S18-ma-revert-long|2027-01-02",
+  "FIRE|ADA/USD|S13-ichimoku-short|2027-01-02",
+  "FIRE|ADA/USD|C-M15-tweezer-top|2027-01-02",
+  "FIRE|ADA/USD|C-M15-three-outside-down|2027-01-02",
+  "FIRE|LINK/USD|S18-ma-revert-long|2027-01-02",
+  "FIRE|LINK/USD|S13-ichimoku-short|2027-01-02",
+  "FIRE|LINK/USD|C-H1-bear-engulfing|2027-01-02",
+  "FIRE|LINK/USD|C-H1-tweezer-top|2027-01-02",
+  "FIRE|LINK/USD|C-M15-tweezer-top|2027-01-02",
+  "FIRE|LINK/USD|C-M15-three-outside-down|2027-01-02",
+  "FIRE|LTC/USD|S18-ma-revert-long|2027-01-02",
+  "FIRE|LTC/USD|S13-ichimoku-short|2027-01-02",
+  "FIRE|LTC/USD|C-M15-three-outside-down|2027-01-02",
+  "FIRE|BCH/USD|S13-ichimoku-short|2027-01-02",
+  "FIRE|BCH/USD|C-H1-bull-harami|2027-01-02",
+  "FIRE|BCH/USD|C-M15-bear-engulfing|2027-01-02",
+  "FIRE|BCH/USD|C-M15-tweezer-top|2027-01-02",
+  "FIRE|BCH/USD|C-M15-three-outside-down|2027-01-02",
+  "FIRE|AVAX/USD|S13-ichimoku-short|2027-01-02",
+  "FIRE|AVAX/USD|C-M15-tweezer-top|2027-01-02"
  ],
  "open_cids": {
-  "sentryADAUSD1798828221052n368": {
-   "sym": "ADA/USD",
-   "skill": "S13-ichimoku-long",
-   "otype": "buy_stop",
-   "entry": 0.12873202,
-   "sl": 0.12663595,
-   "tp": 0.13190302,
-   "qty": 35781.24776367,
-   "r_dist": 0.0020960700000000054,
-   "score": 3,
-   "risk": 75
-  },
-  "sentryADAUSD1798828221432n369": {
-   "sym": "ADA/USD",
-   "skill": "S21-pivot-R1-long",
-   "otype": "buy_stop",
-   "entry": 0.1285,
-   "sl": 0.12416667,
-   "tp": 0.13456667,
-   "qty": 17307.70562131,
-   "r_dist": 0.004333329999999996,
-   "score": 3,
-   "risk": 75
-  },
   "sentryXRPUSD1798848102365n370": {
    "sym": "XRP/USD",
    "skill": "S16-inside-long",
@@ -79,6 +83,30 @@
    "tp": 0.7406865,
    "qty": 8914.2343683,
    "r_dist": 0.008413510000000013,
+   "score": 3,
+   "risk": 75
+  },
+  "sentryADAUSD1798869348304n371": {
+   "sym": "ADA/USD",
+   "skill": "S18-ma-revert-long",
+   "otype": "buy_limit",
+   "entry": 0.1191,
+   "sl": 0.11749254,
+   "tp": 0.12393821,
+   "qty": 46657.45959464,
+   "r_dist": 0.0016074599999999911,
+   "score": 3,
+   "risk": 75
+  },
+  "sentryLINKUSD1798869348516n372": {
+   "sym": "LINK/USD",
+   "skill": "S18-ma-revert-long",
+   "otype": "buy_limit",
+   "entry": 7.106,
+   "sl": 7.02191979,
+   "tp": 7.32432424,
+   "qty": 892.00538391,
+   "r_dist": 0.08408020999999977,
    "score": 3,
    "risk": 75
   }
@@ -94,7 +122,7 @@
    "skill": "C-H1-marubozu",
    "be": null,
    "sent_sl": 45265.24405538,
-   "last_price": 47249.62
+   "last_price": 46903.34
   },
   "SOL/USD": {
    "side": "long",
@@ -106,7 +134,7 @@
    "skill": "S13-ichimoku-long",
    "be": null,
    "sent_sl": 57.92741593,
-   "last_price": 58.46
+   "last_price": 57.44
   },
   "ETH/USD": {
    "side": "long",
@@ -118,31 +146,12 @@
    "skill": "S21-pivot-R1-long",
    "be": null,
    "sent_sl": 1554.43333333,
-   "last_price": 1544.59
+   "last_price": 1525.81
   }
  },
- "cid_seq": 370,
- "last_cycle": 1798848102.5833592,
+ "cid_seq": 372,
+ "last_cycle": 1798869348.7144086,
  "seen_candles": [
-  "SOL/USD|M15|homing-pigeon|2026-12-26T17:45:00Z",
-  "DOGE/USD|H1|three-outside-down|2026-12-26T16:00:00Z",
-  "DOGE/USD|M15|homing-pigeon|2026-12-26T17:45:00Z",
-  "ADA/USD|M15|bull-harami|2026-12-26T17:45:00Z",
-  "LINK/USD|M15|bull-harami|2026-12-26T17:45:00Z",
-  "LTC/USD|M15|tweezer-bottom|2026-12-26T17:45:00Z",
-  "LTC/USD|M15|bull-harami|2026-12-26T17:45:00Z",
-  "BCH/USD|H1|tweezer-top|2026-12-26T16:00:00Z",
-  "AVAX/USD|M15|tweezer-bottom|2026-12-26T17:45:00Z",
-  "BTC/USD|H1|hammer/takuri|2026-12-26T20:00:00Z",
-  "ETH/USD|H1|evening-star|2026-12-26T20:00:00Z",
-  "XRP/USD|H1|homing-pigeon|2026-12-26T20:00:00Z",
-  "XRP/USD|M15|morning-star|2026-12-26T21:45:00Z",
-  "SOL/USD|H1|homing-pigeon|2026-12-26T20:00:00Z",
-  "DOGE/USD|H1|tweezer-bottom|2026-12-26T20:00:00Z",
-  "ADA/USD|H1|tweezer-bottom|2026-12-26T20:00:00Z",
-  "LINK/USD|H1|homing-pigeon|2026-12-26T20:00:00Z",
-  "BTC/USD|H1|morning-star|2026-12-26T23:00:00Z",
-  "ETH/USD|H1|morning-star|2026-12-26T23:00:00Z",
   "LINK/USD|H1|morning-star|2026-12-26T23:00:00Z",
   "LTC/USD|H1|morning-star|2026-12-26T23:00:00Z",
   "BCH/USD|H1|morning-star|2026-12-26T23:00:00Z",
@@ -423,6 +432,25 @@
   "AVAX/USD|M15|marubozu|2027-01-01T18:00:00Z",
   "LTC/USD|M15|marubozu|2027-01-01T23:30:00Z",
   "LTC/USD|M15|morning-star|2027-01-01T23:30:00Z",
-  "AVAX/USD|M15|marubozu|2027-01-01T23:30:00Z"
+  "AVAX/USD|M15|marubozu|2027-01-01T23:30:00Z",
+  "BTC/USD|M15|three-outside-down|2027-01-02T05:15:00Z",
+  "ETH/USD|M15|tweezer-top|2027-01-02T05:15:00Z",
+  "ETH/USD|M15|three-outside-down|2027-01-02T05:15:00Z",
+  "XRP/USD|M15|three-outside-down|2027-01-02T05:15:00Z",
+  "SOL/USD|H1|tweezer-bottom|2027-01-02T03:00:00Z",
+  "ADA/USD|H1|tweezer-top|2027-01-02T03:00:00Z",
+  "ADA/USD|M15|tweezer-top|2027-01-02T05:15:00Z",
+  "ADA/USD|M15|three-outside-down|2027-01-02T05:15:00Z",
+  "LINK/USD|H1|bear-engulfing|2027-01-02T03:00:00Z",
+  "LINK/USD|H1|tweezer-top|2027-01-02T03:00:00Z",
+  "LINK/USD|M15|tweezer-top|2027-01-02T05:15:00Z",
+  "LINK/USD|M15|three-outside-down|2027-01-02T05:15:00Z",
+  "LTC/USD|M15|three-outside-down|2027-01-02T05:15:00Z",
+  "BCH/USD|H1|bull-harami|2027-01-02T03:00:00Z",
+  "BCH/USD|M15|bear-engulfing|2027-01-02T05:15:00Z",
+  "BCH/USD|M15|tweezer-top|2027-01-02T05:15:00Z",
+  "BCH/USD|M15|three-outside-down|2027-01-02T05:15:00Z",
+  "AVAX/USD|H1|tweezer-bottom|2027-01-02T03:00:00Z",
+  "AVAX/USD|M15|tweezer-top|2027-01-02T05:15:00Z"
  ]
 }
